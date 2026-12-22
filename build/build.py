@@ -13,6 +13,7 @@ MOVES = ACCT_MOVES
 import launch
 
 _Y = datetime.date.today().year
+INDEXNOW_KEY = "df2d6eecafa3b5c51c510a5811252383"  # public by design: served at /<key>.txt for IndexNow
 COPY_YEARS = "2026" if _Y <= 2026 else f"2026\u2013{_Y}"  # copyright years, from first year to now
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site-live" if launch.live() else "site")
 e = html.escape
@@ -185,13 +186,19 @@ def page(fname, title, body, current=None, desc=None, form=True, tick=False, ld=
     og_img = (f'<meta property="og:image" content="{SITE_URL}/{img_path(_slug)}">\n'
               f'<meta property="og:image:alt" content="{e(PHOTOS[_slug][3])}">\n') if _slug in PHOTOS else ''
     lds = ld if isinstance(ld, list) else ([ld] if ld else [])
+    for x in lds:  # what Google asks of article pages: publisher logo and url, the page the article lives on
+        if isinstance(x, dict) and x.get("@type") in ("Article", "NewsArticle"):
+            x["publisher"] = {"@type": "Organization", "name": "Controller Today", "url": SITE_URL,
+                              "logo": {"@type": "ImageObject", "url": f"{SITE_URL}/assets/icon-512.png", "width": 512, "height": 512}}
+            x.setdefault("mainEntityOfPage", {"@type": "WebPage", "@id": f"{SITE_URL}/{fname}"})
+            if isinstance(x.get("author"), dict) and x["author"].get("@type") == "Organization":
+                x["author"]["url"] = f"{SITE_URL}/about.html"
     ld_html = "".join(f'<script type="application/ld+json">{json.dumps(x)}</script>' for x in lds)
     PAGES.append(fname)
     doc = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(title)}</title>
-<meta name="claude:search" content="{e(search)}">
 <meta name="description" content="{e(meta_desc)}">
 <link rel="canonical" href="{SITE_URL}/{'' if fname == 'index.html' else fname}">
 <meta property="og:type" content="{ogtype}">
@@ -202,6 +209,9 @@ def page(fname, title, body, current=None, desc=None, form=True, tick=False, ld=
 {og_img}<meta name="twitter:card" content="summary_large_image">
 {ld_html}
 {FONTS}
+<link rel="icon" href="favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="Controller Today" href="feed.xml">
 <link rel="stylesheet" href="assets/site.css">
 </head><body>
@@ -368,8 +378,10 @@ def home():
 </section>
 </div>
 """
-    ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Controller Today", "url": SITE_URL,
-          "description": "News and analysis for the in-house accounting team at US companies with $50M to $2B in revenue."}
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": "Controller Today", "alternateName": "ControllerToday", "url": f"{SITE_URL}/"},
+          {"@context": "https://schema.org", "@type": "Organization", "name": "Controller Today", "url": SITE_URL,
+           "logo": f"{SITE_URL}/assets/icon-512.png", "sameAs": ["https://www.linkedin.com/company/controller-today/"],
+           "description": "News and analysis for the in-house accounting team at US companies with $50M to $2B in revenue."}]
     page("index.html", "Controller Today: news and guides for controllers", body, current="index.html", tick=True, ld=ld,
          desc="News, guides, jobs and appointments for controllers, chief accounting officers and in-house accounting teams at US companies.")
 
@@ -441,6 +453,9 @@ if __name__ == "__main__":
         shutil.copytree(src, os.path.join(OUT, "assets"), dirs_exist_ok=True)
         # the editor (Sveltia CMS) at /admin
         shutil.copytree(os.path.join(os.path.dirname(os.path.abspath(__file__)), "admin"), os.path.join(OUT, "admin"), dirs_exist_ok=True)
+        shutil.copy(os.path.join(src, "favicon.ico"), os.path.join(OUT, "favicon.ico"))
+        with open(os.path.join(OUT, INDEXNOW_KEY + ".txt"), "w") as kf:  # proves to Bing and others that we own the site
+            kf.write(INDEXNOW_KEY)
         print("live build for day", launch.today_day(), "of the launch")
     os.makedirs(os.path.join(OUT, "assets"), exist_ok=True)
     stories_index()

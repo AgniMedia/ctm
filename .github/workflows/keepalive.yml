@@ -1,0 +1,25 @@
+# GitHub switches off scheduled jobs in a public repository after 60 days without a commit.
+# This makes one small commit a month so the daily build never stops on its own.
+name: Monthly keep-alive
+
+on:
+  schedule:
+    - cron: "41 4 1 * *"   # the 1st of each month
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  keepalive:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Record today's date
+        run: |
+          date -u +%F > build/.keepalive
+          git config user.name "Controller Today"
+          git config user.email "noreply@controllertoday.com"
+          git add build/.keepalive
+          git commit -m "Monthly keep-alive" || echo "nothing to commit"
+          git push

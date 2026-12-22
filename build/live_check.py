@@ -7,6 +7,7 @@ for f in files:
     for h in re.findall(r'href="([^"]+)"', s):
         if h.startswith(("http", "mailto", "#", "//")) or h.endswith((".xml", ".ics")): continue
         pg, _, frag = h.partition("#")
+        if not pg.endswith(".html") and os.path.isfile(os.path.join(OUT, pg)): continue  # root files such as favicon.ico
         if pg.startswith("assets/"):
             if not os.path.exists(os.path.join(OUT, pg)): bad.add((f, h))
             continue
