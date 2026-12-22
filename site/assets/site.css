@@ -476,3 +476,4 @@ table.kd td:first-child{width:120px}.kd .tag{font-size:11px;text-transform:upper
 .topics{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:1000px){.topics{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:720px){.topics{grid-template-columns:minmax(0,1fr)}}
+.social a{color:#c9d3dd;text-decoration:underline}

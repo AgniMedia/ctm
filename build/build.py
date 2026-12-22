@@ -11,6 +11,9 @@ SITE_URL = os.environ.get("CT_SITE_URL") or "https://controllertoday.example"  #
 MOVES = ACCT_MOVES
 
 import launch
+
+_Y = datetime.date.today().year
+COPY_YEARS = "2026" if _Y <= 2026 else f"2026\u2013{_Y}"  # copyright years, from first year to now
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site-live" if launch.live() else "site")
 e = html.escape
 HUB = {h["id"]: h for h in HUBS}
@@ -230,12 +233,12 @@ def footer():
 <div class="fcols">
 <div><a class="logo" href="index.html">{LOGO}<span><b>Controller<span>Today</span></b></span></a>
 <p style="margin-top:12px;max-width:38ch">Independent news and analysis for the in-house accounting team at US companies with $50M to $2B in revenue. Paid items are always labeled.</p>
-<p class="social">LinkedIn and X pages to come before launch.</p></div>
+<p class="social">Follow us on <a href="https://www.linkedin.com/company/controller-today/" rel="noopener" target="_blank">LinkedIn</a></p></div>
 <div><h4>Coverage</h4><ul><li><a href="news.html">News</a></li><li><a href="analysis.html">All articles</a></li>{hubs}<li><a href="on-the-move.html">On the Move</a></li><li><a href="jobs.html">Jobs</a></li><li><a href="briefing.html">The Briefing</a></li><li><a href="2026.html">2026 archive</a></li><li><a href="controller-wiki.html">Controller Wiki</a></li><li><a href="feed.xml">RSS feed</a></li></ul></div>
 <div><h4>Reach our audience</h4><ul><li><a href="advertise.html">Advertise</a></li><li><a href="contact.html">PR and advertising</a></li><li><a href="contribute.html">Send company news</a></li><li><a href="contribute.html">Send an appointment</a></li></ul></div>
 <div><h4>Trust and about</h4><ul><li><a href="about.html">About us</a></li><li><a href="about.html#standards">Editorial standards</a></li><li><a href="about.html#paid">How we label paid work</a></li><li><a href="about.html#corrections">Corrections</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
 </div>
-<div class="fine">{"" if launch.live() else "Preview build, not published. "}\u00a9 2027 Controller Today.{"" if launch.live() else " Photos are placeholders until licensed images are chosen."}</div>
+<div class="fine">{"" if launch.live() else "Preview build, not published. "}\u00a9 {COPY_YEARS} Controller Today.{"" if launch.live() else " Photos are placeholders until licensed images are chosen."}</div>
 </div></footer>"""
 
 
