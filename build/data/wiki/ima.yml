@@ -1,0 +1,11 @@
+term: IMA
+group: Authorities
+order: 77
+answer: The Institute of Management Accountants, a professional body for accountants in business. It awards the CMA credential.
+for_controllers: null
+example: null
+related:
+- CMA
+link: cpa-vs-cma.html
+source_name: IMA
+source_url: "https://www.imaglobal.org/"

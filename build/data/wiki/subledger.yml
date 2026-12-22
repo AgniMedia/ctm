@@ -1,0 +1,11 @@
+term: Subledger
+group: Close and bookkeeping
+order: 15
+answer: A detailed ledger for one area, such as accounts payable, receivables or fixed assets, whose total posts to a control account in the general ledger.
+for_controllers: Reconcile subledger totals to the general ledger every month.
+example: null
+related:
+- General ledger
+link: null
+source_name: null
+source_url: null

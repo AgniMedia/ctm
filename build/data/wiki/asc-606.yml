@@ -1,0 +1,13 @@
+term: ASC 606
+group: Reporting and standards
+order: 22
+answer: The US GAAP revenue standard, Revenue from Contracts with Customers. It recognizes revenue in five steps as performance obligations are satisfied.
+for_controllers: Most judgment sits in identifying performance obligations and estimating variable consideration.
+example: null
+related:
+- Contract asset
+- Contract liability
+- Consideration payable to a customer
+link: revenue-recognition-asc-606.html
+source_name: FASB ASC 606
+source_url: "https://asc.fasb.org/"

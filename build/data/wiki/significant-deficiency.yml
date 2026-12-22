@@ -1,0 +1,11 @@
+term: Significant deficiency
+group: Audit and controls
+order: 40
+answer: A control deficiency less severe than a material weakness but important enough to merit the attention of those overseeing financial reporting.
+for_controllers: It is reported to the audit committee but not publicly.
+example: null
+related:
+- Material weakness
+link: material-weakness-internal-control.html
+source_name: PCAOB AS 2201
+source_url: "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201"

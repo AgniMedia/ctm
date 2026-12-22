@@ -1,0 +1,12 @@
+term: Material weakness
+group: Audit and controls
+order: 39
+answer: A deficiency, or combination of deficiencies, in ICFR such that there is a reasonable possibility a material misstatement won't be prevented or detected on time.
+for_controllers: Public companies must disclose material weaknesses.
+example: null
+related:
+- Significant deficiency
+- Restatement
+link: material-weakness-internal-control.html
+source_name: PCAOB AS 2201
+source_url: "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201"

@@ -1,0 +1,11 @@
+term: Right-of-use asset
+group: Reporting and standards
+order: 24
+answer: A lessee's asset representing its right to use a leased asset over the lease term, under ASC 842.
+for_controllers: It starts at the lease liability, adjusted for prepaid rent, incentives and initial direct costs.
+example: null
+related:
+- ASC 842
+link: lease-accounting-asc-842.html
+source_name: null
+source_url: null

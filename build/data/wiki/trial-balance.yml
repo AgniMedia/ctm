@@ -1,0 +1,12 @@
+term: Trial balance
+group: Close and bookkeeping
+order: 17
+answer: A list of every general ledger account and its balance at a date. Debits must equal credits.
+for_controllers: Lock the version you send auditors, and tie every schedule to it.
+example: null
+related:
+- General ledger
+- Accounting equation
+link: year-end-audit-preparation.html
+source_name: null
+source_url: null

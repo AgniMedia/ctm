@@ -1,0 +1,12 @@
+term: FASB
+group: Authorities
+order: 67
+answer: The Financial Accounting Standards Board. It sets US GAAP for public and private companies and not-for-profits. Seven full-time members.
+for_controllers: Its proposals are open for comment; controllers can and do respond.
+example: null
+related:
+- GAAP
+- FAF
+link: gaap-accounting.html
+source_name: fasb.org
+source_url: "https://www.fasb.org/"

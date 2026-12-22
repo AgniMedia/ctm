@@ -1,0 +1,11 @@
+term: Reversing entry
+group: Close and bookkeeping
+order: 14
+answer: An entry on the first day of a new period that cancels an accrual from the prior period, so the actual invoice can be recorded normally.
+for_controllers: It fails when the invoice is coded to a different account than the accrual.
+example: null
+related:
+- Accrued expense
+link: accrual-accounting.html
+source_name: null
+source_url: null

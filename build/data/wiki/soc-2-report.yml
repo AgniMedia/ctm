@@ -1,0 +1,11 @@
+term: SOC 2 report
+group: Audit and controls
+order: 48
+answer: An auditor's report on a service organization's controls over security, availability, processing integrity, confidentiality or privacy, using the AICPA's trust services criteria.
+for_controllers: New criteria with AI topics were proposed for 2027.
+example: null
+related:
+- SOC 1 report
+link: news-soc-2-criteria-2027-exposure.html
+source_name: null
+source_url: null

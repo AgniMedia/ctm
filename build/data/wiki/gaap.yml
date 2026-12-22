@@ -1,0 +1,12 @@
+term: GAAP
+group: Reporting and standards
+order: 18
+answer: "US generally accepted accounting principles: the rules for company financial statements, set by FASB and organized in the Accounting Standards Codification."
+for_controllers: Lenders, auditors and buyers usually require GAAP statements.
+example: null
+related:
+- Accounting Standards Codification
+- FASB
+link: gaap-accounting.html
+source_name: FASB
+source_url: "https://www.fasb.org/"

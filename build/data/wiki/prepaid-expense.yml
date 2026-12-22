@@ -1,0 +1,11 @@
+term: Prepaid expense
+group: Close and bookkeeping
+order: 13
+answer: A payment made before the goods or services are used, recorded as an asset and expensed over the period of use.
+for_controllers: Insurance, software subscriptions and rent paid in advance are the usual examples. Keep an amortization schedule.
+example: null
+related:
+- Accrual accounting
+link: accrual-accounting.html
+source_name: null
+source_url: null

@@ -1,0 +1,12 @@
+term: ASC 842
+group: Reporting and standards
+order: 23
+answer: The US GAAP lease standard. Lessees record a lease liability and a right-of-use asset for leases longer than 12 months.
+for_controllers: Keep a lease schedule with term, payments, discount rate and classification for every lease.
+example: null
+related:
+- Right-of-use asset
+- Incremental borrowing rate
+link: lease-accounting-asc-842.html
+source_name: FASB ASC 842
+source_url: "https://asc.fasb.org/"

@@ -1,0 +1,11 @@
+term: Form W-9
+group: Tax and compliance
+order: 53
+answer: The IRS form a US vendor gives a payer with its taxpayer identification number and tax classification.
+for_controllers: Collect it at vendor onboarding, not in January.
+example: null
+related:
+- Form 1099-NEC
+link: 1099-reporting-threshold.html
+source_name: null
+source_url: null

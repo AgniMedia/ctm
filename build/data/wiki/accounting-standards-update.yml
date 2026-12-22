@@ -1,0 +1,11 @@
+term: Accounting Standards Update
+group: Reporting and standards
+order: 20
+answer: A document FASB issues to change the Codification, numbered by year and sequence, such as ASU 2026-01.
+for_controllers: Each ASU sets its own effective dates, usually later for private companies.
+example: null
+related:
+- Accounting Standards Codification
+link: gaap-accounting.html
+source_name: FASB, standards
+source_url: "https://www.fasb.org/"

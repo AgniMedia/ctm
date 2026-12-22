@@ -1,0 +1,94 @@
+# Software guide: facts from each vendor's own website only. Listed alphabetically. No vendor paid.
+categories:
+- id: close
+  name: Close management and reconciliation
+  intro: Software that runs the close checklist, account reconciliations, transaction matching and journal entries, usually on top of your ERP.
+  guide: financial-close-software.html
+  tools:
+  - n: BlackLine
+    url: "https://www.blackline.com/"
+    does: "Financial close and consolidation: account reconciliations, transaction matching, journal entries, task management and consolidation. Separate products for intercompany and for invoice-to-cash (AR)."
+    erp: SAP named on the home page (Smart Close for SAP); other ERPs described generally
+    who: Says it serves 4,300+ companies
+    price: Not published
+  - n: FloQast
+    url: "https://floqast.com/"
+    does: Close management (checklists, reconciliations), AI agents for matching, reconciliations, journal entries and flux analysis, and SOX and audit tools.
+    erp: Workday, Oracle NetSuite, SAP, Oracle, Yardi, Sage Intacct, Xero, QuickBooks
+    who: Says 3,500+ companies use it
+    price: Not published; pricing page shows no figures
+  - n: Numeric
+    url: "https://www.numeric.io/"
+    does: Close checklist, automated balance sheet reconciliation, AI-drafted flux analysis, cash matching, and billing and revenue for usage-based models.
+    erp: NetSuite named; other ERPs described generally
+    who: Names software and fintech customers; focuses on usage-based and complex revenue
+    price: Not published
+  - n: Trintech
+    url: "https://www.trintech.com/"
+    does: Transaction matching, reconciliation, journal entries and close task management, sold under product names including Adra and Cadency.
+    erp: Microsoft Dynamics, NetSuite, Oracle, SAP, Workday (also Planful, ServiceNow)
+    who: Lists large enterprise and mid-enterprise
+    price: Not published
+- id: reporting
+  name: SEC and financial reporting
+  intro: Tools for building the 10-K, 10-Q and other filings, tying numbers to source data and tagging them in XBRL.
+  guide: 10-k-10-q-filing-deadlines.html
+  tools:
+  - n: DFIN (ActiveDisclosure)
+    url: "https://www.dfinsolutions.com/"
+    does: "ActiveDisclosure: cloud software for financial and regulatory reporting with XBRL, plus Section 16 and other ownership forms. Arc Suite serves the funds industry."
+    erp: Excel-based data linking described; no ERP named
+    who: Public and private companies, funds, law firms, government
+    price: Not published
+  - n: Workiva
+    url: "https://www.workiva.com/"
+    does: SEC reporting and registration statements, annual and interim financial reporting, XBRL tagging, sustainability reporting, and SOX and controls management.
+    erp: Workday and SAP named on the home page; connectors page not checked
+    who: Says 6,800+ companies use it
+    price: Not published
+- id: leases
+  name: Lease and subledger accounting
+  intro: Subledgers that produce lease schedules, journal entries and disclosures for ASC 842, and in some cases fixed assets, prepaids and accruals.
+  guide: lease-accounting-asc-842.html
+  tools:
+  - n: FinQuery (formerly LeaseQuery)
+    url: "https://finquery.com/"
+    does: Lease accounting for ASC 842, IFRS 16 and GASB 87, plus fixed assets, debt and accrual and prepaid accounting.
+    erp: Says it integrates with ERP and accounting systems; none named on the home page
+    who: Accounting and finance teams and CPA firms; says 8,700+ organizations
+    price: Not published; price on request
+  - n: Visual Lease
+    url: "https://www.visuallease.com/"
+    does: Lease accounting (journal entries, disclosures, reports) and lease administration from acquisition to termination, with AI lease abstraction. Part of CoStar Group.
+    erp: None named on the home page
+    who: Enterprises; finance, legal and real estate teams
+    price: Not published; price on request
+- id: ap
+  name: Accounts payable automation
+  intro: Invoice capture, coding, approvals and payments, often with vendor onboarding and W-9 collection.
+  guide: 1099-reporting-threshold.html
+  tools:
+  - n: AvidXchange
+    url: "https://www.avidxchange.com/"
+    does: AP automation and supplier payments, including virtual cards and checks through its payment network.
+    erp: NetSuite, QuickBooks, Microsoft, Sage, Acumatica, Yardi, MRI and others; says 200+ integrations
+    who: Describes itself as for mid-market businesses
+    price: Not published
+  - n: BILL
+    url: "https://www.bill.com/pricing"
+    does: Bill entry, approvals, payments and W-9 collection, with AR invoicing. Higher plans add procurement and multi-entity accounting.
+    erp: QuickBooks and Xero on standard plans; NetSuite, Sage Intacct, Microsoft Dynamics and Acumatica on Enterprise
+    who: Small and mid-size businesses
+    price: "Published: $49, $65 and $89 per user per month (Essentials, Team, Corporate); the page does not say whether that is billed monthly or annually. Enterprise by quote"
+  - n: Stampli
+    url: "https://www.stampli.com/"
+    does: AI invoice coding, matching and routing, with questions and approvals kept on the invoice.
+    erp: QuickBooks, SAP ECC and S/4HANA, Microsoft Dynamics 365 and GP, Oracle Fusion, NetSuite, Sage Intacct, Sage 100, Acumatica and others
+    who: Says 2,000+ customers
+    price: Not published
+  - n: Tipalti
+    url: "https://tipalti.com/pricing/"
+    does: AP automation with supplier portal, PO matching, tax form collection and global payments; separate mass payments product.
+    erp: NetSuite, Sage Intacct, QuickBooks, Microsoft Dynamics, SAP
+    who: Finance teams paying many or international suppliers
+    price: "Published starting prices: from $99 a month (AP) and $249 a month (mass payments), plus transaction fees"

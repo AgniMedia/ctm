@@ -1,0 +1,11 @@
+term: IASB
+group: Authorities
+order: 75
+answer: The International Accounting Standards Board, which sets IFRS Accounting Standards, used in most countries outside the US.
+for_controllers: US subsidiaries of foreign groups often report to the parent under IFRS.
+example: null
+related:
+- GAAP
+link: null
+source_name: ifrs.org
+source_url: "https://www.ifrs.org/"

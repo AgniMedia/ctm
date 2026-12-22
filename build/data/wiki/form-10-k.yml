@@ -1,0 +1,12 @@
+term: Form 10-K
+group: Reporting and standards
+order: 30
+answer: The annual report a US public company files with the SEC, including audited financial statements and, for most filers, management's report on internal control.
+for_controllers: Due 60, 75 or 90 days after year-end depending on filer status.
+example: null
+related:
+- Form 10-Q
+- Large accelerated filer
+link: 10-k-10-q-filing-deadlines.html
+source_name: SEC, Form 10-K
+source_url: "https://www.sec.gov/files/form10-k.pdf"

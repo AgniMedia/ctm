@@ -1,0 +1,270 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Controller Today//Key dates//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Controller Today key dates
+BEGIN:VEVENT
+UID:ct-keydate-0-2027-01-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:ASU 2026-01 (paid-in-kind preferred dividends) takes effect for calendar-year companies
+DESCRIPTION:Applies to: All entities: annual periods beginning after Dec 15\, 2026. Source: https://storage.fasb.org/ASU%202026-01.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-1-2027-01-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:ASU 2024-03 expense disaggregation (DISE) applies to calendar-year annual statements for 2027; interim periods from 2028
+DESCRIPTION:Applies to: Public business entities. Source: https://dart.deloitte.com/USDART/home/news/all-news/2025/jan/fasb-effective-date-asu-disaggregation-income-statement
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-2-2027-01-04@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Comments due: PCAOB proposal to update auditor comfort letter rules (AS 6101)
+DESCRIPTION:Applies to: Companies that issue securities\, and their auditors. Source: https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-3-2027-01-04@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Comments due: FASB proposal replacing the fixed-for-fixed test (ASC 815-40 indexation)
+DESCRIPTION:Applies to: Companies with warrants or convertible instruments. Source: https://fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposed-targeted-improvements-to-indexation-guidance-425800
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-4-2027-01-11@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Comments due: FASB equity method proposal (Topic 323)
+DESCRIPTION:Applies to: Companies with joint ventures\, LLC or partnership interests. Source: https://kpmg.com/us/en/frv/reference-library/2026/fasb-proposes-targeted-improvements-equity-method-accounting.html
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-5-2027-01-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Comments due: proposed 2027 SOC 2 trust services criteria
+DESCRIPTION:Applies to: Companies that buy or provide SOC 2 reports. Source: https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-6-2027-02-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Forms W-2 and 1099-NEC due to recipients and the government for 2026 (January 31 is a Sunday)
+DESCRIPTION:Applies to: All employers and payers; 1099-NEC at $2\,000 or more for 2026 payments. Source: https://www.irs.gov/instructions/i1099mec
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-7-2027-02-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Form 941 for the fourth quarter of 2026 and Form 940 for 2026 (January 31 is a Sunday)
+DESCRIPTION:Applies to: Employers. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-8-2027-02-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:Radiance 2027\, Atlanta (Feb 15 to 17)\, organized by HighRadius
+DESCRIPTION:Applies to: CFOs and finance teams. Source: https://radiance.highradius.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-9-2027-03-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Form 10-K due for large accelerated filers with a December 31\, 2026 year-end (60 days)
+DESCRIPTION:Applies to: Large accelerated filers. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-10-2027-03-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270316
+SUMMARY:Forms 1065 and 1120-S due for calendar-year partnerships and S corporations
+DESCRIPTION:Applies to: Partnerships and S corporations. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-11-2027-03-16@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:Form 10-K due for accelerated filers with a December 31\, 2026 year-end (75 days)
+DESCRIPTION:Applies to: Accelerated filers. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-12-2027-03-31@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:Form 10-K due for non-accelerated filers with a December 31\, 2026 year-end (90 days)
+DESCRIPTION:Applies to: Non-accelerated filers\, including smaller reporting companies. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-13-2027-04-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Form 1120 due for calendar-year C corporations; first 2027 estimated tax installment
+DESCRIPTION:Applies to: C corporations. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-14-2027-04-26@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270427
+SUMMARY:AICPA CFO Conference\, Nashville (Apr 26 to 28)
+DESCRIPTION:Applies to: CFOs and finance executives. Source: https://events.aicpa-cima.com/cfo
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-15-2027-04-30@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Last day to file the proxy statement if the 10-K incorporates Part III by reference (120 days after a December 31 year-end)
+DESCRIPTION:Applies to: Public companies. Source: https://www.sec.gov/files/form10-k.pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-16-2027-04-30@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+SUMMARY:Form 941 for the first quarter of 2027
+DESCRIPTION:Applies to: Employers. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-17-2027-05-10@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Form 10-Q for the quarter ending March 31\, 2027 due for large accelerated and accelerated filers (40 days)
+DESCRIPTION:Applies to: Large accelerated and accelerated filers. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-18-2027-05-17@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270517
+DTEND;VALUE=DATE:20270518
+SUMMARY:Form 10-Q for the quarter ending March 31\, 2027 due for non-accelerated filers (45 days; May 15 is a Saturday)
+DESCRIPTION:Applies to: Non-accelerated filers. Source: https://www.ecfr.gov/current/title-17/section-240.0-3
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-19-2027-06-02@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+SUMMARY:Gartner Finance Symposium/Xpo\, National Harbor\, Maryland (Jun 2 to 4)
+DESCRIPTION:Applies to: Finance leaders. Source: https://www.gartner.com/en/conferences/na/cfo-finance-us
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-20-2027-06-07@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+SUMMARY:AICPA ENGAGE 2027\, Las Vegas and online (Jun 7 to 10)
+DESCRIPTION:Applies to: CPAs in business and public accounting. Source: https://www.aicpaengage.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-21-2027-06-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:Second 2027 corporate estimated tax installment
+DESCRIPTION:Applies to: C corporations. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-22-2027-08-02@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Form 941 for the second quarter of 2027 (July 31 is a Saturday)
+DESCRIPTION:Applies to: Employers. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-23-2027-08-09@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270809
+DTEND;VALUE=DATE:20270810
+SUMMARY:Form 10-Q for the quarter ending June 30\, 2027 due for large accelerated and accelerated filers
+DESCRIPTION:Applies to: Large accelerated and accelerated filers. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-24-2027-08-16@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Form 10-Q for the quarter ending June 30\, 2027 due for non-accelerated filers (August 14 is a Saturday)
+DESCRIPTION:Applies to: Non-accelerated filers. Source: https://www.ecfr.gov/current/title-17/section-240.0-3
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-25-2027-09-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Third 2027 corporate estimated tax installment; extended Forms 1065 and 1120-S due
+DESCRIPTION:Applies to: C corporations; partnerships and S corporations on extension. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-26-2027-10-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Extended Form 1120 due for calendar-year C corporations
+DESCRIPTION:Applies to: C corporations on extension. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-27-2027-11-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+SUMMARY:Form 941 for the third quarter of 2027 (October 31 is a Sunday)
+DESCRIPTION:Applies to: Employers. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-28-2027-11-09@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Form 10-Q for the quarter ending September 30\, 2027 due for large accelerated and accelerated filers
+DESCRIPTION:Applies to: Large accelerated and accelerated filers. Source: https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-29-2027-11-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271116
+SUMMARY:Form 10-Q for the quarter ending September 30\, 2027 due for non-accelerated filers (November 14 is a Sunday)
+DESCRIPTION:Applies to: Non-accelerated filers. Source: https://www.ecfr.gov/current/title-17/section-240.0-3
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-30-2027-12-15@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20271216
+SUMMARY:Fourth 2027 corporate estimated tax installment
+DESCRIPTION:Applies to: C corporations. Source: https://www.irs.gov/publications/p509
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-31-2028-01-01@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+SUMMARY:ASU 2025-06 (internal-use software) and ASU 2026-02 (environmental credits\, public business entities) take effect for calendar-year companies
+DESCRIPTION:Applies to: ASU 2025-06: all entities. ASU 2026-02: public business entities; others a year later. Source: https://fasb.org/news-and-meetings/in-the-news/fasb-issues-standard-that-improves-financial-accounting-for-and-disclosure-of-environmental-credits-and-environmental-credit-obligations-424442
+END:VEVENT
+BEGIN:VEVENT
+UID:ct-keydate-32-2028-12-31@controllertoday
+DTSTAMP:20261222T000000Z
+DTSTART;VALUE=DATE:20281231
+DTEND;VALUE=DATE:20290101
+SUMMARY:SAS 150 (external confirmations) and SAS 151 (fraud) apply to audits of periods ending on or after December 15\, 2028
+DESCRIPTION:Applies to: Private companies and others audited under AICPA standards. Source: https://www.aicpa-cima.com/news/article/new-auditing-standard-clarifies-and-enhances-cpas-responsibilities-relating-to-fraud-in-a-financial-statement-audit
+END:VEVENT
+END:VCALENDAR

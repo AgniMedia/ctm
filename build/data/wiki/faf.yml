@@ -1,0 +1,12 @@
+term: FAF
+group: Authorities
+order: 73
+answer: The Financial Accounting Foundation, which oversees, funds and appoints FASB and GASB.
+for_controllers: null
+example: null
+related:
+- FASB
+- GASB
+link: null
+source_name: accountingfoundation.org
+source_url: "https://accountingfoundation.org/"

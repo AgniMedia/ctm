@@ -1,0 +1,12 @@
+term: Accounting equation
+group: Close and bookkeeping
+order: 1
+answer: Assets equal liabilities plus equity. Every journal entry keeps the equation in balance.
+for_controllers: If a trial balance doesn't balance, an entry broke the equation, usually a one-sided manual entry or a failed import.
+example: Buying $5,000 of equipment on credit adds $5,000 to assets and $5,000 to liabilities.
+related:
+- Double-entry bookkeeping
+- Trial balance
+link: null
+source_name: null
+source_url: null

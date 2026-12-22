@@ -1,0 +1,12 @@
+term: Form 10-Q
+group: Reporting and standards
+order: 31
+answer: The quarterly report a US public company files with the SEC for its first three fiscal quarters, with reviewed, unaudited financial statements.
+for_controllers: Due 40 or 45 days after quarter-end. The SEC proposed letting companies switch to semiannual reports in 2026.
+example: null
+related:
+- Form 10-K
+- Form 10-S
+link: 10-k-10-q-filing-deadlines.html
+source_name: SEC, Form 10-Q
+source_url: "https://www.sec.gov/files/form10-q.pdf"

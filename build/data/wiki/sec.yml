@@ -1,0 +1,12 @@
+term: SEC
+group: Authorities
+order: 66
+answer: The US Securities and Exchange Commission. It regulates public companies' disclosure, sets reporting rules in Regulations S-X and S-K, and recognizes FASB as the accounting standard setter.
+for_controllers: Its Office of the Chief Accountant and Division of Corporation Finance issue the staff guidance controllers at public companies follow.
+example: null
+related:
+- FASB
+- PCAOB
+link: news.html
+source_name: sec.gov
+source_url: "https://www.sec.gov/"

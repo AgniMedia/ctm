@@ -1,0 +1,11 @@
+term: Goodwill impairment
+group: Reporting and standards
+order: 29
+answer: A write-down when the carrying amount of a reporting unit, including goodwill, exceeds its fair value. Public companies test at least once a year.
+for_controllers: Private companies can elect to amortize goodwill instead. A 2026 FASB project to change testing was dropped.
+example: null
+related:
+- GAAP
+link: news-fasb-goodwill-project.html
+source_name: FASB ASC 350
+source_url: "https://asc.fasb.org/"

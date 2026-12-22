@@ -1,0 +1,11 @@
+term: Segregation of duties
+group: Audit and controls
+order: 42
+answer: Splitting tasks so no one person can both carry out and hide an error or theft, such as creating vendors and paying them.
+for_controllers: In small teams, add a documented review where full separation isn't possible.
+example: null
+related:
+- Three-way match
+link: financial-controls.html
+source_name: null
+source_url: null

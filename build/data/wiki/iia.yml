@@ -1,0 +1,11 @@
+term: IIA
+group: Authorities
+order: 76
+answer: The Institute of Internal Auditors, which sets global standards for internal auditing and awards the CIA credential.
+for_controllers: null
+example: null
+related:
+- Internal audit
+link: news-internal-audit-budget-cuts.html
+source_name: theiia.org
+source_url: "https://www.theiia.org/"

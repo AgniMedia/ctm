@@ -1,0 +1,12 @@
+term: Form 1099-NEC
+group: Tax and compliance
+order: 52
+answer: The IRS form for reporting nonemployee compensation, such as payments to contractors. For payments from 2026, it is required at $2,000 or more.
+for_controllers: Due January 31 to the IRS and recipients, or the next business day.
+example: null
+related:
+- Form W-9
+- Backup withholding
+link: 1099-reporting-threshold.html
+source_name: IRS, Instructions for Forms 1099-MISC and 1099-NEC
+source_url: "https://www.irs.gov/instructions/i1099mec"

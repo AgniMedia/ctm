@@ -1,0 +1,11 @@
+term: Backup withholding
+group: Tax and compliance
+order: 54
+answer: Federal income tax a payer must withhold from certain payments, for example when a payee doesn't provide a correct taxpayer identification number.
+for_controllers: The proposed 2026 rules would tie its threshold to the new $2,000 1099 threshold.
+example: null
+related:
+- Form W-9
+link: news-irs-1099-proposed-regulations.html
+source_name: null
+source_url: null

@@ -1,0 +1,12 @@
+term: CMA
+group: Roles and careers
+order: 63
+answer: "Certified Management Accountant: a credential from the Institute of Management Accountants focused on planning, analysis, control and decision support."
+for_controllers: Useful for controllers who also run budgeting and cost accounting.
+example: null
+related:
+- CPA
+- IMA
+link: cpa-vs-cma.html
+source_name: null
+source_url: null

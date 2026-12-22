@@ -1,0 +1,11 @@
+term: COSO
+group: Authorities
+order: 71
+answer: The Committee of Sponsoring Organizations of the Treadway Commission, which publishes the internal control and enterprise risk management frameworks most US companies use.
+for_controllers: It published guidance on internal control over generative AI in 2026.
+example: null
+related:
+- COSO framework
+link: news-coso-generative-ai-controls.html
+source_name: coso.org
+source_url: "https://www.coso.org/"

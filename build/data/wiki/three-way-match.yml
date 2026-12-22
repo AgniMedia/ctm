@@ -1,0 +1,11 @@
+term: Three-way match
+group: Close and bookkeeping
+order: 16
+answer: Checking that a supplier invoice agrees with the purchase order and the receiving record before paying it.
+for_controllers: A preventive control against paying for goods not ordered or not received.
+example: null
+related:
+- Segregation of duties
+link: financial-controls.html
+source_name: null
+source_url: null

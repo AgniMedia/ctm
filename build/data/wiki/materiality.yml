@@ -1,0 +1,11 @@
+term: Materiality
+group: Reporting and standards
+order: 34
+answer: Whether an omission or misstatement could reasonably change the decisions of someone relying on the financial statements. It depends on size and on nature.
+for_controllers: Small errors can still be material, for example if they turn a loss into a profit or hide a covenant breach.
+example: null
+related:
+- Restatement
+link: null
+source_name: null
+source_url: null

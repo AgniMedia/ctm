@@ -1,0 +1,11 @@
+term: IRS
+group: Authorities
+order: 72
+answer: The Internal Revenue Service, which administers federal tax law, including information returns such as Form 1099 and payroll tax reporting.
+for_controllers: Its form instructions are the place to check thresholds and due dates each year.
+example: null
+related:
+- Form 1099-NEC
+link: 1099-reporting-threshold.html
+source_name: irs.gov
+source_url: "https://www.irs.gov/"

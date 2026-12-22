@@ -1,0 +1,12 @@
+term: AICPA
+group: Authorities
+order: 69
+answer: The American Institute of CPAs, the US profession's member body. Its Auditing Standards Board sets standards for audits of private companies and other non-SEC entities.
+for_controllers: It also issues the trust services criteria behind SOC 2 reports and nonauthoritative Technical Q&As.
+example: null
+related:
+- Auditing Standards Board
+- CPA
+link: news-sas-151-fraud.html
+source_name: aicpa-cima.com
+source_url: "https://www.aicpa-cima.com/"

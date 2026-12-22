@@ -1,0 +1,12 @@
+term: Double-entry bookkeeping
+group: Close and bookkeeping
+order: 8
+answer: Recording every transaction in at least two accounts, with equal debits and credits.
+for_controllers: "It is why a trial balance can be checked: total debits must equal total credits."
+example: null
+related:
+- Accounting equation
+- Journal entry
+link: null
+source_name: null
+source_url: null

@@ -1,0 +1,12 @@
+term: Journal entry
+group: Close and bookkeeping
+order: 11
+answer: A record of a transaction showing the accounts debited and credited, the amounts, the date and a description.
+for_controllers: Manual journal entries above a threshold should be reviewed by someone other than the preparer.
+example: null
+related:
+- Double-entry bookkeeping
+- Reversing entry
+link: financial-controls.html
+source_name: null
+source_url: null

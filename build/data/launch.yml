@@ -1,0 +1,68 @@
+# Go-live days for pages that aren't articles or news (those carry live_day in their own front matter).
+# Day 1 is launch day. A page not listed goes live on day 1.
+exclude:
+- briefing-issue-1
+pages:
+- page: templates
+  day: 1
+- page: month-end-close-checklist-template
+  day: 1
+- page: balance-sheet-reconciliation-template
+  day: 1
+- page: key-dates
+  day: 1
+- page: controller-wiki
+  day: 1
+- page: wiki:Close and bookkeeping
+  day: 1
+- page: wiki:Authorities
+  day: 1
+- page: wiki:Reporting and standards
+  day: 2
+- page: accrual-schedule-template
+  day: 3
+- page: wiki:Audit and controls
+  day: 4
+- page: wiki:Tax and compliance
+  day: 7
+- page: financial-controller-checklist-template
+  day: 8
+- page: wiki:Roles and careers
+  day: 8
+- page: financial-controller-resume-template
+  day: 18
+- page: software-guide
+  day: 22
+needs_edit:
+- page: about
+  why: editor name and bio
+- page: privacy
+  why: legal review
+- page: terms
+  why: legal review
+- page: key-dates
+  why: check dates
+- page: tariff-refund-accounting
+  why: judgment calls
+- page: forensic-accounting
+  why: legal caveats
+- page: income-tax-disclosures-asu-2023-09
+  why: worked example
+- page: lease-accounting-asc-842
+  why: worked example
+- page: software-guide
+  why: vendor facts
+- page: best-month-end-close-software
+  why: vendor facts
+- page: blackline-alternatives
+  why: vendor facts
+- page: blackline-vs-floqast
+  why: vendor facts
+- page: account-reconciliation-software
+  why: vendor facts
+- page: floqast-alternatives
+  why: vendor facts
+- page: ap-automation-software
+  why: vendor facts
+- page: bill-vs-tipalti
+  why: vendor facts

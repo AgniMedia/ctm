@@ -1,0 +1,11 @@
+term: Rate reconciliation
+group: Reporting and standards
+order: 27
+answer: The income tax note that explains the difference between tax at the statutory rate and the company's actual tax expense. ASU 2023-09 set eight required categories for public business entities.
+for_controllers: Private companies describe the categories in words instead of a table.
+example: null
+related:
+- Public business entity
+link: income-tax-disclosures-asu-2023-09.html
+source_name: null
+source_url: null

@@ -1,0 +1,12 @@
+term: Accounting Standards Codification
+group: Reporting and standards
+order: 19
+answer: FASB's single source of authoritative US GAAP for nongovernmental entities, organized by topic, such as Topic 606 for revenue.
+for_controllers: Disclosure requirements for each topic sit in the 50 sections.
+example: null
+related:
+- GAAP
+- Accounting Standards Update
+link: gaap-accounting.html
+source_name: FASB Accounting Standards Codification
+source_url: "https://asc.fasb.org/"

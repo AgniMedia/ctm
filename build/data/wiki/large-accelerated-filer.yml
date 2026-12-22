@@ -1,0 +1,11 @@
+term: Large accelerated filer
+group: Reporting and standards
+order: 33
+answer: An SEC category for companies with public float of $700 million or more that meet other conditions. They have the shortest filing deadlines.
+for_controllers: The SEC proposed raising the threshold to $2 billion in May 2026.
+example: null
+related:
+- Form 10-K
+link: news-sec-filer-status-proposal.html
+source_name: SEC press release 2026-46
+source_url: "https://www.sec.gov/newsroom/press-releases/2026-46-sec-proposes-transformative-reforms-help-public-companies-conduct-registered-offerings-simplify"

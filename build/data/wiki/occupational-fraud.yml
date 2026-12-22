@@ -1,0 +1,12 @@
+term: Occupational fraud
+group: Audit and controls
+order: 51
+answer: "Fraud committed by people against the organization that employs them: asset misappropriation, corruption and financial statement fraud."
+for_controllers: In the ACFE's 2026 study, tips uncovered 43% of cases.
+example: null
+related:
+- Forensic accounting
+- ACFE
+link: forensic-accounting.html
+source_name: null
+source_url: null

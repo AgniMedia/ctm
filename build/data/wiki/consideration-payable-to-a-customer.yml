@@ -1,0 +1,11 @@
+term: Consideration payable to a customer
+group: Reporting and standards
+order: 26
+answer: Amounts a seller pays or expects to pay to a customer, or to the customer's customers, such as rebates and slotting fees. Under ASC 606 they usually reduce revenue.
+for_controllers: FASB proposed clarifying when such payments count in October 2026.
+example: null
+related:
+- ASC 606
+link: news-fasb-consideration-payable-customer.html
+source_name: null
+source_url: null

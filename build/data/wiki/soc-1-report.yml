@@ -1,0 +1,11 @@
+term: SOC 1 report
+group: Audit and controls
+order: 47
+answer: An auditor's report on a service organization's controls relevant to its customers' financial reporting, such as a payroll provider's.
+for_controllers: "Read the complementary user entity controls section: those are controls you must run."
+example: null
+related:
+- SOC 2 report
+link: null
+source_name: null
+source_url: null

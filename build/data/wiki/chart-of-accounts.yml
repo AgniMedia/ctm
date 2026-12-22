@@ -1,0 +1,11 @@
+term: Chart of accounts
+group: Close and bookkeeping
+order: 5
+answer: The list of every account in the general ledger, with a number and a description, grouped by assets, liabilities, equity, revenue and expenses.
+for_controllers: A cluttered chart of accounts slows every close. Review it before any ERP move.
+example: null
+related:
+- General ledger
+link: null
+source_name: null
+source_url: null

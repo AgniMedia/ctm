@@ -1,0 +1,118 @@
+# On the Move: every entry from the company's own filing or release.
+month: December 2026
+cfo:
+- name: Joshua M. Murray
+  role: Chief Financial Officer
+  company: Corcept Therapeutics
+  prev: CFO and Head of Strategy, Orca Bio; earlier Managing Director, Goldman Sachs
+  eff: Dec 14, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/d156863d8k.htm"
+- name: Adam Meister
+  role: Chief Financial Officer
+  company: Chime Financial
+  prev: SVP Finance, Consumer Group, Intuit; earlier CFO of Clari and Talend
+  eff: Jan 20, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1795586/000179558626000059/chme-20261215.htm"
+- name: Anthony (Tony) Calderon
+  role: Chief Financial Officer
+  company: Parsons
+  prev: Sector President, L3Harris; earlier 22 years at Raytheon
+  eff: Jan 4, 2027
+  src: "https://investors.parsons.com/news-releases/news-release-details/parsons-names-anthony-tony-calderon-next-chief-financial-officer"
+- name: Kenneth Hannah
+  role: Chief Financial Officer
+  company: Advantage Solutions
+  prev: Interim CEO and COO, EmpowerMe Wellness; earlier CFO of Caleres and JCPenney
+  eff: Jan 1, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1776661/000119312526501307/d207388d8k.htm"
+- name: Aline de Best
+  role: Chief Financial Officer
+  company: Zumiez
+  prev: SVP, Global Brand Finance, Crocs
+  eff: Jan 13, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1318008/000119312526495590/d194470d8k.htm"
+- name: Jeffrey W. Parker
+  role: Chief Financial Officer and Treasurer
+  company: Affiliated Managers Group
+  prev: Managing Director, Chief Capital Officer and Treasurer at the company
+  eff: Jan 4, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1004434/000119312526502119/d174936d8k.htm"
+- name: Gerald (Jerry) P. Franklin
+  role: Chief Financial Officer
+  company: Preformed Line Products
+  prev: Corporate Controller at the company since 2021
+  eff: Jan 1, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/80035/000008003526000041/plpc-20261209.htm"
+- name: Karl Schmidt
+  role: VP, Chief Financial Officer and Treasurer
+  company: Cryoport
+  prev: VP Finance at the company; earlier CFO of its MVE Biological Solutions subsidiary
+  eff: Mar 31, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1124524/000110465926135035/tm2631352d1_8k.htm"
+- name: Tom Chilcott
+  role: Chief Financial Officer
+  company: CitroTech
+  prev: CFO, Transverse Medical; earlier CFO of Theralink Technologies and Ampio Pharmaceuticals
+  eff: Jan 1, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/894556/000168316826009601/citro_8k.htm"
+accounting:
+- name: Ashish Agarwal
+  role: VP, Corporate Controller and Chief Accounting Officer
+  company: Kimberly-Clark
+  prev: VP and Interim Controller at the company
+  eff: Jan 1, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/55785/000162828026080397/kmb-20261217.htm"
+- name: Barend van der Merwe
+  role: VP, Chief Accounting Officer
+  company: Flowserve
+  prev: VP, Chief Accounting Officer, Kidde Global Solutions; earlier segment controller roles at Carrier
+  eff: After the 2026 10-K is filed
+  src: "https://www.sec.gov/Archives/edgar/data/0000030625/000162828026077705/fls-20261204.htm"
+- name: Mandi Someson
+  role: VP, Corporate Controller and principal accounting officer
+  company: Cracker Barrel
+  prev: VP of Accounting and Financial Reporting, Controller, First Watch Restaurant Group
+  eff: Dec 4, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/1067294/000110465926135315/tm2631379d1_8k.htm"
+- name: Gregory Cloutier
+  role: VP, Chief Accounting Officer and Corporate Controller
+  company: Atmus Filtration Technologies
+  prev: Executive Director and Corporate Controller at the company
+  eff: Jan 1, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1921963/000192196326000091/atmu-20261203.htm"
+- name: David Hermann
+  role: Chief Accounting Officer, also VP and Corporate Controller
+  company: Commercial Vehicle Group
+  prev: Audit partner, KPMG
+  eff: Dec 9, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/0001290900/000162828026078622/cvgi-20261210.htm"
+- name: Adam Hickey
+  role: Chief Accounting Officer
+  company: Latham Group
+  prev: SVP, Corporate Accounting, Invitation Homes; earlier CAO of Commercial Metals
+  eff: Jan 4, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1833197/000183319726000045/swim-20261216.htm"
+- name: Rukhsana H. Momin
+  role: VP, Accounting and Chief Accounting Officer
+  company: Archrock
+  prev: Director of Accounting at the company; earlier Senior Manager, Deloitte
+  eff: Dec 14, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/1389050/000110465926136544/tm2631700d1_8k.htm"
+- name: Hayden M. Blazer
+  role: Chief Accounting Officer
+  company: Energy Services of America
+  prev: SOX Compliance Officer at the company
+  eff: Dec 21, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/1357971/000110465926138484/tm2632210d1_8k.htm"
+- name: Aaron M. Galis
+  role: Principal accounting officer
+  company: Affiliated Managers Group
+  prev: Managing Director, Chief Accounting Officer at the company
+  eff: Jan 4, 2027
+  src: "https://www.sec.gov/Archives/edgar/data/1004434/000119312526502119/d174936d8k.htm"
+- name: Robert Horn
+  role: VP Finance and principal accounting officer
+  company: Cognition Therapeutics
+  prev: Corporate controller at the company; earlier Ernst & Young
+  eff: Dec 7, 2026
+  src: "https://www.sec.gov/Archives/edgar/data/1455365/000110465926136050/tm2631520d1_8k.htm"

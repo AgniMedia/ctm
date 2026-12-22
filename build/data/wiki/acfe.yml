@@ -1,0 +1,11 @@
+term: ACFE
+group: Authorities
+order: 78
+answer: The Association of Certified Fraud Examiners, which awards the CFE credential and publishes the Report to the Nations on occupational fraud.
+for_controllers: null
+example: null
+related:
+- Occupational fraud
+link: forensic-accounting.html
+source_name: acfe.com
+source_url: "https://www.acfe.com/"

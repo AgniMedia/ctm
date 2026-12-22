@@ -1,0 +1,11 @@
+term: Auditing Standards Board
+group: Authorities
+order: 70
+answer: The AICPA body that issues Statements on Auditing Standards (SAS) and attestation standards for non-SEC entities.
+for_controllers: SAS 150 and SAS 151, issued in 2026, change private company audits from 2028 year-ends.
+example: null
+related:
+- AICPA
+link: news-sas-150-external-confirmations.html
+source_name: AICPA, Auditing Standards Board
+source_url: "https://www.aicpa-cima.com/"

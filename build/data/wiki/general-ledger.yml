@@ -1,0 +1,12 @@
+term: General ledger
+group: Close and bookkeeping
+order: 10
+answer: The complete record of a company's accounts and the entries posted to them. Financial statements are built from it.
+for_controllers: Subledgers for AP, AR, payroll and fixed assets feed it; differences between them are a common close issue.
+example: null
+related:
+- Subledger
+- Trial balance
+link: null
+source_name: null
+source_url: null

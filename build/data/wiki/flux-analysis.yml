@@ -1,0 +1,11 @@
+term: Flux analysis
+group: Close and bookkeeping
+order: 9
+answer: Comparing account balances with a prior period or budget and explaining changes above a set threshold.
+for_controllers: It finds errors reconciliations miss, such as an expense booked to the wrong month. Set thresholds in both percent and dollars.
+example: null
+related:
+- Balance sheet reconciliation
+link: month-end-close-checklist.html
+source_name: null
+source_url: null

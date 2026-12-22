@@ -1,0 +1,11 @@
+term: Incremental borrowing rate
+group: Reporting and standards
+order: 25
+answer: The rate a lessee would pay to borrow, on a secured basis over a similar term, the amount needed to obtain the leased asset. Used to discount lease payments when the lease's own rate isn't known.
+for_controllers: Document how you set it for each lease; auditors test it.
+example: null
+related:
+- ASC 842
+link: lease-accounting-asc-842.html
+source_name: null
+source_url: null

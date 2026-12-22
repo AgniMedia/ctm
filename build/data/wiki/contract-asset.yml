@@ -1,0 +1,12 @@
+term: Contract asset
+group: Close and bookkeeping
+order: 6
+answer: Under ASC 606, a right to payment for work already performed that depends on something other than the passage of time, such as finishing a later milestone.
+for_controllers: Once the right becomes unconditional, reclassify it to accounts receivable.
+example: null
+related:
+- Contract liability
+- ASC 606
+link: revenue-recognition-asc-606.html
+source_name: FASB ASC 606-10-45
+source_url: "https://asc.fasb.org/"

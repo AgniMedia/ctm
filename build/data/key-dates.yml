@@ -1,0 +1,247 @@
+# Key dates. cat: sec, standards, comments, tax, events.
+dates:
+- d: '2027-01-04'
+  cat: comments
+  what: "Comments due: PCAOB proposal to update auditor comfort letter rules (AS 6101)"
+  who: Companies that issue securities, and their auditors
+  link: news-pcaob-comfort-letters-proposal.html
+  source_name: PCAOB news release, Nov 16, 2026
+  source_url: "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters"
+- d: '2027-01-04'
+  cat: comments
+  what: "Comments due: FASB proposal replacing the fixed-for-fixed test (ASC 815-40 indexation)"
+  who: Companies with warrants or convertible instruments
+  link: news-fasb-indexation-proposal.html
+  source_name: FASB news release, Nov 4, 2026
+  source_url: "https://fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposed-targeted-improvements-to-indexation-guidance-425800"
+- d: '2027-01-11'
+  cat: comments
+  what: "Comments due: FASB equity method proposal (Topic 323)"
+  who: Companies with joint ventures, LLC or partnership interests
+  link: news-fasb-equity-method-proposal.html
+  source_name: KPMG summary of the FASB proposal
+  source_url: "https://kpmg.com/us/en/frv/reference-library/2026/fasb-proposes-targeted-improvements-equity-method-accounting.html"
+- d: '2027-01-15'
+  cat: comments
+  what: "Comments due: proposed 2027 SOC 2 trust services criteria"
+  who: Companies that buy or provide SOC 2 reports
+  link: news-soc-2-criteria-2027-exposure.html
+  source_name: AICPA exposure drafts
+  source_url: "https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria"
+- d: '2027-01-01'
+  cat: standards
+  what: ASU 2026-01 (paid-in-kind preferred dividends) takes effect for calendar-year companies
+  who: "All entities: annual periods beginning after Dec 15, 2026"
+  link: news-fasb-asu-2026-01-pik-dividends.html
+  source_name: FASB, ASU 2026-01 (PDF)
+  source_url: "https://storage.fasb.org/ASU%202026-01.pdf"
+- d: '2027-01-01'
+  cat: standards
+  what: ASU 2024-03 expense disaggregation (DISE) applies to calendar-year annual statements for 2027; interim periods from 2028
+  who: Public business entities
+  link: gaap-accounting.html
+  source_name: Deloitte, FASB clarifies effective date of DISE (Jan 2025)
+  source_url: "https://dart.deloitte.com/USDART/home/news/all-news/2025/jan/fasb-effective-date-asu-disaggregation-income-statement"
+- d: '2027-02-01'
+  cat: tax
+  what: Forms W-2 and 1099-NEC due to recipients and the government for 2026 (January 31 is a Sunday)
+  who: All employers and payers; 1099-NEC at $2,000 or more for 2026 payments
+  link: 1099-reporting-threshold.html
+  shifted: true
+  source_name: IRS Instructions for Forms 1099-MISC and 1099-NEC
+  source_url: "https://www.irs.gov/instructions/i1099mec"
+- d: '2027-02-01'
+  cat: tax
+  what: Form 941 for the fourth quarter of 2026 and Form 940 for 2026 (January 31 is a Sunday)
+  who: Employers
+  link: null
+  shifted: true
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-02-15'
+  cat: events
+  what: Radiance 2027, Atlanta (Feb 15 to 17), organized by HighRadius
+  who: CFOs and finance teams
+  link: null
+  source_name: Radiance 2027
+  source_url: "https://radiance.highradius.com/"
+- d: '2027-03-01'
+  cat: sec
+  what: Form 10-K due for large accelerated filers with a December 31, 2026 year-end (60 days)
+  who: Large accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-03-15'
+  cat: tax
+  what: Forms 1065 and 1120-S due for calendar-year partnerships and S corporations
+  who: Partnerships and S corporations
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-03-16'
+  cat: sec
+  what: Form 10-K due for accelerated filers with a December 31, 2026 year-end (75 days)
+  who: Accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-03-31'
+  cat: sec
+  what: Form 10-K due for non-accelerated filers with a December 31, 2026 year-end (90 days)
+  who: Non-accelerated filers, including smaller reporting companies
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-04-15'
+  cat: tax
+  what: Form 1120 due for calendar-year C corporations; first 2027 estimated tax installment
+  who: C corporations
+  link: income-tax-disclosures-asu-2023-09.html
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-04-26'
+  cat: events
+  what: AICPA CFO Conference, Nashville (Apr 26 to 28)
+  who: CFOs and finance executives
+  link: null
+  source_name: AICPA CFO Conference
+  source_url: "https://events.aicpa-cima.com/cfo"
+- d: '2027-04-30'
+  cat: sec
+  what: Last day to file the proxy statement if the 10-K incorporates Part III by reference (120 days after a December 31 year-end)
+  who: Public companies
+  link: null
+  source_name: SEC Form 10-K, General Instruction G(3) (PDF)
+  source_url: "https://www.sec.gov/files/form10-k.pdf"
+- d: '2027-04-30'
+  cat: tax
+  what: Form 941 for the first quarter of 2027
+  who: Employers
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-05-10'
+  cat: sec
+  what: Form 10-Q for the quarter ending March 31, 2027 due for large accelerated and accelerated filers (40 days)
+  who: Large accelerated and accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-05-17'
+  cat: sec
+  what: Form 10-Q for the quarter ending March 31, 2027 due for non-accelerated filers (45 days; May 15 is a Saturday)
+  who: Non-accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  shifted: true
+  source_name: Exchange Act Rule 0-3 (next business day rule)
+  source_url: "https://www.ecfr.gov/current/title-17/section-240.0-3"
+- d: '2027-06-02'
+  cat: events
+  what: Gartner Finance Symposium/Xpo, National Harbor, Maryland (Jun 2 to 4)
+  who: Finance leaders
+  link: null
+  source_name: Gartner Finance Symposium/Xpo
+  source_url: "https://www.gartner.com/en/conferences/na/cfo-finance-us"
+- d: '2027-06-07'
+  cat: events
+  what: AICPA ENGAGE 2027, Las Vegas and online (Jun 7 to 10)
+  who: CPAs in business and public accounting
+  link: null
+  source_name: AICPA ENGAGE
+  source_url: "https://www.aicpaengage.com/"
+- d: '2027-06-15'
+  cat: tax
+  what: Second 2027 corporate estimated tax installment
+  who: C corporations
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-08-02'
+  cat: tax
+  what: Form 941 for the second quarter of 2027 (July 31 is a Saturday)
+  who: Employers
+  link: null
+  shifted: true
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-08-09'
+  cat: sec
+  what: Form 10-Q for the quarter ending June 30, 2027 due for large accelerated and accelerated filers
+  who: Large accelerated and accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-08-16'
+  cat: sec
+  what: Form 10-Q for the quarter ending June 30, 2027 due for non-accelerated filers (August 14 is a Saturday)
+  who: Non-accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  shifted: true
+  source_name: Exchange Act Rule 0-3 (next business day rule)
+  source_url: "https://www.ecfr.gov/current/title-17/section-240.0-3"
+- d: '2027-09-15'
+  cat: tax
+  what: Third 2027 corporate estimated tax installment; extended Forms 1065 and 1120-S due
+  who: C corporations; partnerships and S corporations on extension
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-10-15'
+  cat: tax
+  what: Extended Form 1120 due for calendar-year C corporations
+  who: C corporations on extension
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-11-01'
+  cat: tax
+  what: Form 941 for the third quarter of 2027 (October 31 is a Sunday)
+  who: Employers
+  link: null
+  shifted: true
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2027-11-09'
+  cat: sec
+  what: Form 10-Q for the quarter ending September 30, 2027 due for large accelerated and accelerated filers
+  who: Large accelerated and accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  source_name: SEC Release 33-8644, filing deadlines by filer type
+  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+- d: '2027-11-15'
+  cat: sec
+  what: Form 10-Q for the quarter ending September 30, 2027 due for non-accelerated filers (November 14 is a Sunday)
+  who: Non-accelerated filers
+  link: 10-k-10-q-filing-deadlines.html
+  shifted: true
+  source_name: Exchange Act Rule 0-3 (next business day rule)
+  source_url: "https://www.ecfr.gov/current/title-17/section-240.0-3"
+- d: '2027-12-15'
+  cat: tax
+  what: Fourth 2027 corporate estimated tax installment
+  who: C corporations
+  link: null
+  source_name: IRS Publication 509 (2027), Tax calendars
+  source_url: "https://www.irs.gov/publications/p509"
+- d: '2028-01-01'
+  cat: standards
+  what: ASU 2025-06 (internal-use software) and ASU 2026-02 (environmental credits, public business entities) take effect for calendar-year companies
+  who: "ASU 2025-06: all entities. ASU 2026-02: public business entities; others a year later"
+  link: asu-2025-06-internal-use-software.html
+  source_name: FASB news release on ASU 2026-02
+  source_url: "https://fasb.org/news-and-meetings/in-the-news/fasb-issues-standard-that-improves-financial-accounting-for-and-disclosure-of-environmental-credits-and-environmental-credit-obligations-424442"
+- d: '2028-12-31'
+  cat: standards
+  what: SAS 150 (external confirmations) and SAS 151 (fraud) apply to audits of periods ending on or after December 15, 2028
+  who: Private companies and others audited under AICPA standards
+  link: news-sas-151-fraud.html
+  source_name: AICPA news release on SAS 151
+  source_url: "https://www.aicpa-cima.com/news/article/new-auditing-standard-clarifies-and-enhances-cpas-responsibilities-relating-to-fraud-in-a-financial-statement-audit"
+now:
+- text: ASU 2023-09 income tax disclosures apply to private companies' 2026 annual statements, being prepared now.
+  link: income-tax-disclosures-asu-2023-09.html
+- text: Payments made in 2026 need a Form 1099-NEC or 1099-MISC only at $2,000 or more.
+  link: 1099-reporting-threshold.html
+- text: The SEC's semiannual reporting, filer status and executive pay proposals are proposals, not rules. Deadlines above assume current rules.
+  link: news-sec-semiannual-reporting-proposal.html

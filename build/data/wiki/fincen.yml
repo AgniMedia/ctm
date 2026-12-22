@@ -1,0 +1,11 @@
+term: FinCEN
+group: Authorities
+order: 79
+answer: The Financial Crimes Enforcement Network, a Treasury bureau that administers anti-money-laundering rules and beneficial ownership reporting.
+for_controllers: null
+example: null
+related:
+- Beneficial ownership information
+link: news-fincen-boi-final-rule.html
+source_name: fincen.gov
+source_url: "https://www.fincen.gov/"

@@ -1,0 +1,12 @@
+term: COSO framework
+group: Audit and controls
+order: 41
+answer: "COSO's Internal Control, Integrated Framework (2013): five components and 17 principles most US companies use to design and assess internal control."
+for_controllers: The five components are control environment, risk assessment, control activities, information and communication, and monitoring.
+example: null
+related:
+- COSO
+- Internal control over financial reporting
+link: financial-controls.html
+source_name: null
+source_url: null

@@ -1,0 +1,12 @@
+term: Balance sheet reconciliation
+group: Close and bookkeeping
+order: 4
+answer: Proving that a general ledger balance is right by agreeing it to independent support, such as a bank statement, subledger or schedule.
+for_controllers: Every balance sheet account should have an owner, a frequency based on risk, and a reviewer sign-off.
+example: null
+related:
+- Flux analysis
+- Subledger
+link: balance-sheet-reconciliation-process.html
+source_name: null
+source_url: null

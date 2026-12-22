@@ -1,0 +1,12 @@
+term: Accrued expense
+group: Close and bookkeeping
+order: 3
+answer: A cost incurred in the period that hasn't been invoiced or paid yet, recorded as a liability.
+for_controllers: Common monthly accruals are unpaid payroll days, bonuses, utilities, freight and professional fees.
+example: "Two unpaid payroll days at $42,000 a day: debit salaries expense $84,000, credit accrued payroll $84,000."
+related:
+- Accrual accounting
+- Reversing entry
+link: accrual-accounting.html
+source_name: null
+source_url: null

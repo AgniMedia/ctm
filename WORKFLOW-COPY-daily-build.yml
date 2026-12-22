@@ -1,0 +1,83 @@
+# Controller Today: rebuild the live site every morning so each page goes live on its day.
+#
+# Before turning this on, set these in the repository (Settings > Secrets and variables > Actions > Variables):
+#   LAUNCH_DATE   the launch day, YYYY-MM-DD (a Monday works best, so the first Wednesday Briefing is day 3)
+#   SITE_URL      the real address, e.g. https://www.controllertoday.com
+# And in Settings > Pages, set the source to "GitHub Actions".
+#
+# The schedule itself is in build/launch.py. Nothing goes live before LAUNCH_DATE.
+
+name: Daily site build
+
+on:
+  schedule:
+    - cron: "0 11 * * *"   # 6:00 AM New York time in winter (7:00 AM from mid-March to early November)
+  workflow_dispatch: {}      # run by hand from the Actions tab
+  push:
+    branches: [main]         # rebuild when new content is pushed
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.gate.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install the two libraries the build needs
+        run: pip install markdown pyyaml
+
+      - name: Stop if the launch date isn't set or hasn't come
+        id: gate
+        run: |
+          TODAY=$(TZ=America/New_York date +%F)
+          echo "today=$TODAY" >> "$GITHUB_OUTPUT"
+          if [ -z "${{ vars.LAUNCH_DATE }}" ]; then echo "LAUNCH_DATE is not set"; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          if [[ "$TODAY" < "${{ vars.LAUNCH_DATE }}" ]]; then echo "Before launch day"; echo "go=no" >> "$GITHUB_OUTPUT"; exit 0; fi
+          echo "go=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Build the live site for today
+        if: steps.gate.outputs.go == 'yes'
+        env:
+          CT_START: ${{ vars.LAUNCH_DATE }}
+          CT_LIVE_DATE: ${{ steps.gate.outputs.today }}
+          CT_SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          cd build
+          python3 build.py
+          python3 live_check.py
+
+      - name: Fail if any link is broken
+        if: steps.gate.outputs.go == 'yes'
+        run: |
+          cd build
+          python3 live_check.py | grep -q "broken 0" || { echo "Broken links found; not deploying"; exit 1; }
+
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.gate.outputs.go == 'yes'
+        with:
+          path: site-live
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.go == 'yes'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

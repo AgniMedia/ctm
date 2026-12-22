@@ -1,0 +1,11 @@
+term: Public business entity
+group: Reporting and standards
+order: 21
+answer: A GAAP term covering companies that file with the SEC and some others, such as those with securities traded over the counter. Many standards take effect earlier for them.
+for_controllers: A private company with public debt can be one. Check the master glossary definition before relying on a later private company date.
+example: null
+related:
+- GAAP
+link: gaap-accounting.html
+source_name: null
+source_url: null

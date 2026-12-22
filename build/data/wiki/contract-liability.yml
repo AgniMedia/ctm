@@ -1,0 +1,12 @@
+term: Contract liability
+group: Close and bookkeeping
+order: 7
+answer: Under ASC 606, an obligation to deliver goods or services for which the customer has already paid or been billed. Often still called deferred revenue.
+for_controllers: Tie the balance each quarter to the remaining performance obligations in your billing system.
+example: null
+related:
+- Contract asset
+- ASC 606
+link: revenue-recognition-asc-606.html
+source_name: FASB ASC 606-10-45
+source_url: "https://asc.fasb.org/"

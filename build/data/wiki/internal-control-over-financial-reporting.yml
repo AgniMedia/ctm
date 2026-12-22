@@ -1,0 +1,13 @@
+term: Internal control over financial reporting
+group: Audit and controls
+order: 37
+answer: The processes that give reasonable assurance that financial statements are reliable and prepared under GAAP. Often shortened to ICFR.
+for_controllers: Public companies assess it each year under SOX section 404.
+example: null
+related:
+- SOX 404
+- COSO framework
+- Material weakness
+link: sox-compliance-guide.html
+source_name: null
+source_url: null

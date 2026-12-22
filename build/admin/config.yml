@@ -1,0 +1,251 @@
+# Controller Today editor (Sveltia CMS). Paths are from the top of the repository.
+# Before first use: replace OWNER/REPO below with your GitHub repository, e.g. sd/controller-today.
+backend:
+  name: github
+  repo: AgniMedia/ctm
+  branch: main
+  # Optional "Sign in with GitHub" button: deploy sveltia-cms-auth and put its address here.
+  # Without it, sign in with a GitHub personal access token (see LAUNCH-SETUP.md).
+  # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
+
+site_url: https://www.controllertoday.com
+display_url: https://www.controllertoday.com
+
+# Pictures uploaded in the editor go here and appear on the site under assets/img/uploads/
+media_folder: site/assets/img/uploads
+public_folder: assets/img/uploads
+
+slug:
+  encoding: ascii
+  clean_accents: true
+
+collections:
+
+  # ---------------------------------------------------------------- Articles
+  - name: articles
+    label: Articles and guides
+    label_singular: Article
+    description: Guides, explainers, software comparisons and features. A new article goes live on the next morning's rebuild unless you give it a later go-live day.
+    folder: build/content
+    extension: md
+    format: frontmatter
+    create: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{title}} (day {{live_day}})"
+    sortable_fields: [title, live_day, iso]
+    fields:
+      - {name: title, label: Headline, widget: string}
+      - {name: slug, label: Page address, widget: string, hint: "Lower case with hyphens, e.g. month-end-close-process. It becomes month-end-close-process.html. Don't change it after the page is live."}
+      - {name: kind, label: Type, widget: select, options: [guide, pillar, feature, wiki], default: guide, hint: "guide = explainer, pillar = main guide in a series, wiki = long Controller Wiki entry"}
+      - {name: hub, label: Topic, widget: select, options: [{label: Close & Operations, value: close}, {label: Reporting & Controls, value: reporting}, {label: Systems & AI, value: systems}, {label: Careers & Learning, value: careers}]}
+      - {name: pillar, label: Part of guide series (page address of the main guide), widget: string, required: false}
+      - {name: flagship, label: Lead story on the homepage, widget: boolean, required: false, default: false}
+      - {name: live_day, label: Go-live day, widget: number, value_type: int, min: 1, default: 1, hint: "Day 1 is launch day. After launch, leave 1 to publish on the next morning's rebuild."}
+      - {name: iso, label: Date added, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false, required: false, hint: "Used before launch. After launch the site shows the go-live date."}
+      - {name: date, label: Date as shown (optional), widget: string, required: false, hint: "Leave empty to show the date added, e.g. Dec 22, 2026"}
+      - {name: added, label: Added (optional), widget: string, required: false}
+      - {name: month, label: Filed under month in the 2026 archive (YYYY-MM), widget: string, required: false}
+      - {name: keyword, label: Search keyword, widget: string, hint: "Put it in the headline, the address, the first 100 words and one subheading."}
+      - {name: seo_title, label: Search title (30 to 60 characters), widget: string, required: false}
+      - {name: description, label: Search description (70 to 155 characters), widget: text, required: false}
+      - {name: dek, label: Standfirst under the headline, widget: text}
+      - {name: why, label: Why it matters box, widget: text, required: false}
+      - {name: checked, label: Facts checked on (software pages), widget: string, required: false}
+      - {name: items, label: Tools listed, separated by | (software pages), widget: string, required: false}
+      - {name: image, label: Picture (optional), widget: image, required: false, hint: "Landscape, at least 1200 pixels wide. No photos of real people without permission."}
+      - {name: image_alt, label: Picture description for screen readers, widget: string, required: false}
+      - {name: image_credit, label: Picture credit, widget: string, required: false}
+      - {name: image_credit_url, label: Picture credit link, widget: string, required: false}
+      - {name: body, label: Article, widget: markdown, modes: [raw, rich_text], hint: "End with a '## Sources' section listing each source as a link."}
+
+  # ---------------------------------------------------------------- News
+  - name: news
+    label: News
+    label_singular: News story
+    description: Short news stories. The date is the date the event happened.
+    folder: build/content/news
+    extension: md
+    format: frontmatter
+    create: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{date}}: {{title}}"
+    sortable_fields: [iso, title, live_day]
+    fields:
+      - {name: title, label: Headline, widget: string}
+      - {name: slug, label: Page address, widget: string, hint: "Start with news-, e.g. news-fasb-proposes-x. Don't change it after the page is live."}
+      - {name: kind, label: Type, widget: hidden, default: news}
+      - {name: hub, label: Topic, widget: select, options: [{label: Close & Operations, value: close}, {label: Reporting & Controls, value: reporting}, {label: Systems & AI, value: systems}, {label: Careers & Learning, value: careers}]}
+      - {name: iso, label: Event date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false}
+      - {name: date, label: Event date as shown (optional), widget: string, required: false, hint: "Leave empty to show the event date, e.g. Dec 17, 2026"}
+      - {name: added, label: Date written (YYYY-MM-DD), widget: string, required: false}
+      - {name: month, label: Archive month (YYYY-MM), widget: string, required: false}
+      - {name: live_day, label: Go-live day, widget: number, value_type: int, min: 1, default: 1, hint: "After launch, leave 1 to publish on the next morning's rebuild."}
+      - {name: keyword, label: Search keyword, widget: string}
+      - {name: seo_title, label: Search title (30 to 60 characters), widget: string, required: false}
+      - {name: description, label: Search description (70 to 155 characters), widget: text, required: false}
+      - {name: dek, label: Standfirst, widget: text}
+      - {name: why, label: Why it matters, widget: text}
+      - {name: image, label: Picture (optional), widget: image, required: false}
+      - {name: image_alt, label: Picture description, widget: string, required: false}
+      - {name: image_credit, label: Picture credit, widget: string, required: false}
+      - {name: image_credit_url, label: Picture credit link, widget: string, required: false}
+      - {name: body, label: Story, widget: markdown, modes: [raw, rich_text], hint: "75 to 150 words, then a '## Sources' section with the link."}
+
+  # ---------------------------------------------------------------- Wiki
+  - name: wiki
+    label: Controller Wiki
+    label_singular: Wiki entry
+    folder: build/data/wiki
+    extension: yml
+    format: yml
+    create: true
+    identifier_field: term
+    slug: "{{slug}}"
+    summary: "{{term}} ({{group}})"
+    sortable_fields: [term, group]
+    fields:
+      - {name: term, label: Term, widget: string}
+      - {name: group, label: Group, widget: select, options: ["Close and bookkeeping", "Reporting and standards", "Audit and controls", "Tax and compliance", "Roles and careers", "Authorities"]}
+      - {name: order, label: Order (optional), widget: number, value_type: int, required: false}
+      - {name: answer, label: Short answer (one or two sentences), widget: text}
+      - {name: for_controllers, label: What it means for a controller, widget: text, required: false}
+      - {name: example, label: Example, widget: text, required: false}
+      - {name: related, label: Related terms (exact names of other entries), widget: list, required: false}
+      - {name: link, label: Full article (page address with .html), widget: string, required: false}
+      - {name: source_name, label: Source name, widget: string, required: false}
+      - {name: source_url, label: Source link, widget: string, required: false}
+
+  # ---------------------------------------------------------------- Lists and settings
+  - name: site_data
+    label: Jobs, moves, tools and schedule
+    files:
+      - name: jobs
+        label: Jobs
+        file: build/data/jobs.yml
+        fields:
+          - {name: checked, label: Date every role was checked open, widget: string, hint: "e.g. January 4, 2027"}
+          - name: jobs
+            label: Roles
+            widget: list
+            summary: "{{fields.title}}, {{fields.company}}"
+            fields:
+              - {name: title, label: Role, widget: string}
+              - {name: company, label: Company, widget: string}
+              - {name: size, label: Company size, widget: string}
+              - {name: where, label: Location (write remote or hybrid if it is), widget: string}
+              - {name: pay, label: Pay listed, widget: string, default: Not listed}
+              - {name: url, label: Link to the company's own posting, widget: string}
+
+      - name: moves
+        label: On the Move
+        file: build/data/moves.yml
+        fields:
+          - {name: month, label: Month, widget: string, hint: "e.g. January 2027"}
+          - name: cfo
+            label: CFO moves
+            widget: list
+            summary: "{{fields.name}}, {{fields.company}}"
+            fields: &move
+              - {name: name, label: Name, widget: string}
+              - {name: role, label: New role, widget: string}
+              - {name: company, label: Company, widget: string}
+              - {name: prev, label: Previously, widget: string}
+              - {name: eff, label: Effective, widget: string}
+              - {name: src, label: Link to the filing or announcement, widget: string}
+          - name: accounting
+            label: Controller and CAO moves
+            widget: list
+            summary: "{{fields.name}}, {{fields.company}}"
+            fields: *move
+
+      - name: key_dates
+        label: Key dates
+        file: build/data/key-dates.yml
+        fields:
+          - name: dates
+            label: Dates
+            widget: list
+            summary: "{{fields.d}}: {{fields.what}}"
+            fields:
+              - {name: d, label: Date, widget: datetime, format: YYYY-MM-DD, date_format: YYYY-MM-DD, time_format: false}
+              - {name: cat, label: Type, widget: select, options: [sec, standards, comments, tax, events]}
+              - {name: what, label: What is due, widget: string}
+              - {name: who, label: Who it applies to, widget: string}
+              - {name: source_name, label: Source name, widget: string}
+              - {name: source_url, label: Source link, widget: string}
+              - {name: link, label: Our article (page address, optional), widget: string, required: false}
+          - name: now
+            label: Applies now
+            widget: list
+            fields:
+              - {name: text, label: Text, widget: string}
+              - {name: link, label: Our article (page address), widget: string}
+
+      - name: software
+        label: Software guide
+        file: build/data/software.yml
+        fields:
+          - name: categories
+            label: Categories
+            widget: list
+            summary: "{{fields.name}}"
+            fields:
+              - {name: id, label: Short id, widget: string}
+              - {name: name, label: Category, widget: string}
+              - {name: intro, label: Intro, widget: text}
+              - {name: guide, label: Our guide (page address), widget: string}
+              - name: tools
+                label: Tools
+                widget: list
+                summary: "{{fields.n}}"
+                fields:
+                  - {name: n, label: Name, widget: string}
+                  - {name: url, label: Vendor link, widget: string}
+                  - {name: does, label: What it does (from the vendor's site), widget: text}
+                  - {name: erp, label: ERPs named, widget: string}
+                  - {name: who, label: Who it says it serves, widget: string}
+                  - {name: price, label: Prices, widget: string}
+
+      - name: templates
+        label: Templates
+        file: build/data/templates.yml
+        fields:
+          - name: templates
+            label: Templates
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - {name: slug, label: Page address, widget: string}
+              - {name: file, label: File name in site/assets/templates, widget: string}
+              - {name: fmt, label: Format, widget: select, options: [xlsx, docx], required: false, default: xlsx}
+              - {name: kw, label: Search keyword, widget: string}
+              - {name: title, label: Title, widget: string}
+              - {name: answer, label: One-line description, widget: text}
+              - {name: inside, label: What's inside, widget: list}
+              - {name: steps, label: How to use it, widget: list}
+              - {name: example, label: Example, widget: text}
+              - {name: guide_url, label: Related guide (page address), widget: string}
+              - {name: guide_label, label: Related guide (link text), widget: string}
+
+      - name: launch
+        label: Launch schedule (non-article pages)
+        file: build/data/launch.yml
+        fields:
+          - {name: exclude, label: Pages kept off the live site, widget: list, required: false}
+          - name: pages
+            label: Go-live day by page
+            widget: list
+            summary: "Day {{fields.day}}: {{fields.page}}"
+            hint: "Articles and news have their own go-live day. Use wiki:Group name for a wiki group."
+            fields:
+              - {name: page, label: Page, widget: string}
+              - {name: day, label: Go-live day, widget: number, value_type: int, min: 1}
+          - name: needs_edit
+            label: Pages that need your edit before they go live
+            widget: list
+            required: false
+            fields:
+              - {name: page, label: Page, widget: string}
+              - {name: why, label: What to check, widget: string}

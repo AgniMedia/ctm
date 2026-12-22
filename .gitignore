@@ -1,0 +1,6 @@
+# Rebuilt by the daily job, so not stored in the repository
+site/*.html
+site/*.xml
+site/robots.txt
+site-live/
+__pycache__/

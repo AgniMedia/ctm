@@ -1,0 +1,12 @@
+term: Restatement
+group: Reporting and standards
+order: 35
+answer: Revising previously issued financial statements to correct a material error.
+for_controllers: A material error usually also points to a control deficiency.
+example: null
+related:
+- Materiality
+- Material weakness
+link: material-weakness-internal-control.html
+source_name: null
+source_url: null

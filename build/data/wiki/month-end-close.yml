@@ -1,0 +1,12 @@
+term: Month-end close
+group: Close and bookkeeping
+order: 12
+answer: The set of steps the accounting team takes after each month ends to record, reconcile and review transactions and produce financial statements.
+for_controllers: Measured in business days from month-end to final statements.
+example: null
+related:
+- Accrual accounting
+- Balance sheet reconciliation
+link: month-end-close-process.html
+source_name: null
+source_url: null

@@ -1,0 +1,95 @@
+templates:
+- slug: month-end-close-checklist-template
+  file: month-end-close-checklist.xlsx
+  kw: month-end close checklist template
+  title: Month-end close checklist template (Excel)
+  answer: A free Excel close checklist that works out each task's due date from your period end, skips your holidays, and shows what is late.
+  inside:
+  - "Checklist sheet: 17 sample close tasks with area, owner, reviewer and due business day, with room for 40"
+  - Due dates calculated with WORKDAY from the period end date, skipping the holidays you list
+  - Status drop-down (Not started, In progress, Done, Not applicable) and days late for finished tasks
+  - "Summary sheet: percent complete, tasks finished late, open tasks past due, and the day the close should finish"
+  - Holidays sheet with sample 2027 dates to replace
+  steps:
+  - Set the period end date in the yellow cell on the Checklist sheet.
+  - Replace the sample holidays with your company calendar.
+  - Replace the grey sample tasks with yours. Due (business day) 1 means the first business day after period end.
+  - Update Status and Done on as work finishes, then check the Summary sheet.
+  example: With a December 31, 2026 period end, a day-1 task is due Monday, January 4, 2027, because January 1 is a holiday and January 2 and 3 fall on a weekend.
+  guide_url: month-end-close-checklist.html
+  guide_label: Month-end close checklist guide
+- slug: balance-sheet-reconciliation-template
+  file: balance-sheet-reconciliation.xlsx
+  kw: balance sheet reconciliation template
+  title: Balance sheet reconciliation template (Excel)
+  answer: A free Excel template that reconciles one account to its support, lists reconciling items with their age, and tracks every account's status on one sheet.
+  inside:
+  - "Reconciliation sheet: GL balance, up to five supporting balances and ten reconciling items"
+  - Unexplained difference and a status that reads Reconciled, Reconciled within threshold or Not reconciled
+  - Age of each reconciling item, and a count of items older than 60 days
+  - Preparer and reviewer names and dates, with a check that review came after preparation
+  - "Tracker sheet: every account with risk, frequency, preparer, reviewer, difference and status"
+  steps:
+  - Set the period end date and your threshold for differences.
+  - Type the GL balance and the supporting balances.
+  - List reconciling items with dates. Positive amounts mean the GL is higher than the support.
+  - Copy the sheet once per account, or keep one file per account, and record each on Tracker.
+  example: The sample reconciles accounts receivable of $1,284,630.15 to an aging of $1,291,480.15. Two reconciling items totaling $6,850 explain the difference, so the status reads Reconciled.
+  guide_url: balance-sheet-reconciliation-process.html
+  guide_label: Balance sheet reconciliation process
+- slug: accrual-schedule-template
+  file: accrual-schedule.xlsx
+  kw: accrual schedule template
+  title: Accrual schedule and roll-forward template (Excel)
+  answer: "A free Excel accrual roll-forward: opening balance, new accruals, reversals and matched invoices for each accrual, tied to the general ledger, with aged accruals flagged."
+  inside:
+  - One row per accrual with vendor, GL account and the basis of the estimate
+  - Opening, new, reversed, matched and closing columns, with totals
+  - A check that the roll-forward adds up, and the difference to your GL balance
+  - Age of each accrual and a flag when it passes your limit
+  steps:
+  - Set the month end and the age limit.
+  - Enter last month's closing balance as this month's opening balance for each accrual.
+  - Enter new accruals as positive amounts, and reversals and matched invoices as negative amounts.
+  - Type the GL balance. The difference should be zero; investigate anything flagged as aged.
+  example: The sample includes a consulting accrual from September with $18,000 still open at December 31. At 92 days old it is flagged, which usually means the invoice was booked to another account.
+  guide_url: accrual-accounting.html
+  guide_label: Accrual accounting in the monthly close
+- slug: financial-controller-checklist-template
+  file: financial-controller-checklist.xlsx
+  kw: financial controller checklist
+  title: Financial controller checklist (Excel)
+  answer: A free Excel checklist of the reviews a financial controller signs off each month and quarter, with evidence, dates and a sign-off status.
+  inside:
+  - 14 sample review steps across close, cash, reconciliations, journal entries, revenue, reserves, debt, access, leases, tax and policy
+  - Monthly or quarterly frequency, and whether each step applies this period
+  - Evidence location, reviewer mark and date for each step
+  - Count reviewed, percent reviewed and a Ready to sign off result
+  steps:
+  - Type the period and whether it is a quarter-end month.
+  - Adjust the sample steps and frequencies to your company.
+  - As you finish each review, record where the evidence is, mark Y and date it.
+  - Sign off when Ready to sign off reads Yes.
+  example: In the sample quarter-end month, 14 steps apply and 9 are reviewed, so the sheet shows 64% and Not yet.
+  guide_url: financial-controller.html
+  guide_label: What is a financial controller?
+- slug: financial-controller-resume-template
+  file: financial-controller-resume-template.docx
+  fmt: docx
+  kw: financial controller resume template
+  title: Financial controller resume template (Word)
+  answer: A free one-page Word resume template for financial controllers, with a plain layout that applicant tracking systems can read and sample lines written as results.
+  inside:
+  - "Standard headings in the order hiring CFOs scan: Summary, Core skills, Experience, Systems, Certifications, Education"
+  - Sample experience lines written as results with numbers, such as close days cut and audit adjustments reduced
+  - Every fact to replace in [brackets], and sample wording in grey so you can see what is still to change
+  - A single column with no tables or text boxes, so applicant tracking software reads it in order
+  steps:
+  - Replace [Your name] and the contact line, and delete the how-to note at the top.
+  - "Rewrite the summary in two or three lines: company size, industry, close speed and your certification."
+  - Replace each grey bullet with one of your own results. Keep a number in every line where you can.
+  - Match the Core skills and Systems lines to words in the posting that are true of you.
+  - Change grey text to black as you go; anything still grey hasn't been replaced.
+  example: A line such as "Cut the monthly close from [11] to [6] business days in [18] months" tells a CFO the scale of the change and how long it took. Swap in your own figures, or a percentage if the numbers are confidential.
+  guide_url: financial-controller-resume.html
+  guide_label: How to write a financial controller resume

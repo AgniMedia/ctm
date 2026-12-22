@@ -1,0 +1,11 @@
+term: PCAOB
+group: Authorities
+order: 68
+answer: The Public Company Accounting Oversight Board. It sets auditing standards for audits of SEC registrants and inspects and disciplines audit firms. The SEC oversees it.
+for_controllers: Its standards and inspections shape what your auditors ask for.
+example: null
+related:
+- SEC
+link: news-pcaob-inspections-2025.html
+source_name: pcaobus.org
+source_url: "https://pcaobus.org/"

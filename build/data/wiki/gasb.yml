@@ -1,0 +1,11 @@
+term: GASB
+group: Authorities
+order: 74
+answer: The Governmental Accounting Standards Board, which sets GAAP for US state and local governments.
+for_controllers: Relevant to controllers at public universities, hospitals and authorities that follow government GAAP.
+example: null
+related:
+- FAF
+link: null
+source_name: gasb.org
+source_url: "https://www.gasb.org/"

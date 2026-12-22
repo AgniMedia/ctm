@@ -1,0 +1,11 @@
+term: Beneficial ownership information
+group: Tax and compliance
+order: 55
+answer: Information about the people who own or control a company, which the Corporate Transparency Act required many companies to report to FinCEN.
+for_controllers: FinCEN's 2026 final rule exempts companies formed in the US.
+example: null
+related:
+- FinCEN
+link: news-fincen-boi-final-rule.html
+source_name: null
+source_url: null
