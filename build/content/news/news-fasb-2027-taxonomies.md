@@ -27,4 +27,5 @@ The same week, FASB published its 2025 Agenda Consultation Report, built on near
 
 - [Journal of Accountancy, FASB publishes taxonomies for 2027 and agenda consultation report (December 2026)](https://www.journalofaccountancy.com/news/2026/dec/fasb-publishes-taxonomies-for-2027-agenda-consultation-report/)
 - [Accounting Today, FASB releases 2027 taxonomies (December 14, 2026)](https://www.accountingtoday.com/news/fasb-releases-2027-taxonomies)
-- [Deloitte DART, SEC Approves 2026 FASB Taxonomies (March 2026)](https://dart.deloitte.com/USDART/home/news/all-news/2026/mar/sec-approves-2026-fasb-taxonomies)
+- [FASB, 2025 Agenda Consultation Report (December 2026, PDF)](https://storage.fasb.org/2025%20FASB%20Agenda%20Consultation%20Report.pdf)
+- [SEC, 2026 XBRL taxonomies update (March 17, 2026)](https://www.sec.gov/newsroom/whats-new/2603-2026-xbrl-taxonomies-update)

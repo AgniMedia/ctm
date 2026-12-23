@@ -23,17 +23,17 @@ FloQast alternatives split by direction. If you have outgrown it and need interc
 
 From its [products and integrations page](https://floqast.com/integrations-erps), FloQast sells three groups of tools: close management (checklist, reconciliations, accounting operations, an AI assistant), close AI (agents, AI matching, automated reconciliations, journal entry management, variance analysis) and risk and compliance (SOX controls, audit readiness, enterprise risk, operational audits). It names nine ERPs, from QuickBooks and Xero to SAP and Workday, and says on its home page that 3,500+ companies use it. It doesn't publish prices.
 
-What we didn't find on those pages: consolidation, intercompany netting and settlement, and accounts receivable automation. Those three gaps are the usual reason to look upward.
+What we didn't find on those pages: consolidation, intercompany netting and settlement, and accounts receivable automation. If you need any of those three, look upward.
 
 ## FloQast alternatives if you need more than it lists
 
-**[BlackLine](https://www.blackline.com/)** sells close and consolidation, a separate intercompany family (create, balance, net and settle) and an invoice-to-cash family for AR. It reported 4,394 customers and $700.4 million of 2025 revenue in its [February 2026 results release](https://investors.blackline.com/news-releases/news-release-details/blackline-announces-fourth-quarter-and-full-year-2025-financial). Our [BlackLine vs FloQast](blackline-vs-floqast.html) page compares the two module by module.
+**[BlackLine](https://www.blackline.com/)** sells close and consolidation, a separate intercompany family (create, balance and resolve; net and settle) and an invoice-to-cash family for AR. It reported 4,394 customers and $700.4 million of 2025 revenue in its [February 2026 results release](https://investors.blackline.com/news-releases/news-release-details/blackline-announces-fourth-quarter-and-full-year-2025-financial). Our [BlackLine vs FloQast](blackline-vs-floqast.html) page compares the two module by module.
 
 **[Trintech Cadency](https://www.trintech.com/cadency)** is Trintech's product for large enterprises: reconciliations, matching, close management, journal entries, intercompany accounting, and risk and compliance, with prebuilt connectors for SAP, Oracle and NetSuite. Its case studies cite customers such as H&R Block and Boston Scientific; the results quoted there are the vendor's own.
 
 ## If you need deeper reconciliation, not a bigger suite
 
-**[Trintech Adra](https://www.trintech.com/adra/balancer/)** is aimed at mid-market companies. Its Balancer product certifies low-risk accounts automatically under threshold rules you set and alerts the preparer and approver if a certified balance changes afterwards. That last point is worth testing against FloQast in a demo, because a late journal entry can change a balance someone has already signed off.
+**[Trintech Adra](https://www.trintech.com/adra/balancer/)** is aimed at mid-market companies. Its Balancer product reconciles low-risk accounts automatically under configurable threshold rules and alerts the preparer and approver if a certified balance changes afterwards. That last point is worth testing against FloQast in a demo, because a late journal entry can change a balance someone has already signed off.
 
 ## If you want something lighter or inside your ERP
 
@@ -53,11 +53,11 @@ Answer these three from your last quarter-end:
 
 If the answers point nowhere, the problem may be the process, not the tool. Our [month-end close process](month-end-close-process.html) guide and [close checklist](month-end-close-checklist.html) are a cheaper place to start.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the alternatives above. A sponsor can't change which tools we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">Preview: no sponsor is booked.</p></div>
+<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the alternatives above. A sponsor can't change which tools we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
 
 ## How we put this page together
 
-Every product fact comes from the vendor's own website, or BlackLine's results release, checked on December 22, 2026. "Didn't find" means the module wasn't on the vendor's product pages that day, not that it can't be done. We haven't used these tools, no vendor paid to appear, and we recheck the page every quarter. For the wider field, see [best month-end close software](best-month-end-close-software.html) and [BlackLine alternatives](blackline-alternatives.html).
+Every product fact comes from the vendor's own website, or BlackLine's results release, checked on December 23, 2026. "Didn't find" means the module wasn't on the vendor's product pages that day, not that it can't be done. We haven't used these tools, and no vendor paid to appear. For the wider field, see [best month-end close software](best-month-end-close-software.html) and [BlackLine alternatives](blackline-alternatives.html).
 
 ## FAQ
 

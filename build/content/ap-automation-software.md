@@ -15,7 +15,7 @@ keyword: ap automation software
 seo_title: 'AP automation software: BILL, Tipalti, AvidXchange, Stampli'
 description: 'AP automation software for mid-size companies compared: ERP sync, PO matching, payment controls, 1099 forms and published pricing for four vendors.'
 dek: 'BILL, Tipalti, AvidXchange and Stampli compared on the things a controller signs off on: ERP sync, PO matching, payment controls, tax forms and what each publishes about price.'
-why: AP is usually the largest manual process outside the close, and the one where payment fraud happens. The controls in the tool matter as much as the speed.
+why: AP is a large manual process and a common place for payment fraud. The controls in the tool matter as much as the speed.
 ---
 For a mid-size company, AP automation software comes down to four common names: BILL for teams on QuickBooks or Xero that may move up to NetSuite or Sage Intacct, Tipalti for companies paying many or international suppliers, AvidXchange for mid-market businesses that want a supplier payment network, and Stampli for teams whose bottleneck is invoice approvals. BILL and Tipalti publish starting prices; AvidXchange and Stampli don't.
 
@@ -34,11 +34,11 @@ Speed is what the demos show. These are what you will answer for:
 
 | | [BILL](https://www.bill.com/pricing) | [Tipalti](https://tipalti.com/pricing/) | [AvidXchange](https://www.avidxchange.com/) | [Stampli](https://www.stampli.com/) |
 |---|---|---|---|---|
-| Who the vendor says it serves | Small and mid-size businesses | Finance teams paying many or international suppliers | Mid-market businesses | 2,000+ customers |
-| ERPs named | QuickBooks and Xero on standard plans; NetSuite, Sage Intacct, Dynamics, Acumatica on Enterprise | NetSuite, Sage Intacct, QuickBooks, Dynamics, SAP | NetSuite, QuickBooks, Microsoft, Sage, Acumatica, Yardi, MRI; "200+ integrations" | QuickBooks, SAP, Dynamics, Oracle Fusion, NetSuite, Sage Intacct, Acumatica and others |
-| PO matching | Two-way on Corporate; two- and three-way with PO sync on Enterprise | Two- and three-way | Not detailed on the home page | Invoice matching named |
+| Who the vendor says it serves | Small and mid-size businesses | Mid-market and enterprise teams; Mass Payments for payees across borders | Mid-market businesses | 2,000+ customers |
+| ERPs named | QuickBooks and Xero on standard plans; NetSuite, Sage Intacct, Dynamics, Acumatica on Enterprise | NetSuite, Sage Intacct, QuickBooks, Dynamics, SAP | NetSuite, QuickBooks, Microsoft, Sage, Acumatica, Yardi, MRI; "over 200 available integrations" | QuickBooks, SAP, Dynamics, Oracle Fusion, NetSuite, Sage Intacct, Acumatica and others |
+| PO matching | Two-way included on Corporate, add-on on lower plans; two- and three-way with PO sync on Enterprise | Two- and three-way | Not detailed on the home page | Says it matches invoices; no detail |
 | Tax forms | W-9 collection | Tax ID validation across 62 countries; US, UK, EU and Canada tax compliance | Not detailed | Not detailed |
-| Payments | ACH, check, virtual card, international | 200+ countries and territories; multiple currencies | Virtual card and check through its network | Not the focus of the home page |
+| Payments | ACH, check, virtual card, international | 200+ countries and territories; multiple currencies | Virtual card and check through its network | Stampli Direct Pay named; methods not detailed |
 | Published price | $49, $65 or $89 per user a month; Enterprise by quote | From $99 a month for AP, plus per-invoice and payment fees | No | No |
 
 ## Which fits which company
@@ -56,11 +56,11 @@ For a cost comparison of the two that publish prices, see [BILL vs Tipalti](bill
 
 NetSuite, Sage Intacct and Dynamics all have AP modules of their own. Before buying, list what your ERP already does with bills, approvals and payments, and buy only for the gap. Our [financial close software guide](financial-close-software.html) applies the same test to close tools.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change which vendors we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">Preview: no sponsor is booked.</p></div>
+<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change which vendors we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
 
 ## How we chose
 
-We picked AP automation vendors whose own sites describe products for US mid-size companies and checked their pages on December 21 and 22, 2026. "Not detailed" means the page we read didn't say. We haven't used the tools, there are no scores, and no vendor paid to be listed. Prices change; we recheck them every quarter.
+We picked AP automation vendors whose own sites describe products for US mid-size companies and checked their pages on December 23, 2026. "Not detailed" means the page we read didn't say. We haven't used the tools, there are no scores, and no vendor paid to be listed. Prices change, so this page shows the date we last checked them.
 
 ## FAQ
 

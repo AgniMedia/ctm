@@ -3,8 +3,8 @@ title: 'SAS 150 external confirmations: auditors must confirm cash held by third
 slug: news-sas-150-external-confirmations
 kind: news
 hub: close
-date: Jul 14, 2026
-iso: '2026-07-14'
+date: Jul 13, 2026
+iso: '2026-07-13'
 added: '2026-12-21'
 month: 2026-07
 live_day: 12
@@ -12,16 +12,16 @@ keyword: SAS 150 external confirmations
 seo_title: 'SAS 150 external confirmations: what changes for your audit'
 description: Private company auditors will confirm cash and cash equivalents held by third parties unless certain conditions are met.
 dek: Private company auditors will confirm cash and cash equivalents held by third parties unless certain conditions are met.
-why: Confirmation requests land on your team and your banks, so the new rule changes year-end audit requests from 2028.
+why: Confirmation requests land on your team and your banks, so the new rule changes year-end audit requests for periods ending on or after December 15, 2028.
 ---
 SAS 150 external confirmations rules change what private company auditors ask your banks and other third parties for.
 
 The AICPA Auditing Standards Board issued Statement on Auditing Standards No. 150, External Confirmations, in July 2026. It applies to audits of private companies and other entities under AICPA standards, not to PCAOB audits of public companies.
 
 - **Cash:** auditors must confirm cash and cash equivalents held by third parties, unless certain conditions apply.
-- **Direct access:** an auditor getting information directly from a knowledgeable external source, such as through a bank's platform, can count as a confirmation.
-- **Intermediaries:** the standard covers confirmations sent through third-party platforms.
-- **Negative confirmations:** the conditions for using them are set out.
+- **Direct access:** an auditor getting information directly from a knowledgeable external source can count as a confirmation.
+- **Intermediaries:** the standard updates guidance for confirmations sent through intermediaries.
+- **Negative confirmations:** new conditions must be met to use them.
 - **Effective:** audits of periods ending on or after December 15, 2028. Early adoption is permitted.
 
 Our [year-end audit preparation guide](year-end-audit-preparation.html) covers what to have ready for confirmations.
@@ -33,3 +33,5 @@ Our [year-end audit preparation guide](year-end-audit-preparation.html) covers w
 ## Sources
 
 - [AICPA, SAS No. 150 External Confirmations](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-auditing-standards-no-150)
+- [AICPA news release on the confirmations standard (May 14, 2026)](https://www.aicpa-cima.com/news/article/aicpa-updates-standards-involving-audit-confirmations)
+- [AICPA, SAS 150: new requirements related to external confirmations](https://www.aicpa-cima.com/resources/article/sas-150-new-requirements-related-to-external-confirmations)

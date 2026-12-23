@@ -3,8 +3,8 @@ title: PCAOB standard-setting agenda opens to public input for the first time
 slug: news-pcaob-standard-setting-agenda-rfc
 kind: news
 hub: reporting
-date: Jun 25, 2026
-iso: '2026-06-25'
+date: Jun 23, 2026
+iso: '2026-06-23'
 added: '2026-12-21'
 month: 2026-06
 live_day: 12
@@ -16,9 +16,9 @@ why: If public companies move to semiannual reporting, auditor reviews of interi
 ---
 The PCAOB standard-setting agenda was open to public comment for the first time this summer.
 
-The PCAOB requested public comment on its standard-setting and research agendas on June 25, 2026, the first time it has asked for input on both. Comments were due August 7, 2026.
+The PCAOB requested public comment on its standard-setting and research agendas on June 23, 2026, the first time it has asked for input on both. Comments were due August 7, 2026.
 
-The request asked stakeholders which standards most need updating, which topics belong on the research agenda, and how the PCAOB's standards should respond to the [SEC's proposal for optional semiannual reporting](news-sec-semiannual-reporting-proposal.html), including what auditors would review between annual audits.
+The request asked stakeholders which standards most need updating, which topics belong on the research agenda, and how the [SEC's proposal for optional semiannual reporting](news-sec-semiannual-reporting-proposal.html) could affect the PCAOB's standards.
 
 For controllers, the question to watch is what replaces today's quarterly review procedures if a company stops filing 10-Qs.
 
@@ -28,4 +28,5 @@ For controllers, the question to watch is what replaces today's quarterly review
 
 ## Sources
 
-- [PCAOB request for comment on standard-setting and research agendas (June 2026, PDF)](https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/standard-setting-agenda-request-for-comment/request-for-public-comment-on-pcaob-standard-setting.pdf?sfvrsn=4cf12519_2&download=true)
+- [PCAOB news release (June 23, 2026)](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-input-on-its-standard-setting-and-research-agendas)
+- [PCAOB request for comment on standard-setting and research agendas (June 23, 2026, PDF)](https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/standard-setting-agenda-request-for-comment/request-for-public-comment-on-pcaob-standard-setting.pdf?sfvrsn=4cf12519_2&download=true)

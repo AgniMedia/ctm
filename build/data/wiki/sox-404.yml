@@ -1,11 +1,11 @@
 term: SOX 404
 group: Audit and controls
 order: 38
-answer: Section 404 of the Sarbanes-Oxley Act. Management of a public company reports on the effectiveness of ICFR; for accelerated and large accelerated filers, the auditor also gives an opinion.
+answer: Section 404 of the Sarbanes-Oxley Act. Management of a public company reports on the effectiveness of ICFR; for accelerated and large accelerated filers other than emerging growth companies, the auditor also gives an opinion.
 for_controllers: Non-accelerated filers include management's report but not the auditor's attestation.
 example: null
 related:
 - Internal control over financial reporting
 link: sox-compliance-guide.html
-source_name: null
-source_url: null
+source_name: SEC Regulation S-K Item 308
+source_url: "https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.300/section-229.308"

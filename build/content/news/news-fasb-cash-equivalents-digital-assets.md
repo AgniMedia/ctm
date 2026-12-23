@@ -19,7 +19,7 @@ The FASB cash equivalents proposal clarifies how digital assets such as stableco
 FASB issued a proposed Accounting Standards Update to Topic 230, Statement of Cash Flows, on August 18, 2026. Comments were due November 19, 2026.
 
 - **Definition:** the definition of cash equivalents would stay the same, but FASB would clarify how it applies to certain digital assets, including stablecoins, with illustrative examples.
-- **Disclosure:** companies would disclose the significant components of cash equivalents.
+- **Disclosure:** in annual periods, companies would disclose the significant components of cash equivalents.
 
 Earlier in the year the AICPA published [criteria for evaluating stablecoin controls](news-aicpa-stablecoin-controls-criteria.html), which may help if you need to assess an issuer.
 
@@ -29,4 +29,4 @@ Earlier in the year the AICPA published [criteria for evaluating stablecoin cont
 
 ## Sources
 
-- [FASB news release (August 18, 2026)](https://fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposal-to-enhance-cash-equivalents-disclosures-and-clarify-the-cash-equivalents-evaluation-for-certain-digital-assets-425287)
+- [FASB proposed Accounting Standards Update, Statement of Cash Flows (Topic 230) (August 18, 2026, PDF)](https://storage.fasb.org/Proposed%20ASU%20Statement%20of%20Cash%20Flows%20%28Topic%20230%29.pdf)

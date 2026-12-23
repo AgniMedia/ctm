@@ -1,5 +1,6 @@
 """Every page after the homepage, in the v2 trade news layout. Content is unchanged from the first build."""
 import os
+import launch
 from build import OUT
 import markdown
 from photos import PHOTOS, img_path
@@ -196,10 +197,10 @@ def briefing_issue():
 <div class="cols">
 <article class="art">
 <span class="cat">The Briefing \u00b7 {e(BRIEFING_ISSUE["label"])}</span>
-<h1>The Briefing: AI in the close, a smaller PCAOB budget and a new debt proposal</h1>
+<h1>The Briefing: a new debt proposal, QC 1000 takes effect and a smaller PCAOB budget</h1>
 <div class="byline"><span>{e(BRIEFING_ISSUE["date"])}</span><span>5 min read</span></div>
 <div class="samplebox">Preview issue. It shows how the weekly email reads on the web; the stories, number and appointments are real.</div>
-<div class="body"><p>Good morning. This week: the SEC's statement on AI in financial reporting, the PCAOB's 2027 budget, FASB's semiannual reporting project and debt proposal, and a new quality control standard for your auditors.</p>
+<div class="body"><p>Good morning. This week: FASB's debt proposal and its new reporting frequency project, a new quality control standard for your auditors, FASB's 2027 XBRL taxonomies and the PCAOB's 2027 budget.</p>
 <h2>Five stories</h2></div>
 <ol style="list-style:none;padding:0;margin:0">{items}</ol>
 <div class="body"><h2>Number of the week</h2></div>
@@ -220,12 +221,13 @@ def briefing_page():
              ("On the Move", "New CFO, controller and chief accounting officer appointments, each linked to the company's filing or announcement."),
              ("One partner slot", "At most one paid item, always labeled.")]
     rows = "".join(f'<tr><td><b>{e(t)}</b></td><td>{e(d)}</td></tr>' for t, d in parts)
-    body = f"""{phead("The Briefing", "A five-minute email for controllers and their teams, every Wednesday at 6 AM ET. Free.", "The Briefing", "Newsletter")}
+    past = "" if launch.live() else f"""<section class="col"><div class="sh"><h2>Past issues</h2></div>
+<ul class="list"><li><a href="briefing-issue-1.html">{ph("briefing-1")}</a><div><span class="cat">{e(BRIEFING_ISSUE["label"])}</span><h3><a href="briefing-issue-1.html">A new debt proposal, QC 1000 takes effect and a smaller PCAOB budget</a></h3><p class="meta">{e(BRIEFING_ISSUE["date"])}</p></div></li></ul></section>"""
+    body = f"""{phead("The Briefing", "A five-minute email for controllers and their teams. It launches soon and will go out on Wednesdays. Free.", "The Briefing", "Newsletter")}
 <div class="wrap main"><div class="cols">
 <div>
 <section class="col sec"><div class="sh"><h2>What each issue holds</h2></div><table><tbody>{rows}</tbody></table></section>
-<section class="col"><div class="sh"><h2>Past issues</h2></div>
-<ul class="list"><li><a href="briefing-issue-1.html">{ph("briefing-1")}</a><div><span class="cat">{e(BRIEFING_ISSUE["label"])}</span><h3><a href="briefing-issue-1.html">AI in the close, a smaller PCAOB budget and a new debt proposal</a></h3><p class="meta">{e(BRIEFING_ISSUE["date"])}</p></div></li></ul></section>
+{past}
 </div>
 <aside class="side">{signup(fid="p1")}{adbox()}</aside>
 </div></div>"""
@@ -238,11 +240,11 @@ def moves_page():
 <div>
 <section class="col sec" id="cfo"><div class="sh"><h2>CFO moves, {e(MOVES_MONTH)}</h2></div><div class="scroll">{moves_table(CFO_MOVES)}</div></section>
 <section class="col sec" id="accounting"><div class="sh"><h2>Controller and CAO moves, {e(MOVES_MONTH)}</h2></div><div class="scroll">{moves_table(ACCT_MOVES)}</div>
-<p class="note">Public companies report officer changes, including principal accounting officers, under Item 5.02 of Form 8-K. Each entry links to the filing or release it comes from.</p></section>
+<p class="note">Public companies report changes in certain officers, including the principal accounting officer, under Item 5.02 of Form 8-K. Each entry links to the filing or release it comes from.</p></section>
 <section class="prose"><h2>Send an appointment</h2>
 <p>Listings are free. Send the person's name, new role, company, start date and a link to the public announcement through the <a href="contribute.html">contribute form</a>. We list appointments only once they are public.</p></section>
 </div>
-<aside class="side">{jobs_box()}{signup("Get On the Move by email", "Appointments arrive with the Briefing every Wednesday.", fid="m1")}{adbox()}</aside>
+<aside class="side">{jobs_box()}{signup("Get On the Move by email", "Appointments will also come with the Briefing on Wednesdays once it launches.", fid="m1")}{adbox()}</aside>
 </div></div>"""
     page("on-the-move.html", f"CFO and controller moves, {MOVES_MONTH} | Controller Today", body, current="on-the-move.html", form=True,
          desc=f"New CFO, controller and chief accounting officer appointments at US companies in {MOVES_MONTH}, each linked to its SEC filing or announcement.")
@@ -260,7 +262,7 @@ def jobs_page():
            'const f=b.dataset.f;document.querySelectorAll("tr[data-mode]").forEach(r=>{r.hidden=!(f==="all"||r.dataset.mode===f);});}));</script>')
     rows = "".join(f"<tr data-mode='{mode(j['where'])}'><td data-l='Role'><b><a href='{j['url']}'>{e(j['title'])}</a></b></td><td data-l='Company'>{e(j['company'])}</td><td data-l='Company size'>{e(j['size'])}</td>"
                    f"<td data-l='Location'>{e(j['where'])}</td><td data-l='Pay listed'>{e(j['pay'])}</td></tr>" for j in JOBS)
-    body = f"""{phead("Jobs", "Open controller, assistant controller and accounting director roles at mid-size and large US companies, linked to each company's own careers page. Updated every two weeks.", "Jobs", "Careers")}
+    body = f"""{phead("Jobs", "Open controller, assistant controller and accounting director roles at US companies, linked to each company's own careers page. Updated every two weeks.", "Jobs", "Careers")}
 <div class="wrap main"><div class="cols">
 <div>
 <section class="col sec"><div class="sh"><h2>Open roles, checked {e(JOBS_CHECKED)}</h2></div>
@@ -273,7 +275,7 @@ def jobs_page():
 <aside class="side">{moves_box(CFO_MOVES[:5], "CFO moves")}{signup(fid="j1")}</aside>
 </div></div>{fjs}"""
     page("jobs.html", "Controller jobs and accounting leadership roles", body, current="jobs.html", form=True,
-         desc="Open controller, assistant controller and chief accounting officer jobs, linked to each company's careers page and checked every two weeks.")
+         desc="Open controller, assistant controller and accounting director jobs, linked to each company's careers page and checked every two weeks.")
 
 
 def company_news():
@@ -295,7 +297,7 @@ def advertise():
     body = f"""{phead("Reach the in-house accounting team", "Controllers, chief accounting officers, assistant controllers, accounting managers, and AP, AR and close leads at US companies with $50M to $2B in revenue. They run the close and usually choose its tools.", "Advertise", "Advertise")}
 <div class="wrap main">
 <section class="prose sec"><h2>Who reads it</h2>
-<p>Readers sign up themselves: we never buy lists or send cold email. Controller Today is new, so we share the current subscriber count, open rate and job-title mix in the media kit rather than print a number that will be out of date next month.</p></section>
+<p>Readers sign up themselves: we never buy lists or send cold email. Controller Today launched in December 2026, so we don't publish subscriber or open-rate figures yet.</p></section>
 <div class="sh" id="partner-news"><h2>Formats and prices</h2></div>
 <div class="offers two sec">
 <div class="offer"><h3>Partner news</h3><p class="p">From $1,000</p><ul>
@@ -305,10 +307,9 @@ def advertise():
 <li>Published within 2 working days of payment</li></ul></div>
 <div class="offer later"><h3>Roundtables and the Index</h3><p class="p">On request</p><ul>
 <li>A 60-minute virtual roundtable with 8 to 12 controllers, plus a recap article</li>
-<li>Sponsorship of the quarterly survey of accounting teams</li>
-<li>Available once the list passes 1,000 subscribers</li></ul></div>
+<li>Sponsorship of the quarterly survey of accounting teams</li></ul></div>
 </div>
-<p class="note sec">Prices in US dollars, before any taxes. Display ads (728 x 90 and 300 x 250) are priced in the media kit.</p>
+<p class="note sec">Prices in US dollars, before any taxes. Display ads (728 x 90 and 300 x 250) are priced on request.</p>
 <div class="cols">
 <section class="prose"><h2>Rules for paid items</h2><ul>
 <li>Every paid item is labeled on the page, in lists and in email.</li>
@@ -317,14 +318,14 @@ def advertise():
 <li>Claims about a product are stated as the company's own.</li></ul>
 <h2>How buying works</h2>
 <ol class="steps"><li>Send your announcement or idea with the form.</li><li>We confirm the format and send an invoice.</li><li>Partner news goes live within 2 working days of payment.</li></ol></section>
-<aside class="side"><div class="box"><h3>Request the media kit</h3>
+<aside class="side"><div class="box"><h3>Ask about advertising</h3>
 <form data-form="kit" novalidate>
 <label for="k-name">Name</label><input id="k-name" name="name" autocomplete="name">
 <label for="k-email">Work email</label><input id="k-email" name="email" type="email" autocomplete="email">
 <label for="k-co">Company</label><input id="k-co" name="company" autocomplete="organization">
 <label for="k-want">What you'd like to promote</label><textarea id="k-want" name="want"></textarea>
-<button class="btn" type="submit">Request the media kit</button><p class="msg" role="status"></p>
-<p class="note">This form isn't connected yet, so nothing is sent from this preview.</p></form></div></aside>
+<button class="btn" type="submit">Send</button><p class="msg" role="status"></p>
+<p class="note">This form isn't connected yet, so nothing is sent.</p></form></div></aside>
 </div></div>"""
     page("advertise.html", "Advertise | Controller Today", body, form=True)
 
@@ -343,7 +344,7 @@ def contact_form(fid):
 <label for="{fid}-email">Work email</label><input id="{fid}-email" name="email" type="email" autocomplete="email">
 <label for="{fid}-msg">Message</label><textarea id="{fid}-msg" name="message"></textarea>
 <button class="btn" type="submit">Send</button><p class="msg" role="status"></p>
-<p class="note">This form isn't connected yet, so nothing is sent from this preview.</p></form>"""
+<p class="note">This form isn't connected yet, so nothing is sent.</p></form>"""
 
 
 def others():
@@ -354,18 +355,16 @@ def others():
 <p>How the close, reporting, controls and the accounting team are changing, with most attention on AI and new software. We treat AI as a question of spending and controls, not a tool review.</p>
 <h2>Who it's for</h2>
 <p>Controllers, chief accounting officers, assistant controllers, accounting managers, and AP, AR and close leads. Not CPA firms.</p>
-<h2>Who runs it</h2>
-<p class="samplebox">The editor's name and short bio go here before launch, along with the contributing editor, a former chief accounting officer.</p>
 <h2 id="standards">Editorial standards</h2>
 <h3>Numbers come with sources</h3><p>Every figure links to where it came from: a filing, an earnings call transcript, a named survey, a regulator's release or a public announcement.</p>
 <h3>Public sources only</h3><p>Our analysis is built from public material. We don't publish anonymous claims about named companies.</p>
-<h3>How we use AI</h3><p>AI tools may help with research and first drafts. A person checks and edits every piece before it is published.</p>
+<h3>How we use AI</h3><p>AI tools may help with research and first drafts. Every piece is checked against its sources before it is published.</p>
 <h2 id="paid">How we label paid work</h2>
 <ul><li>Paid items carry the label "Partner news · Paid" on the page, in every list and in email.</li>
 <li>The paying company is named on every paid item.</li>
 <li>Partner news sits in its own section and its own band on the homepage, apart from our analysis.</li>
 <li>Paying for partner news does not buy coverage, a review or a mention in our own reporting, and claims about a product are stated as the company's own.</li></ul>
-<h2 id="corrections">Corrections</h2><p>Send a correction through the contact page. Corrected pieces carry a dated note saying what changed, and corrections will be listed here once the site launches.</p>
+<h2 id="corrections">Corrections</h2><p>Send a correction through the contact page. Corrected pieces carry a dated note saying what changed.</p>
 </section>""")
     prose_page("contribute.html", "Contribute", "Contribute",
                "Three ways to get something in front of Controller Today's editors.",
@@ -375,16 +374,16 @@ def others():
 <div class="offer"><h3>An opinion pitch</h3><p class="p" style="font-size:22px">Free</p><p>For people who work in accounting teams. Vendors can use the partner formats instead.</p></div>
 </div>""", side=f'<div class="box"><h3>Send it to the editors</h3>{contact_form("cf")}</div>')
     prose_page("contact.html", "Contact", "Contact", "Questions, corrections and partnership enquiries.",
-               """<section class="prose"><h2>Email</h2><p class="samplebox">The contact email address will be set up before launch.</p>
-<h2>Corrections</h2><p>Tell us the page, what's wrong and your source. We reply to every correction.</p>
-<h2>Advertising</h2><p>See <a href="advertise.html">formats and prices</a>, or request the media kit there.</p></section>""",
+               """<section class="prose"><h2>Email</h2><p>Our contact email address isn't set up yet, and the forms on this site aren't connected, so we can't receive messages today.</p>
+<h2>Corrections</h2><p>Tell us the page, what's wrong and your source. We read every correction and fix confirmed errors.</p>
+<h2>Advertising</h2><p>See <a href="advertise.html">formats and prices</a>, or ask about advertising there.</p></section>""",
                side=f'<div class="box"><h3>Send a message</h3>{contact_form("ct")}</div>')
-    draft = '<p class="samplebox">Draft for the preview. This page needs legal review before launch.</p>'
+    draft = '<p class="samplebox">Still to be added after legal review: the name of the company that runs Controller Today.</p>'
     prose_page("privacy.html", "Privacy", "Legal", "How Controller Today handles the information you give it.",
                f"""<section class="prose">{draft}
 <h2>What we collect</h2><p>Your work email and role when you sign up for the Briefing, and whatever you send through our forms.</p>
-<h2>How we use it</h2><p>To send the email you signed up for, reply to you, and count readers in aggregate for the media kit. We don't sell your details or share them with partners.</p>
-<h2>Unsubscribing and deletion</h2><p>Every email has an unsubscribe link. You can ask us to delete your details through the contact page.</p>
+<h2>How we use it</h2><p>To send the email you signed up for, reply to you, and count readers in aggregate. We don't sell your details or share them with partners.</p>
+<h2>Unsubscribing and deletion</h2><p>Every email has an unsubscribe link. You can ask us to delete your details once our contact email is set up.</p>
 <h2>Services we use</h2><p>The email and form services will be named here once they are chosen.</p></section>""", side="")
     prose_page("terms.html", "Terms", "Legal", "The terms for using Controller Today.",
                f"""<section class="prose">{draft}
@@ -483,7 +482,7 @@ document.querySelectorAll('.chip').forEach(function(c){c.setAttribute('aria-pres
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div></div>
 <details class="az"><summary>All {len(E)} entries, A to Z</summary><div class="azlist">{az}</div></details>
 {secs}
-<p class="note">See something wrong or missing? <a href="contact.html">Tell us</a>. Last reviewed December 21, 2026.</p>
+<p class="note">See something wrong or missing? <a href="contact.html">Tell us</a>. Last reviewed December 23, 2026.</p>
 </div>{script}"""
     ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": "Controller Wiki", "url": f"{SITE_URL}/controller-wiki.html",
           "description": "The encyclopedia and glossary for controllers.",
@@ -500,8 +499,7 @@ def templates_pages():
         cards += (f'<article class="tcard"><h2><a href="{t["slug"]}.html">{e(t["title"])}</a></h2><p>{e(t["answer"])}</p>'
                   f'{meta}'
                   f'<p><a class="btn" href="assets/templates/{t["file"]}" download>Download</a> <a class="btn ghost" href="{t["slug"]}.html">What\'s inside</a></p></article>')
-    signnote = ('<div class="box signnote"><h3>Downloads are free</h3><p>In this preview every template downloads directly. When the newsletter service is connected, '
-                'this box is where a sign-up for The Briefing could go, offered next to the download rather than in front of it.</p></div>')
+    signnote = ('<div class="box signnote"><h3>Downloads are free</h3><p>Every template downloads directly, with no sign-up.</p></div>')
     body = f"""{phead("Templates", "Free Excel templates for the month-end close, reconciliations and accruals, and a Word resume template. Each has sample content marked in grey and a short how-to.", "Templates", "Tools")}
 <div class="wrap main"><div class="cols"><section class="col"><div class="tgrid">{cards}</div>
 <p class="note">We made these templates ourselves. They are free to use and change. Check the results before you rely on them.</p></section>
@@ -565,14 +563,14 @@ def key_dates_page():
 document.querySelectorAll('.kdtools .chip').forEach(function(c){c.setAttribute('aria-pressed',c.dataset.c===cur);});
 document.querySelectorAll('table.kd tr[data-c]').forEach(function(t){t.hidden=!!cur&&t.dataset.c!==cur;});
 document.querySelectorAll('table.kd').forEach(function(t){var v=t.querySelector('tr[data-c]:not([hidden])');t.hidden=!v;t.previousElementSibling.hidden=!v;});});});})();</script>"""
-    intro = ("SEC filing deadlines, new accounting and auditing standards, open comment periods, federal tax dates and finance events from now through 2027, each linked to the regulator's or organizer's own page.")
+    intro = ("SEC filing deadlines, new accounting and auditing standards, open comment periods, federal tax dates and finance events from now into 2028, each linked to the regulator's or organizer's own page.")
     body = f"""{phead("Key dates for controllers", intro, "Key dates", "Tools")}
 <div class="wrap main"><div class="cols"><section class="col">
 <div class="box keyassume"><h3>Read this first</h3><ul>
 <li>Filing and tax dates assume a December 31 year-end. Companies with another year-end should count from their own date.</li>
 <li>When a deadline falls on a weekend or federal holiday, it moves to the next business day. We have already applied that rule and say so where it changed a date.</li>
 <li>Standards dates show the first day of the year the standard applies to a calendar-year company.</li>
-<li>Checked December 21 and 22, 2026. Rules and events can change, so confirm on the linked page before you rely on a date.</li></ul></div>
+<li>Checked December 23, 2026. Rules and events can change, so confirm on the linked page before you rely on a date.</li></ul></div>
 <h2>Applies now</h2><ul class="links">{now}</ul>
 <div class="kdtools"><span class="meta">Show only:</span>{chips}<a class="btn ghost" href="assets/controller-today-key-dates.ics" download>Add all to your calendar (.ics)</a></div>
 {groups}
@@ -592,7 +590,7 @@ def software_page():
                  f'<div class="tblwrap"><table class="sw"><thead><tr><th>Tool</th><th>What the vendor says it does</th><th>ERPs named on its site</th><th>Who it says it serves</th><th>Pricing</th></tr></thead><tbody>{rows}</tbody></table></div></section>')
     method = ("<h2>How we chose and checked these tools</h2><ul>"
               "<li>We picked tools that are widely named in close, reporting, lease and AP software for US mid-size companies. The list is not complete, and leaving a tool out says nothing about it.</li>"
-              "<li>Every fact comes from the vendor's own website, checked December 21 and 22, 2026, and is described in our words. Where a site doesn't publish prices, we say so.</li>"
+              "<li>Every fact comes from the vendor's own website, checked December 23, 2026, and is described in our words. Where a site doesn't publish prices, we say so.</li>"
               "<li>We have not tested any of these tools, so there are no scores, ratings or rankings. Tools are listed alphabetically within each category.</li>"
               "<li>No vendor paid to be listed. If we ever sell placements on this page, they will be labeled as paid, as all our <a href=\"about.html#paid\">paid work</a> is.</li>"
               "<li>Vendors can send corrections through our <a href=\"contact.html\">contact page</a>.</li></ul>")

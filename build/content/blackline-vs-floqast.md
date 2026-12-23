@@ -21,7 +21,7 @@ BlackLine vs FloQast comes down to scope. BlackLine lists consolidation, interco
 
 ## The two companies
 
-BlackLine is listed on Nasdaq. It reported 2025 revenue of $700.4 million and 4,394 customers at December 31, 2025, in its [results release](https://investors.blackline.com/news-releases/news-release-details/blackline-announces-fourth-quarter-and-full-year-2025-financial). FloQast is private and doesn't publish audited figures; its home page says more than 3,500 companies use it. One number is audited and the other is a marketing claim, so don't read much into the gap.
+BlackLine is listed on Nasdaq. It reported 2025 revenue of $700.4 million and 4,394 customers at December 31, 2025, in its [results release](https://investors.blackline.com/news-releases/news-release-details/blackline-announces-fourth-quarter-and-full-year-2025-financial). FloQast is private and doesn't publish financial results; its home page says more than 3,500 companies use it. One number comes from a public company's results release and the other is a marketing claim, so don't read much into the gap.
 
 ## BlackLine vs FloQast, module by module
 
@@ -52,9 +52,9 @@ On the features both list, reconciliations, matching and journal entries, the pr
 
 ## What drives the price
 
-Neither company publishes prices. From each vendor's pages and BlackLine's filings, the quote usually moves with:
+Neither company publishes prices. Quotes for close software usually move with:
 
-- **Users and roles.** Count preparers, reviewers and auditors who need read access separately; some contracts price them differently.
+- **Users and roles.** Count preparers, reviewers and auditors who need read access separately; some contracts price them differently. FloQast's [pricing page](https://floqast.com/pricing) says it has no per-user fees.
 - **Modules.** Each added module (matching, intercompany, controls) is a line on the order form.
 - **Pricing model.** BlackLine reported that 11% of its eligible recurring revenue was on platform pricing at the end of 2025. Ask which model your quote uses.
 - **Implementation.** Ask whether templates, ERP connection and data load are in the subscription or a separate services fee.
@@ -63,13 +63,13 @@ Ask both vendors for year-one, year-two and year-three totals in writing, with t
 
 ## A third option for small NetSuite teams
 
-If you are on NetSuite and mostly need reconciliations, a checklist and flux, [Numeric](https://www.numeric.io/financial-close-software) is worth a call. It names NetSuite and Xero, says it serves "hundreds of accounting teams" at mostly high-growth companies, and lists close, reconciliations, flux and cash matching. NetSuite also sells its own [Account Reconciliation add-on](https://www.netsuite.com/portal/products/erp/financial-management/finance-accounting/account-reconciliation-software.shtml). Our [BlackLine alternatives](blackline-alternatives.html) and [FloQast alternatives](floqast-alternatives.html) pages compare the wider field.
+If you are on NetSuite and mostly need reconciliations, a checklist and flux, [Numeric](https://www.numeric.io/financial-close-software) is worth a call. It names NetSuite and Xero, says it is trusted by "hundreds of accounting teams" and is ideal for high-growth companies, and lists close, reconciliations, flux and cash matching. NetSuite also sells its own [Account Reconciliation add-on](https://www.netsuite.com/portal/products/erp/financial-management/finance-accounting/account-reconciliation-software.shtml). Our [BlackLine alternatives](blackline-alternatives.html) and [FloQast alternatives](floqast-alternatives.html) pages compare the wider field.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BlackLine or FloQast. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">Preview: no sponsor is booked.</p></div>
+<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BlackLine or FloQast. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
 
 ## How we compared them
 
-Every entry in the table comes from BlackLine's and FloQast's own websites, or BlackLine's results release, checked on December 22, 2026. We haven't used either product, and neither company paid to appear here. Module names are the vendors' own. We recheck the page every quarter.
+Every entry in the table comes from BlackLine's and FloQast's own websites, or BlackLine's results release, checked on December 23, 2026. We haven't used either product, and neither company paid to appear here. Module names are the vendors' own.
 
 ## FAQ
 
@@ -87,5 +87,6 @@ Every entry in the table comes from BlackLine's and FloQast's own websites, or B
 - [BlackLine website, products](https://www.blackline.com/)
 - [FloQast, ERP integrations and products](https://floqast.com/integrations-erps)
 - [FloQast home page](https://floqast.com/)
+- [FloQast, pricing](https://floqast.com/pricing)
 - [Numeric, financial close software](https://www.numeric.io/financial-close-software)
 - [NetSuite, Account Reconciliation](https://www.netsuite.com/portal/products/erp/financial-management/finance-accounting/account-reconciliation-software.shtml)

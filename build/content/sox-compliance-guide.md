@@ -14,7 +14,7 @@ description: 'SOX compliance for mid-size public companies: what Sections 302 an
 dek: What Sections 302 and 404 require, which companies need an auditor's opinion on controls, how management runs its assessment, and where mid-size companies most often fall short.
 why: For a public company, the controller usually owns the control environment that the CEO and CFO certify every quarter. Knowing exactly what the rules require keeps the program the right size.
 ---
-SOX compliance starts with the Sarbanes-Oxley Act, which requires every public company to maintain internal control over financial reporting (ICFR), have the CEO and CFO certify it every quarter, and have management assess it every year. Only accelerated and large accelerated filers also need their auditor's opinion on those controls. Since 2020, many smaller reporting companies with revenue under $100 million are not accelerated filers, so they don't need the auditor's opinion, though they still need management's assessment.
+SOX compliance starts with the Sarbanes-Oxley Act, which requires every public company to maintain internal control over financial reporting (ICFR), have the CEO and CFO certify it every quarter, and have management assess it every year. Only accelerated and large accelerated filers also need their auditor's opinion on those controls. Since 2020, smaller reporting companies with annual revenue under $100 million are not accelerated filers, so they don't need the auditor's opinion, though they still need management's assessment.
 
 This guide explains what each part of the law requires, how to tell which rules apply to your company, how management's assessment works, and the problems that most often lead to a material weakness.
 
@@ -48,7 +48,9 @@ The 2020 amendments to the SEC's filer definitions removed companies that qualif
 Two more exceptions:
 
 - **Newly public companies** don't need management's report or the auditor's opinion in their first annual report after the IPO.
-- **Emerging growth companies** under the JOBS Act are exempt from 404(b) while they keep that status, which can last up to five years after the IPO.
+- **Emerging growth companies** under the JOBS Act are exempt from 404(b) while they keep that status, which can last until the end of the fiscal year after the fifth anniversary of the IPO.
+
+On May 19, 2026, the SEC proposed raising the large accelerated filer threshold from $700 million to $2 billion. Under the proposal, all non-accelerated filers would be exempt from the auditor's ICFR attestation. It is still a proposal, so the thresholds above apply today.
 
 Your filer status also sets your [10-K and 10-Q deadlines](10-k-10-q-filing-deadlines.html).
 
@@ -89,7 +91,7 @@ For a mid-size company, these are the gaps worth checking first:
 
 ## New in 2026: AI tools in ICFR
 
-On December 3, 2026, the SEC's chief accountant published a staff statement on using AI, which it calls "super intelligence," in financial reporting. It creates no new rules but says AI tools that feed the financial statements belong in the ICFR risk assessment, and links the risks to the 302 and 906 certifications. Our guide to [what the statement means for ICFR](ai-financial-reporting-icfr.html) covers it in detail.
+On December 3, 2026, the SEC's chief accountant published a staff statement on using AI, which it calls "super intelligence," in financial reporting. It creates no new rules but says AI tools that could cause a misstatement are likely relevant to the ICFR risk assessment, and links the risks to the 302 and 906 certifications. Our guide to [what the statement means for ICFR](ai-financial-reporting-icfr.html) covers it in detail.
 
 ## Right-sizing your SOX compliance program
 
@@ -110,13 +112,17 @@ A SOX program can grow far beyond what the rules require. To keep it proportiona
 
 **Do private companies need SOX compliance?** No. SOX applies to SEC registrants. Private companies preparing for an IPO or sale often build SOX-style controls anyway.
 
-**Do smaller reporting companies need an auditor's ICFR opinion?** Not if they are non-accelerated filers. Many smaller reporting companies with revenue under $100 million are non-accelerated filers under the 2020 rules.
+**Do smaller reporting companies need an auditor's ICFR opinion?** Not if they are non-accelerated filers. Smaller reporting companies with annual revenue under $100 million are non-accelerated filers under the 2020 rules.
 
 **How long does a first SOX program take to build?** It depends on the company. Many teams give themselves a full year before the first required assessment.
+
+*Correction, December 23, 2026: An earlier version said many smaller reporting companies with revenue under $100 million aren't accelerated filers, said emerging growth company status lasts up to five years after the IPO, and said the SEC chief accountant's statement puts AI tools in the ICFR risk assessment. The rule excludes all such companies, the status lasts until the end of the fiscal year after the fifth anniversary of the IPO, and the statement says such tools are likely relevant to that assessment. We also added the SEC's May 2026 filer status proposal.*
 
 ## Sources
 
 - [SEC, Accelerated Filer and Large Accelerated Filer Definitions: small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/accelerated-filer-large-accelerated-filer-definitions)
 - [SEC, final rule on ICFR in Exchange Act periodic reports of non-accelerated filers and newly public companies (2006)](https://www.sec.gov/rules/2006/08/internal-control-over-financial-reporting-exchange-act-periodic-reports-non)
+- [SEC press release 2026-46, filer status and registered offering proposals (May 19, 2026)](https://www.sec.gov/newsroom/press-releases/2026-46-sec-proposes-transformative-reforms-help-public-companies-conduct-registered-offerings-simplify)
+- [SEC, proposed rule on emerging growth company accommodations and filer status, Release 33-11419 (File No. S7-2026-18)](https://www.sec.gov/rules-regulations/2026/05/s7-2026-18)
 - [KPMG, Trends in material weaknesses (2026)](https://kpmg.com/us/en/articles/2026/trends-material-weaknesses.html)
 - [SEC, Responsible Use of Super Intelligence in Financial Reporting (December 3, 2026)](https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326)

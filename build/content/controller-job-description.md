@@ -76,7 +76,7 @@ A CPA license is common and often required at public companies and in roles with
 | BLS, financial managers (includes controllers), May 2025 | Median $166,570 a year |
 | Robert Half 2027 Salary Guide, corporate controller, national | $154,500 low, $187,500 mid, $216,250 high |
 
-The BLS figure covers all financial managers, not only controllers. Robert Half's low figure is for people new to the role and the high figure for people with extensive experience and specialized skills. Pay also varies with location, company size, industry and whether the company is public. Bonus and equity aren't included in these figures.
+The BLS figure covers all financial managers, not only controllers. Robert Half's low figure is for people new to the role and the high figure for people with extensive experience and advanced skills. Pay also varies with location, company size, industry and whether the company is public.
 
 BLS projects financial manager jobs to grow 10% from 2025 to 2035, which it calls much faster than average. See the [controller career path](controller-career-path.html) for how pay grows with each level.
 

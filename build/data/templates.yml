@@ -52,7 +52,7 @@ templates:
   - Enter last month's closing balance as this month's opening balance for each accrual.
   - Enter new accruals as positive amounts, and reversals and matched invoices as negative amounts.
   - Type the GL balance. The difference should be zero; investigate anything flagged as aged.
-  example: The sample includes a consulting accrual from September with $18,000 still open at December 31. At 92 days old it is flagged, which usually means the invoice was booked to another account.
+  example: The sample includes a consulting accrual from September with $18,000 still open at December 31. At 92 days old it is flagged, which can mean the invoice was booked to another account.
   guide_url: accrual-accounting.html
   guide_label: Accrual accounting in the monthly close
 - slug: financial-controller-checklist-template
@@ -80,7 +80,7 @@ templates:
   title: Financial controller resume template (Word)
   answer: A free one-page Word resume template for financial controllers, with a plain layout that applicant tracking systems can read and sample lines written as results.
   inside:
-  - "Standard headings in the order hiring CFOs scan: Summary, Core skills, Experience, Systems, Certifications, Education"
+  - "Standard headings: Summary, Core skills, Experience, Systems, Certifications, Education"
   - Sample experience lines written as results with numbers, such as close days cut and audit adjustments reduced
   - Every fact to replace in [brackets], and sample wording in grey so you can see what is still to change
   - A single column with no tables or text boxes, so applicant tracking software reads it in order

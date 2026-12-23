@@ -3,8 +3,8 @@ title: PCAOB comfort letters proposal would drop the 135-day convention
 slug: news-pcaob-comfort-letters-proposal
 kind: news
 hub: reporting
-date: Nov 16, 2026
-iso: '2026-11-16'
+date: Nov 3, 2026
+iso: '2026-11-03'
 added: '2026-12-21'
 month: 2026-11
 live_day: 2
@@ -16,9 +16,9 @@ why: If your company issues debt or equity, comfort letters affect offering timi
 ---
 The PCAOB comfort letters proposal matters to any company that issues debt or equity.
 
-The PCAOB proposed amendments to AS 6101, Letters for Underwriters and Certain Other Requesting Parties, on November 16, 2026. Comments are due January 4, 2027.
+The PCAOB proposed amendments to AS 6101, Letters for Underwriters and Certain Other Requesting Parties, on November 3, 2026. Comments are due January 4, 2027.
 
-The main change would remove the 135-day convention, under which auditors don't give negative assurance on changes after the latest reviewed financial statements once more than 135 days have passed. That convention often sets the window for launching an offering.
+The main change would remove the 135-day convention, under which auditors give negative assurance on later changes only if less than 135 days have passed since the end of the most recent audited or reviewed period. That convention often sets the window for launching an offering.
 
 **Related:** [SEC filer status proposal would raise the large accelerated filer bar to $2 billion](news-sec-filer-status-proposal.html); [PCAOB standard-setting agenda opens to public input for the first time](news-pcaob-standard-setting-agenda-rfc.html).
 
@@ -26,4 +26,4 @@ The main change would remove the 135-day convention, under which auditors don't 
 
 ## Sources
 
-- [PCAOB news release (November 16, 2026)](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters)
+- [PCAOB news release (November 3, 2026)](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters)

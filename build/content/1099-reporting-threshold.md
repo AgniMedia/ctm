@@ -11,7 +11,7 @@ live_day: 7
 keyword: 1099 reporting threshold
 seo_title: '1099 reporting threshold for 2026 payments: $2,000'
 description: The 1099 reporting threshold is $2,000 for 2026 payments, up from $600. What accounts payable should change in vendor setup, W-9s and year-end filing.
-dek: Payments made in 2026 need a Form 1099-NEC or 1099-MISC only at $2,000 or more. What accounts payable should change in vendor setup, W-9 collection and the January 2027 filing.
+dek: Payments made in 2026 need a Form 1099-NEC or 1099-MISC only at $2,000 or more. What accounts payable should change in vendor setup, W-9 collection and the early 2027 filing.
 why: The first filings under the new threshold are due in early 2027, and vendor master data set up for $600 will flag the wrong vendors.
 ---
 The federal 1099 reporting threshold for Forms 1099-NEC and 1099-MISC is **$2,000 for payments made after December 31, 2025**, up from $600. The 2025 tax law known as the One Big Beautiful Bill Act made the change, and the threshold will be indexed for inflation starting in 2027. The IRS published [proposed regulations](news-irs-1099-proposed-regulations.html) in April 2026 setting out the details.
@@ -82,5 +82,6 @@ Gross proceeds paid to attorneys are reported in their own box with their own ru
 ## Sources
 
 - [Federal Register, proposed rule REG-113229-25 (April 17, 2026)](https://www.federalregister.gov/documents/2026/04/17/2026-07519/increase-in-threshold-for-requiring-information-reporting-with-respect-to-certain-payees-extension)
-- [CPA Practice Advisor, What the new 1099 reporting rules mean (September 1, 2026)](https://www.cpapracticeadvisor.com/2026/09/01/what-the-new-1099-reporting-rules-mean/189451/)
+- [IRS, Form 1099-K FAQs: General information](https://www.irs.gov/newsroom/form-1099-k-faqs-general-information)
+- [Massachusetts DOR, Reporting requirements for third party settlement organizations](https://www.mass.gov/info-details/massachusetts-reporting-requirements-for-third-party-settlement-organizations-form-m)
 - [IRS, Instructions for Forms 1099-MISC and 1099-NEC](https://www.irs.gov/instructions/i1099mec)

@@ -1,7 +1,7 @@
 term: Accrual accounting
 group: Close and bookkeeping
 order: 2
-answer: Recording revenue when it is earned and expenses when they are incurred, whenever cash moves. It is required for GAAP financial statements.
+answer: Recording revenue when it is earned and expenses when they are incurred, whatever the date cash changes hands. It is required for GAAP financial statements.
 for_controllers: Most month-end adjustments are accruals, and weak accrual estimates cause most month-to-month swings.
 example: null
 related:

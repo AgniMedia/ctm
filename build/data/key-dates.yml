@@ -5,29 +5,29 @@ dates:
   what: "Comments due: PCAOB proposal to update auditor comfort letter rules (AS 6101)"
   who: Companies that issue securities, and their auditors
   link: news-pcaob-comfort-letters-proposal.html
-  source_name: PCAOB news release, Nov 16, 2026
+  source_name: PCAOB news release, Nov 3, 2026
   source_url: "https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-seeks-stakeholder-feedback-on-proposal-to-update-rules-related-to-auditor-comfort-letters"
 - d: '2027-01-04'
   cat: comments
   what: "Comments due: FASB proposal replacing the fixed-for-fixed test (ASC 815-40 indexation)"
   who: Companies with warrants or convertible instruments
   link: news-fasb-indexation-proposal.html
-  source_name: FASB news release, Nov 4, 2026
-  source_url: "https://fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposed-targeted-improvements-to-indexation-guidance-425800"
+  source_name: FASB proposed ASU (exposure draft), Nov 2, 2026 (PDF)
+  source_url: "https://storage.fasb.org/Proposed%20ASU%20Derivatives%20and%20Hedging%E2%80%94Contracts%20in%20Entity%27s%20Own%20Equity%20%28Subtopic%20815-40%29%E2%80%94Targeted%20Improvements%20to%20Indexation.pdf"
 - d: '2027-01-11'
   cat: comments
   what: "Comments due: FASB equity method proposal (Topic 323)"
-  who: Companies with joint ventures, LLC or partnership interests
+  who: Companies with equity method investments
   link: news-fasb-equity-method-proposal.html
-  source_name: KPMG summary of the FASB proposal
-  source_url: "https://kpmg.com/us/en/frv/reference-library/2026/fasb-proposes-targeted-improvements-equity-method-accounting.html"
+  source_name: FASB proposed ASU (exposure draft), Oct 28, 2026 (PDF)
+  source_url: "https://storage.fasb.org/Proposed%20ASU%20Investments%E2%80%94Equity%20Method%20and%20Joint%20Ventures%20(Topic%20323)%E2%80%94Equity%20Method%20of%20Accounting%E2%80%94Targeted%20Improvements.pdf"
 - d: '2027-01-15'
   cat: comments
   what: "Comments due: proposed 2027 SOC 2 trust services criteria"
   who: Companies that buy or provide SOC 2 reports
   link: news-soc-2-criteria-2027-exposure.html
-  source_name: AICPA exposure drafts
-  source_url: "https://www.aicpa-cima.com/resources/download/aicpa-exposure-drafts-proposed-2027-soc-2-trust-services-criteria-and-description-criteria"
+  source_name: AICPA news release, Oct 28, 2026
+  source_url: "https://www.aicpa-cima.com/news/article/aicpa-proposes-update-of-soc-2-r-trust-services-criteria-to-enhance-the-relevance-usability-and-value-of-cpas-reports"
 - d: '2027-01-01'
   cat: standards
   what: ASU 2026-01 (paid-in-kind preferred dividends) takes effect for calendar-year companies
@@ -39,9 +39,9 @@ dates:
   cat: standards
   what: ASU 2024-03 expense disaggregation (DISE) applies to calendar-year annual statements for 2027; interim periods from 2028
   who: Public business entities
-  link: gaap-accounting.html
-  source_name: Deloitte, FASB clarifies effective date of DISE (Jan 2025)
-  source_url: "https://dart.deloitte.com/USDART/home/news/all-news/2025/jan/fasb-effective-date-asu-disaggregation-income-statement"
+  link: null
+  source_name: FASB, ASU 2025-01 (PDF)
+  source_url: "https://storage.fasb.org/ASU%202025-01.pdf"
 - d: '2027-02-01'
   cat: tax
   what: Forms W-2 and 1099-NEC due to recipients and the government for 2026 (January 31 is a Sunday)
@@ -70,8 +70,8 @@ dates:
   what: Form 10-K due for large accelerated filers with a December 31, 2026 year-end (60 days)
   who: Large accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-K, General Instruction A(2) (PDF)
+  source_url: "https://www.sec.gov/files/form10-k.pdf"
 - d: '2027-03-15'
   cat: tax
   what: Forms 1065 and 1120-S due for calendar-year partnerships and S corporations
@@ -84,15 +84,15 @@ dates:
   what: Form 10-K due for accelerated filers with a December 31, 2026 year-end (75 days)
   who: Accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-K, General Instruction A(2) (PDF)
+  source_url: "https://www.sec.gov/files/form10-k.pdf"
 - d: '2027-03-31'
   cat: sec
   what: Form 10-K due for non-accelerated filers with a December 31, 2026 year-end (90 days)
-  who: Non-accelerated filers, including smaller reporting companies
+  who: Non-accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-K, General Instruction A(2) (PDF)
+  source_url: "https://www.sec.gov/files/form10-k.pdf"
 - d: '2027-04-15'
   cat: tax
   what: Form 1120 due for calendar-year C corporations; first 2027 estimated tax installment
@@ -126,8 +126,8 @@ dates:
   what: Form 10-Q for the quarter ending March 31, 2027 due for large accelerated and accelerated filers (40 days)
   who: Large accelerated and accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-Q, General Instruction A.1 (PDF)
+  source_url: "https://www.sec.gov/files/form10-q.pdf"
 - d: '2027-05-17'
   cat: sec
   what: Form 10-Q for the quarter ending March 31, 2027 due for non-accelerated filers (45 days; May 15 is a Saturday)
@@ -170,8 +170,8 @@ dates:
   what: Form 10-Q for the quarter ending June 30, 2027 due for large accelerated and accelerated filers
   who: Large accelerated and accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-Q, General Instruction A.1 (PDF)
+  source_url: "https://www.sec.gov/files/form10-q.pdf"
 - d: '2027-08-16'
   cat: sec
   what: Form 10-Q for the quarter ending June 30, 2027 due for non-accelerated filers (August 14 is a Saturday)
@@ -207,8 +207,8 @@ dates:
   what: Form 10-Q for the quarter ending September 30, 2027 due for large accelerated and accelerated filers
   who: Large accelerated and accelerated filers
   link: 10-k-10-q-filing-deadlines.html
-  source_name: SEC Release 33-8644, filing deadlines by filer type
-  source_url: "https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports"
+  source_name: SEC Form 10-Q, General Instruction A.1 (PDF)
+  source_url: "https://www.sec.gov/files/form10-q.pdf"
 - d: '2027-11-15'
   cat: sec
   what: Form 10-Q for the quarter ending September 30, 2027 due for non-accelerated filers (November 14 is a Sunday)
@@ -229,8 +229,8 @@ dates:
   what: ASU 2025-06 (internal-use software) and ASU 2026-02 (environmental credits, public business entities) take effect for calendar-year companies
   who: "ASU 2025-06: all entities. ASU 2026-02: public business entities; others a year later"
   link: asu-2025-06-internal-use-software.html
-  source_name: FASB news release on ASU 2026-02
-  source_url: "https://fasb.org/news-and-meetings/in-the-news/fasb-issues-standard-that-improves-financial-accounting-for-and-disclosure-of-environmental-credits-and-environmental-credit-obligations-424442"
+  source_name: FASB, ASU 2026-02 (PDF)
+  source_url: "https://storage.fasb.org/ASU%202026-02.pdf"
 - d: '2028-12-31'
   cat: standards
   what: SAS 150 (external confirmations) and SAS 151 (fraud) apply to audits of periods ending on or after December 15, 2028

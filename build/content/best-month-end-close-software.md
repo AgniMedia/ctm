@@ -25,7 +25,7 @@ The best month-end close software for a mid-size company is usually decided by i
 |---|---|---|
 | NetSuite, one to a few entities | [FloQast](https://floqast.com/integrations-erps), [Numeric](https://www.numeric.io/financial-close-software) | Both name NetSuite; both cover checklist, reconciliations and flux |
 | NetSuite, want to stay in one system | [NetSuite Account Reconciliation](https://www.netsuite.com/portal/products/erp/financial-management/finance-accounting/account-reconciliation-software.shtml) | An add-on module with matching and a close task calendar |
-| Sage Intacct | [Sage Intacct Close Automation](https://www.sage.com/en-us/sage-business-cloud/intacct/product-capabilities/extended-capabilities/close-automation/), FloQast | Sage says its tool is built into the ERP; FloQast names Sage Intacct |
+| Sage Intacct | FloQast, [Sage Intacct Close Automation](https://www.sage.com/en-us/sage-business-cloud/intacct/product-capabilities/extended-capabilities/close-automation/) | FloQast names Sage Intacct; Sage says its tool is built into the ERP |
 | Microsoft Dynamics, Workday or several ERPs | FloQast, [Trintech Adra](https://www.trintech.com/adra/balancer/) | Both list several of these ERPs |
 | High-volume matching, mid-market | Trintech Adra | Trintech describes Adra as reconciliation software for mid-market companies |
 | Large group, many entities, intercompany | [BlackLine](https://www.blackline.com/), [Trintech Cadency](https://www.trintech.com/cadency) | Both list intercompany products alongside the close |
@@ -45,27 +45,27 @@ If none applies, start with our free [month-end close checklist template](month-
 
 ## Notes on each tool
 
-**FloQast.** Lists close checklist, reconciliations, AI matching, journal entries, flux explanations and a SOX controls product, and names nine ERPs on its integrations page, from QuickBooks to SAP. Its home page says 3,500+ companies use it. No public prices.
+**FloQast.** Lists close checklist, reconciliations, AI matching, journal entries, flux explanations and a SOX controls product, and names ERPs on its integrations page from QuickBooks to SAP. Its home page says 3,500+ companies use it. No public prices.
 
-**Numeric.** Built for teams on NetSuite or Xero; its customer logos are mostly software and fintech companies. Lists close checklist, reconciliations with materiality thresholds, flux analysis, cash matching and journal entry automation, and says it is used by "hundreds of accounting teams". No public prices.
+**Numeric.** Says it is ideal for high-growth companies on NetSuite and Xero; its customer logos are mostly software and fintech companies. Lists close checklist, reconciliations with materiality thresholds, flux analysis, cash matching and journal entry automation, and says it is used by "hundreds of accounting teams". No public prices.
 
 **NetSuite Account Reconciliation.** An add-on module, not part of base NetSuite. Covers bank, card, intercompany and subledger reconciliations, rule-based matching from one-to-one to many-to-many, and close scheduling. NetSuite says it is sold on an annual license with a one-time implementation fee.
 
 **Sage Intacct Close Automation.** Checklists with owners and dependencies, subledger reconciliation reports, variance analysis and anomaly detection, with an AI agent that Sage says won't post entries without approval. The page doesn't say whether it is included in a Sage Intacct subscription, so ask.
 
-**Trintech Adra.** Reconciliation software Trintech pitches at mid-market companies. Low-risk accounts can be certified automatically under threshold rules, and preparers are alerted if a certified balance changes.
+**Trintech Adra.** Reconciliation software Trintech pitches at mid-market companies. Low-risk accounts can be reconciled automatically under configurable threshold rules, and the preparer and approver are alerted if a certified balance changes.
 
 **BlackLine.** The broadest suite here: close, consolidation, intercompany and invoice-to-cash. A public company with 4,394 customers at the end of 2025. Most useful when you will use more than reconciliations.
 
 **Trintech Cadency.** Trintech's product for large enterprises, with reconciliation, matching, close management, journal entries and intercompany modules, and prebuilt connectors for SAP, Oracle and NetSuite.
 
-Oracle Account Reconciliation is left off this shortlist because it is sold as part of Oracle Cloud EPM, which few mid-size companies run. It appears on our [account reconciliation software](account-reconciliation-software.html) page.
+Oracle Account Reconciliation is left off this shortlist because Oracle sells it as part of Oracle Cloud EPM. It appears on our [account reconciliation software](account-reconciliation-software.html) page.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the shortlist. A sponsor can't buy a place in the list, change its order or edit what we say about any tool. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">Preview: no sponsor is booked.</p></div>
+<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the shortlist. A sponsor can't buy a place in the list, change its order or edit what we say about any tool. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
 
 ## How we chose
 
-We started from tools whose own sites describe them as month-end close or reconciliation software for US companies, then kept those whose features and ERP integrations we could confirm on the vendor's site on December 22, 2026. We left out tools sold mainly to small businesses or to accounting firms. We haven't used any of these products, so the page has no scores, and no vendor paid to be included. We recheck it every quarter and change the date above when we do.
+We started from tools whose own sites describe them as month-end close or reconciliation software for US companies, then kept those whose features and ERP integrations we could confirm on the vendor's site on December 23, 2026. We left out tools sold mainly to small businesses or to accounting firms. We haven't used any of these products, so the page has no scores, and no vendor paid to be included. The date above shows when we last checked.
 
 ## FAQ
 

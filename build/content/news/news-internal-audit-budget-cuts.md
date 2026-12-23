@@ -14,7 +14,7 @@ description: 19% of chief audit executives reported budget cuts, up from 11%, an
 dek: 19% of chief audit executives reported budget cuts, up from 11%, and 18% reported fewer staff.
 why: When internal audit shrinks, more SOX testing and control monitoring tends to fall back on the controller's team or outside providers.
 ---
-Internal audit budget cuts became more common in 2025, according to the IIA's annual survey of chief audit executives.
+Internal audit budget cuts became more common in 2025, according to the Internal Audit Foundation's annual survey of chief audit executives.
 
 The Internal Audit Foundation's 2026 North American Pulse of Internal Audit, released March 10, 2026, surveyed 373 chief audit executives between October 23 and December 2, 2025.
 

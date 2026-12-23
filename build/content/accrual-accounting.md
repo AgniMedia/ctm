@@ -13,7 +13,7 @@ keyword: accrual accounting
 seo_title: Accrual accounting in the monthly close
 description: Accrual accounting records revenue when earned and expenses when incurred. The accruals controllers book each month, with journal entries and reversals.
 dek: Accrual accounting records revenue when it is earned and expenses when they are incurred. How the close turns that principle into entries, with the accruals most mid-size companies book and the reversals that go wrong.
-why: Most close adjustments are accruals, so weak accrual estimates are the most common reason monthly results swing and auditors propose entries.
+why: Accruals make up much of the close, so weak estimates make monthly results swing and draw audit adjustments.
 ---
 Accrual accounting records revenue when it is earned and expenses when they are incurred, whatever the date cash changes hands. It is required for GAAP financial statements. Cash accounting, which records only receipts and payments, is allowed for tax by smaller businesses but doesn't produce GAAP statements.
 
@@ -69,7 +69,7 @@ Auditors check accruals by looking at payments after year-end. Our [year-end aud
 
 ## Cash or accrual for tax?
 
-That's a separate decision. Larger businesses generally must use the accrual method for federal tax, while businesses under an inflation-adjusted gross receipts limit can often use cash. IRS Publication 538 sets out the rules. Many mid-size companies keep accrual GAAP books and reconcile to a different tax method.
+That's a separate decision. C corporations and partnerships with a C corporation partner generally can't use the cash method for federal tax unless their average gross receipts are under an inflation-adjusted limit. IRS Publication 538 sets out the rules. Many mid-size companies keep accrual GAAP books and reconcile to a different tax method.
 
 For the full sequence of close steps, see our [month-end close process guide](month-end-close-process.html) and the [close checklist](month-end-close-checklist.html). The [Controller Wiki](controller-wiki.html) has a short definition of accrual accounting you can share with new staff.
 

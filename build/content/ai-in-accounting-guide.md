@@ -14,7 +14,7 @@ description: 'AI in accounting for controllers: where it works in the close toda
 dek: Where AI is actually used in the close and reporting, what it's good and bad at, how to evaluate a tool, and the controls the SEC now expects around it.
 why: AI tools are arriving in the close whether or not finance chose them. The controller decides where they're trusted, how they're checked and what evidence is kept.
 ---
-AI in accounting is most useful today for work that is high-volume, rule-based and easy to check: matching transactions, coding invoices, drafting accruals and variance commentary, and summarizing contracts and policies. It is least reliable where judgment matters and errors are hard to spot. On December 3, 2026, the SEC's chief accountant said in a staff statement that management stays accountable for AI-assisted reporting and that AI tools feeding the financial statements belong in internal control over financial reporting.
+AI in accounting is most useful today for work that is high-volume, rule-based and easy to check: matching transactions, coding invoices, drafting accruals and variance commentary, and summarizing contracts and policies. It is least reliable where judgment matters and errors are hard to spot. On December 3, 2026, the SEC's chief accountant said in a staff statement that management stays accountable for AI-assisted reporting and that an AI tool that could be a source of misstatement is likely relevant to the risk assessment for internal control over financial reporting.
 
 This guide covers where AI fits, how to evaluate a tool, the risks, the controls, and what it means for your team.
 
@@ -57,7 +57,7 @@ Our guide to [financial close software](financial-close-software.html) explains 
 ## The risks to manage
 
 - **Wrong answers that look right.** The biggest risk is an error a reviewer doesn't catch because the output looks confident and complete.
-- **Automation bias.** People stop checking closely once a tool is usually right. The SEC statement names overreliance as a risk to test for.
+- **Automation bias.** People stop checking closely once a tool is usually right. The SEC statement names overreliance as a risk.
 - **Drift.** A model's performance can change over time as data or the model changes.
 - **Data quality.** Bad input data produces bad output faster.
 - **Evidence gaps.** If you can't show what the tool did and who reviewed it, auditors can't rely on it.
@@ -68,10 +68,10 @@ Our guide to [financial close software](financial-close-software.html) explains 
 The December 2026 staff statement creates no new rules but says how existing ones apply. Our [news story on the SEC chief accountant's statement](news-sec-chief-accountant-ai-statement.html) has the short version. In summary:
 
 - **Keep an inventory** of AI tools used in financial reporting and ICFR, and update it.
-- **Assess risk** for each: could it cause a material misstatement, even if a person re-performs its work?
+- **Assess risk** for each: could it be a source of misstatement, even if a person re-performs its work?
 - **Design controls** at the entity level, in IT general controls and in the process, including human oversight.
 - **Govern data** that goes into the tools.
-- **Test before use and monitor after**, including for overreliance.
+- **Test before use and monitor after**, and watch for overreliance.
 - **Keep evidence** over the tool's life.
 - **Review third-party reports**, mainly SOC 1 Type II, and know which responsibilities are yours.
 - **Get comfortable before signing** the SOX 302 and 906 certifications.
@@ -100,9 +100,9 @@ AI shifts accounting work from preparing to reviewing. That raises the value of 
 
 ## FAQ
 
-**Will AI replace accountants?** It is replacing some tasks, mainly data entry and matching. The SEC's view is that a person must stay accountable for the numbers, which keeps review and judgment with people.
+**Will AI replace accountants?** It is replacing some tasks, mainly data entry and matching. The SEC staff statement says a person must stay accountable for the numbers, which keeps review and judgment with people.
 
-**Does using AI in the close need SOX controls?** If the tool feeds the financial statements of a public company, the SEC statement says it belongs in the ICFR risk assessment and needs proportionate controls.
+**Does using AI in the close need SOX controls?** If the tool could be a source of misstatement in a public company's financial statements, the SEC statement says it is likely relevant to the ICFR risk assessment, with controls in proportion to the risk.
 
 **Where should a mid-size team start?** With a use that's high-volume and easy to check, such as invoice coding or bank matching, and a clear review step.
 

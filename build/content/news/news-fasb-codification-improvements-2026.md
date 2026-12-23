@@ -26,4 +26,4 @@ These periodic updates fix wording, correct references and clarify guidance that
 
 ## Sources
 
-- [Deloitte DART summary (September 2026)](https://dart.deloitte.com/USDART/home/news/all-news/2026/sep/fasb-proposes-improvements-codification)
+- [FASB proposed Accounting Standards Update, Codification Improvements (September 2, 2026, PDF)](https://storage.fasb.org/Proposed%20Accounting%20Standards%20Update%E2%80%94Codification%20Improvements.pdf)

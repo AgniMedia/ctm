@@ -19,7 +19,7 @@ Financial controls are the policies and checks that make sure transactions are a
 
 ## How COSO organizes controls
 
-Most US companies use COSO's *Internal Control, Integrated Framework* (2013). It has five components, supported by 17 principles:
+Many US companies use COSO's *Internal Control, Integrated Framework* (2013). It has five components, supported by 17 principles:
 
 | Component | In plain terms | Example |
 |---|---|---|
@@ -29,7 +29,7 @@ Most US companies use COSO's *Internal Control, Integrated Framework* (2013). It
 | Information and communication | Reliable data and reporting lines | System reports you can trust, a tip line |
 | Monitoring | Checking the checks work | Internal audit, management testing |
 
-In 2026 COSO published [guidance on generative AI](news-coso-generative-ai-controls.html) that maps AI risks to the same framework.
+In 2026 COSO published [guidance on generative AI](news-coso-generative-ai-controls.html) and internal control.
 
 ## Preventive or detective financial controls?
 

@@ -18,7 +18,7 @@ The FASB goodwill project lasted less than four months.
 
 FASB added a project on goodwill impairment testing to its technical agenda on July 29, 2026, to look at how often companies test goodwill and at what level.
 
-**What happened next:** in November FASB removed the project after divided votes. Chair Richard Jones and board member Marsha Hunt supported changes; the other five members objected, according to Bloomberg Tax.
+**What happened next:** in November FASB removed the project after divided votes, according to Bloomberg Tax. Chair Richard Jones and board member Marsha Hunt supported changes; the other five members objected.
 
 For now, the existing goodwill guidance in Topic 350 stays as it is, including the annual test and the option for private companies to amortize goodwill.
 
@@ -28,5 +28,6 @@ For now, the existing goodwill guidance in Topic 350 stays as it is, including t
 
 ## Sources
 
-- [Deloitte, FASB third-quarter 2026 roundup (via DART)](https://dart.deloitte.com/USDART/home/news/all-news/2026/sep/fasb-proposes-improvements-codification)
+- [FASB board meeting handout on goodwill (July 29, 2026, PDF)](https://storage.fasb.org/Goodwill-BMHO-20260729.pdf)
+- [CFO Dive on the July 29 vote to add the project](https://cfodive.com/news/fasb-votes-tackle-new-goodwill-project/826519)
 - [Bloomberg Tax on the project's removal](https://news.bgov.com/financial-accounting/us-accounting-board-removes-goodwill-project-after-divided-votes)

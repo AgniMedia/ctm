@@ -20,9 +20,9 @@ The AICPA updated its 2025 Criteria for Stablecoin Reporting on January 12, 2026
 
 Part II gives issuers and their auditors control objectives for the day-to-day running of a fiat-pegged stablecoin: issuance, redemptions, custody of the backing assets and the vendors involved. It comes with implementation guidance for both issuers and practitioners.
 
-For a controller, the practical use is diligence. A stablecoin issuer that can show an examination against these criteria gives treasury and the audit committee something firmer than a monthly attestation of reserves.
+For a controller, the practical use is diligence. A stablecoin issuer that can show an examination against these criteria gives treasury and the audit committee something firmer than a report on reserves at a single date.
 
-Later in 2026, FASB proposed guidance on when stablecoins can count as cash equivalents. See [FASB's cash equivalents proposal](news-fasb-cash-equivalents-digital-assets.html).
+Later in 2026, FASB proposed clarifying how the cash equivalents definition applies to digital assets such as stablecoins. See [FASB's cash equivalents proposal](news-fasb-cash-equivalents-digital-assets.html).
 
 **Related:** [SOC 2 criteria 2027: AICPA proposes new AI points of focus](news-soc-2-criteria-2027-exposure.html).
 

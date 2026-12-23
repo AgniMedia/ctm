@@ -40,7 +40,7 @@ For a future controller, **BAR** is the closest fit to financial reporting and a
 
 ## The new path to a CPA license
 
-For decades most states required 150 college credit hours. AICPA and NASBA approved model rules in 2025 for a second path: a bachelor's degree, two years of experience and the exam. By mid-2026, more than 40 states had adopted the new path, according to CFO Dive's tracking. Rules differ by state, so check your own state board.
+For decades most states required 150 college credit hours. AICPA and NASBA approved model rules in 2025 for a second path: a bachelor's degree, two years of experience and the exam. By mid-2026, more than 40 states and territories had adopted the new path, according to CFO Dive's tracking. Rules differ by state, so check your own state board.
 
 ## The CMA
 
@@ -62,7 +62,7 @@ Our [controller career path](controller-career-path.html) and [controller job de
 
 ## The pipeline behind these numbers
 
-Fewer people are entering accounting than a few years ago. AICPA's 2025 Trends report counted 55,152 accounting bachelor's and master's degrees in 2023 to 2024, down 6.6% from the year before, though enrollment in spring 2025 rose 12.4%. New CPA exam candidates fell from 42,626 in 2023 to 28,082 in 2024, a drop AICPA tied to the exam changes. For controllers, that means hiring stays hard, and supporting staff through a credential can help keep them. See [why the role of the controller keeps growing](role-of-the-controller.html) and how to [structure the accounting department](accounting-department-structure.html) around it.
+Fewer people are entering accounting than a few years ago. AICPA's 2025 Trends report counted 55,152 accounting bachelor's and master's degrees in 2023 to 2024, down 6.6% from the year before, though enrollment in spring 2025 rose 12.4%. New CPA exam candidates fell from 42,626 in 2023 to 28,082 in 2024, a drop the Journal of Accountancy said was expected with the exam changes. For controllers, that means hiring stays hard, and supporting staff through a credential can help keep them. See [why the role of the controller keeps growing](role-of-the-controller.html) and how to [structure the accounting department](accounting-department-structure.html) around it.
 
 The CMA's focus is the internal side of the job, covered in our guide to [managerial vs financial accounting](managerial-vs-financial-accounting.html).
 
@@ -78,5 +78,5 @@ The CMA's focus is the internal side of the job, covered in our guide to [manage
 
 - [AICPA & CIMA, The new CPA exam, two years in (pass rates)](https://www.aicpa-cima.com/professional-insights/article/the-new-cpa-exam-two-years-in)
 - [CFO Dive, tracking new CPA licensure paths (updated July 2026)](https://www.cfodive.com/news/broadening-cpa-licensure-paths-marching-beyond-150-hour-rule-accounting-talent-shortage/745282/)
-- [Becker, How to become a CMA (requirements)](https://www.becker.com/blog/cma/how-to-become-a-cma-a-step-by-step-guide-to-certification)
+- [IMA, How to earn the CMA certification (requirements)](https://www.imaglobal.org/certifications/cma/how-to)
 - [Journal of Accountancy, The accounting graduate pipeline: where do things stand (October 2025)](https://www.journalofaccountancy.com/news/2025/oct/the-accounting-graduate-pipeline-where-do-things-stand/)

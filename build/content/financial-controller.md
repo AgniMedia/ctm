@@ -13,7 +13,7 @@ description: 'A financial controller runs a company''s accounting: close, statem
 dek: 'A financial controller runs a company''s accounting: the close, the financial statements, controls, the audit and the accounting team. What the job involves each month, a checklist, and what it pays.'
 why: The title means different things at different companies, so a shared definition helps whether you are hiring, applying or reorganizing a team.
 ---
-A **financial controller** is the senior manager responsible for a company's accounting: the monthly close, the financial statements, internal controls, the external audit and the accounting team. In the US the title is usually just "controller"; "financial controller" is more common in the UK, Europe and Asia, and in US job postings at companies with international parents. The job is the same.
+A **financial controller** is the senior manager responsible for a company's accounting: the monthly close, the financial statements, internal controls, the external audit and the accounting team. In the US the title is usually just "controller"; "financial controller" is more common in the UK, Europe and Asia. The job is the same.
 
 The US Bureau of Labor Statistics groups controllers with financial managers and describes them as directing the preparation of financial reports that summarize and forecast an organization's financial position.
 
@@ -48,7 +48,7 @@ The CFO runs the whole finance function and its strategy; the controller runs th
 
 ## What does a financial controller earn?
 
-BLS reports a median of $166,570 a year in May 2025 for financial managers, a group that includes controllers. Robert Half's 2027 Salary Guide gives a national range for corporate controllers of $154,500 to $216,250 before bonus. Our [controller job description](controller-job-description.html) has more on pay and skills.
+BLS reports a median of $166,570 a year in May 2025 for financial managers, a group that includes controllers. Robert Half's 2027 Salary Guide gives a national range for corporate controllers of $154,500 to $216,250. Our [controller job description](controller-job-description.html) has more on pay and skills.
 
 ## How to become one
 

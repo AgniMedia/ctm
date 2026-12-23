@@ -12,7 +12,7 @@ keyword: IRS 1099 proposed regulations
 seo_title: 'IRS 1099 proposed regulations: the $2,000 threshold'
 description: Payments made after December 31, 2025 only need a 1099-NEC or 1099-MISC at $2,000, up from $600, with inflation indexing from 2027.
 dek: Payments made after December 31, 2025 only need a 1099-NEC or 1099-MISC at $2,000, up from $600, with inflation indexing from 2027.
-why: Accounts payable files most 1099s, so the higher threshold changes vendor setup, W-9 collection and the January 2027 filing workload.
+why: Accounts payable files most 1099s, so the higher threshold changes vendor setup, W-9 collection and the 1099 filing workload in early 2027.
 ---
 The IRS 1099 proposed regulations carry out the 2025 tax law's increase in the information reporting threshold.
 

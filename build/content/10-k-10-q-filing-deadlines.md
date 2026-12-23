@@ -40,7 +40,7 @@ Filer status depends mainly on **public float**: the market value of common equi
 
 To be accelerated or large accelerated, a company must also have been reporting for at least 12 calendar months and have filed at least one annual report.
 
-The status you determine at the second quarter applies to the 10-K for that fiscal year and the 10-Qs of the next year. A company whose float has grown can find its 10-K deadline moving earlier by two weeks or more. Put a float check on the second-quarter close calendar.
+Status is set at fiscal year-end using that second-quarter float. It applies to the 10-K for that fiscal year and the 10-Qs of the next year. A company whose float has grown can find its 10-K deadline moving earlier by two weeks or more. Put a float check on the second-quarter close calendar.
 
 The thresholds to leave a status are lower than to enter it. For example, a large accelerated filer stays one unless its float falls below $560 million.
 
@@ -57,7 +57,7 @@ A company can file **Form 12b-25** (a notification of late filing) no later than
 
 ## A possible change: semiannual reporting
 
-In May 2026 the SEC proposed letting companies file a semiannual report, Form 10-S, instead of quarterly 10-Qs. The proposed deadline would be 40 days after the half-year for accelerated and large accelerated filers and 45 days for others. It is not final, and the FASB has started a [project on reporting frequency](news-fasb-reporting-frequency-project.html). See [what the proposal means for controllers](sec-semiannual-reporting.html).
+In May 2026 the SEC proposed letting companies file a semiannual report, Form 10-S, instead of quarterly 10-Qs. The proposed deadline would be 40 or 45 days after the half-year, depending on filer status. It is not final, and the FASB has started a [project on reporting frequency](news-fasb-reporting-frequency-project.html). See [what the proposal means for controllers](sec-semiannual-reporting.html).
 
 ## Working back from the deadline
 
@@ -74,10 +74,13 @@ A simple way to plan the year-end:
 
 **Do smaller reporting companies get more time?** If they're non-accelerated filers, yes: 90 days for the 10-K and 45 for the 10-Q.
 
-**When do I find out my filer status for this year?** At the end of your second fiscal quarter, based on public float that day.
+**When do I find out my filer status for this year?** Status is set at fiscal year-end, but it rests on public float on the last business day of your second fiscal quarter, so you can estimate it then.
 
 ## Sources
 
 - [SEC, Accelerated Filer and Large Accelerated Filer Definitions: small business compliance guide](https://www.sec.gov/resources-small-businesses/small-business-compliance-guides/accelerated-filer-large-accelerated-filer-definitions)
 - [SEC, Revisions to Accelerated Filer Definition and Accelerated Deadlines for Filing Periodic Reports (2005)](https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports)
-- [Dechert, SEC Proposes Optional Semiannual Reporting for Public Companies (May 2026)](https://www.dechert.com/knowledge/onpoint/2026/5/sec-proposes-optional-semiannual-reporting-for-public-companies.html)
+- [SEC, Form 10-K general instructions (PDF)](https://www.sec.gov/files/form10-k.pdf)
+- [eCFR, Form 10-Q filing deadlines (17 CFR 249.308a)](https://www.ecfr.gov/current/title-17/chapter-II/part-249/subpart-D/section-249.308a)
+- [eCFR, Rule 12b-25, notification of late filing](https://www.ecfr.gov/current/title-17/section-240.12b-25)
+- [SEC press release 2026-42, optional semiannual reporting proposal (May 5, 2026)](https://www.sec.gov/newsroom/press-releases/2026-42-sec-proposes-amendments-permit-optional-semiannual-reporting-public-companies)

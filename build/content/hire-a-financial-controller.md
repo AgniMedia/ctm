@@ -42,7 +42,7 @@ If you also expect FP&A, treasury or tax, say so, and expect to pay more.
 
 ## What does a financial controller cost?
 
-The US Bureau of Labor Statistics puts the median pay for financial managers, which includes controllers, at $166,570 in May 2025. Robert Half's 2027 Salary Guide gives a national range for corporate controllers of $154,500 to $216,250, before bonus. Interim and fractional rates vary widely by market and firm, so ask several providers for quotes rather than relying on a published average.
+The US Bureau of Labor Statistics puts the median pay for financial managers, which includes controllers, at $166,570 in May 2025. Robert Half's 2027 Salary Guide gives a national range for corporate controllers of $154,500 to $216,250. Interim and fractional rates vary widely by market and firm, so ask several providers for quotes rather than relying on a published average.
 
 ## Interview questions to ask when you hire a financial controller
 

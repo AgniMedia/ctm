@@ -18,7 +18,7 @@ The AICPA tariff refund Q&A gives nonauthoritative views on how to account for r
 
 The AICPA published Technical Q&As 7700.01 to 7700.05, Accounting Considerations for Mandated Refunds of IEEPA Tariffs, on September 2, 2026. The guidance is nonauthoritative and follows the [Supreme Court's February ruling](news-supreme-court-ieepa-tariff-ruling.html) that IEEPA does not authorize tariffs.
 
-The Q&As cover recognition, presentation, refunds passed through under customer contracts, and disclosure. As summarized by Cherry Bekaert, companies can apply either a loss-recovery model, recognizing the refund when it is probable, or a gain-contingency model, recognizing it when realized or realizable, and should apply the chosen model consistently.
+The Q&As cover recognition, presentation, effects on contracts with customers, and disclosure. As summarized by Cherry Bekaert, companies can apply either a loss-recovery model, recognizing the refund when recovery is probable and reasonably estimable, or a gain-contingency model, recognizing it when realized or realizable, and should apply the chosen model consistently.
 
 Our guide to [accounting for tariff refunds](tariff-refund-accounting.html) walks through both models.
 

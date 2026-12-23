@@ -21,7 +21,7 @@ A balance sheet reconciliation compares an account's general ledger balance with
 
 The income statement gets most of leadership's attention, but errors usually show up on the balance sheet first. A missed accrual leaves an accrual account too low. A duplicate payment leaves a debit balance in accounts payable. An unbilled shipment leaves inventory too high. Reconciling the balance sheet each month catches these before they reach the financial statements.
 
-For public companies, reconciliations are a core part of internal control over financial reporting. When they're late, imprecise or not reviewed, auditors can treat that as a control deficiency. KPMG's study of material weaknesses found financial close problems centered on the precision, timeliness and oversight of management review controls, which include reconciliation reviews. Our guide to [material weaknesses](material-weakness-internal-control.html) covers what auditors look for, and the [month-end close process](month-end-close-process.html) guide shows where reconciliations fit.
+For public companies, reconciliations are a core part of internal control over financial reporting. When they're late, imprecise or not reviewed, auditors can treat that as a control deficiency. KPMG's study of material weaknesses found financial close problems centered on the precision, timeliness and oversight of management review controls. It also cited weak journal entry and account reconciliation reviews. Our guide to [material weaknesses](material-weakness-internal-control.html) covers what auditors look for, and the [month-end close process](month-end-close-process.html) guide shows where reconciliations fit.
 
 ## Balance sheet reconciliation in five steps
 
@@ -107,6 +107,8 @@ Accrued liabilities and lease balances are two of the accounts most often out of
 **What's the difference between a reconciliation and a flux analysis?** A reconciliation proves a balance is right against support. A flux analysis compares balances over time to spot unusual movements. You need both.
 
 **Who should review reconciliations?** Someone senior to the preparer who didn't prepare it, usually the accounting manager, assistant controller or controller.
+
+*Correction, December 23, 2026: An earlier version said KPMG's management review controls include reconciliation reviews. KPMG lists reconciliation reviews separately.*
 
 ## Sources
 

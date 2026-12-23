@@ -2,7 +2,7 @@ term: PBC list
 group: Audit and controls
 order: 43
 answer: The auditor's list of schedules and documents "provided by client" for an audit, with owners and due dates.
-for_controllers: Late PBC items are the most common reason audits run over.
+for_controllers: Late PBC items are a common reason audits run over.
 example: null
 related:
 - Trial balance

@@ -28,7 +28,7 @@ A lease is a finance lease if any one of these is true:
 4. The present value of payments is substantially all of the asset's fair value.
 5. The asset is so specialized it has no other use to the lessor at the end.
 
-Otherwise it's an operating lease. Many companies use 75% for "major part" and 90% for "substantially all" as policy thresholds, carried over from the old rules.
+Otherwise it's an operating lease. ASC 842 calls 75% for "major part" and 90% for "substantially all" one reasonable approach, carried over from the old rules.
 
 | | Operating lease | Finance lease |
 |---|---|---|
@@ -38,7 +38,7 @@ Otherwise it's an operating lease. Many companies use 75% for "major part" and 9
 
 ## Choosing the discount rate
 
-Use the rate implicit in the lease if you can determine it, which lessees rarely can. Otherwise use your incremental borrowing rate: what you would pay to borrow, on a secured basis, over a similar term, the amount needed to buy the asset. Private companies can elect to use a risk-free rate by class of asset, which is simpler but produces a larger liability.
+Use the rate implicit in the lease if you can determine it, which lessees rarely can. Otherwise use your incremental borrowing rate: what you would pay to borrow, on a secured basis, over a similar term, an amount equal to the lease payments. Private companies can elect to use a risk-free rate by class of asset, which is simpler but produces a larger liability.
 
 Document the rate for each lease and where it came from. Auditors ask.
 
@@ -69,7 +69,7 @@ The exact split comes from the schedule, but the pattern holds: one expense line
 
 ## Where lease accounting goes wrong after day one
 
-- **Modifications.** An extension, a change in space or a rent concession is a modification. Remeasure the liability with a new discount rate at the modification date.
+- **Modifications.** An extension, a change in space or a change in rent is usually a modification. Unless it counts as a separate contract, remeasure the liability using a discount rate set at the modification date.
 - **Renewal options.** Include renewal periods when you are reasonably certain to exercise them. Revisit that judgment when something changes, such as a big leasehold improvement.
 - **Embedded leases.** Contracts for data center space, dedicated equipment at a supplier or fleet services can contain a lease even if no one calls them one.
 - **Lease entries in the close.** Book the monthly entries from the schedule as part of your [month-end close checklist](month-end-close-checklist.html), and reconcile the liability like any other account under your [balance sheet reconciliation process](balance-sheet-reconciliation-process.html).
@@ -95,6 +95,7 @@ It's part of the lease payments. Include the free months in the payment schedule
 
 ## Sources
 
-- [Deloitte, FASB defers effective dates of revenue and leasing standards for certain entities (June 2020)](https://dart.deloitte.com/USDART/home/publications/archive/deloitte-publications/heads-up/2020/fasb-defers-effective-dates-revenue-leases)
-- [Deloitte, Roadmap: Leasing, chapter 1 overview](https://dart.deloitte.com/USDART/home/codification/broad-transactions/asc842-10/roadmap-leasing/chapter-1-overview/1-2-overview)
+- [FASB, ASU 2016-02, Leases (Topic 842)](https://storage.fasb.org/ASU_2016-02_Section_A.pdf)
+- [FASB, ASU 2020-05, Effective Dates for Certain Entities (June 2020)](https://storage.fasb.org/ASU%202020-05.pdf)
+- [FASB, ASU 2021-09, Discount Rate for Lessees That Are Not Public Business Entities](https://storage.fasb.org/ASU_2021-09.pdf)
 - [FASB Accounting Standards Codification, Topic 842](https://asc.fasb.org/)

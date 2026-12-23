@@ -50,7 +50,7 @@ There's no fixed timeline, and we haven't found a reliable public source for one
 Pay depends on company size, location, industry and whether the company is public. Two public sources:
 
 - **BLS:** financial managers, which include controllers, had a median annual pay of **$166,570** in May 2025.
-- **Robert Half 2027 Salary Guide:** a national range of **$154,500 to $216,250** for corporate controllers, with a midpoint figure of **$187,500**. The low end reflects people new to the role and the high end people with extensive experience and specialized skills.
+- **Robert Half 2027 Salary Guide:** a national range of **$154,500 to $216,250** for corporate controllers, with a midpoint figure of **$187,500**. The low end reflects people new to the role and the high end people with extensive experience and advanced skills.
 
 Our article on the [controller job description](controller-job-description.html) has more on pay and duties.
 

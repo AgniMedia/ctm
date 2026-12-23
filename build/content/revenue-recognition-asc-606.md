@@ -14,7 +14,7 @@ description: ASC 606 revenue recognition in five steps, worked through a softwar
 dek: The five steps of ASC 606, applied to a software contract with setup, a subscription and a discount. Plus the judgments that cause most restatements and what the 2026 FASB proposal on payments to customers would change.
 why: Revenue is the number every reader looks at first, and it involves more judgment than most of the close.
 ---
-ASC 606 revenue recognition follows five steps: identify the contract, identify the performance obligations, determine the transaction price, allocate the price to the obligations, and recognize revenue when (or as) each obligation is satisfied. Every company reporting under GAAP applies it; private companies adopted it for annual periods beginning after December 15, 2019.
+ASC 606 revenue recognition follows five steps: identify the contract, identify the performance obligations, determine the transaction price, allocate the price to the obligations, and recognize revenue when (or as) each obligation is satisfied. Every company reporting under GAAP applies it; private companies adopted it for annual periods beginning after December 15, 2018, or a year later if they took the FASB's optional 2020 deferral.
 
 The steps are simple to list. The judgments inside steps 2 and 3 are where companies get it wrong.
 
@@ -81,6 +81,6 @@ Our article on [accounting for tariff refunds](tariff-refund-accounting.html) sh
 
 ## Sources
 
-- [Deloitte, Roadmap: Revenue recognition, chapter 1 overview](https://dart.deloitte.com/USDART/home/codification/revenue/asc606-10/roadmap-revenue-recognition/chapter-1-overview?combine)
-- [Deloitte, FASB defers effective dates of revenue and leasing standards for certain entities (June 2020)](https://dart.deloitte.com/USDART/home/publications/archive/deloitte-publications/heads-up/2020/fasb-defers-effective-dates-revenue-leases)
-- [FASB, proposal on consideration payable to a customer (October 22, 2026)](https://www.fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposal-to-clarify-the-consideration-payable-to-a-customer-guidance-425699)
+- [FASB, ASU 2014-09, Revenue from Contracts with Customers (Topic 606), summary (PDF)](https://storage.fasb.org/ASU%202014-09_Section%20A.pdf)
+- [FASB, ASU 2020-05, effective dates for certain entities (June 2020, PDF)](https://storage.fasb.org/ASU%202020-05.pdf)
+- [FASB, proposed ASU on consideration payable to a customer (October 22, 2026, PDF)](https://storage.fasb.org/Proposed%20ASU%20Revenue%20from%20Contracts%20with%20Customers%20%28Topic%20606%29%E2%80%94Consideration%20Payable%20to%20a%20Customer.pdf)

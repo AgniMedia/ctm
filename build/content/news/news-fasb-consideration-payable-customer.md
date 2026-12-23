@@ -26,4 +26,4 @@ Our [ASC 606 revenue recognition guide](revenue-recognition-asc-606.html) covers
 
 ## Sources
 
-- [FASB news release (October 22, 2026)](https://www.fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposal-to-clarify-the-consideration-payable-to-a-customer-guidance-425699)
+- [FASB proposed Accounting Standards Update, Consideration Payable to a Customer (October 22, 2026, PDF)](https://storage.fasb.org/Proposed%20ASU%20Revenue%20from%20Contracts%20with%20Customers%20(Topic%20606)%E2%80%94Consideration%20Payable%20to%20a%20Customer.pdf)

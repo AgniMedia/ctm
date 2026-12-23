@@ -13,7 +13,7 @@ keyword: material weakness
 seo_title: Material weakness in internal control, explained
 description: What a material weakness in internal control is, how it differs from a significant deficiency, what KPMG's data shows, and how companies fix one.
 dek: 238 companies reported a material weakness in fiscal 2025, according to KPMG. What counts as one, what causes them, and how controllers plan the fix.
-why: A material weakness is public, it can move the stock and it often brings higher audit fees. Knowing how they're judged helps you find and fix problems before they get there.
+why: A material weakness is public. Knowing how they're judged helps you find and fix problems before they get there.
 ---
 A material weakness is a deficiency, or combination of deficiencies, in internal control over financial reporting where there is a reasonable possibility that a material misstatement of the financial statements won't be prevented or detected on time. A public company must disclose it in its 10-K, and management can't call its controls effective while one exists. KPMG's study of Audit Analytics data counted 238 companies reporting material weaknesses in fiscal 2025.
 
@@ -29,7 +29,7 @@ The judgment turns on two questions: how likely is it that the control failure l
 
 ## Where they get disclosed
 
-Public companies report on controls in **Item 9A, Controls and Procedures**, of the 10-K. Management states whether internal control over financial reporting was effective at year-end. Accelerated and large accelerated filers also include the auditor's opinion. A material weakness also has to be disclosed to the audit committee and the auditor under the CEO and CFO certifications in SOX section 302. See our [guide to SOX and ICFR](sox-compliance-guide.html).
+Public companies report on controls in **Item 9A, Controls and Procedures**, of the 10-K. Management states whether internal control over financial reporting was effective at year-end. Accelerated and large accelerated filers, other than emerging growth companies, also include the auditor's opinion. A material weakness also has to be disclosed to the audit committee and the auditor under the CEO and CFO certifications in SOX section 302. See our [guide to SOX and ICFR](sox-compliance-guide.html).
 
 ## Material weakness numbers: what the data shows
 
@@ -61,7 +61,7 @@ Remediation usually follows the same path.
 1. **Find the root cause.** Was it people, process, systems or design? A staffing problem fixed with a new control won't last.
 2. **Design the fix.** Add or redesign controls, change system access, hire or train people, bring in outside technical help where needed.
 3. **Disclose the plan.** Companies typically describe their remediation plan in the 10-K and update it in later filings.
-4. **Let the controls run.** The new controls have to operate for long enough to test. Many companies plan for at least one or two quarters of operation.
+4. **Let the controls run.** The new controls have to operate for long enough to test. Plan for at least one or two quarters of operation.
 5. **Test and conclude.** Management tests the controls and, for 404(b) filers, the auditor tests them too. Audit firms now work under the PCAOB's [QC 1000 quality control standard](news-qc-1000-effective.html). The weakness is remediated only when the new controls are shown to work.
 
 ## What controllers can do before year-end
@@ -69,7 +69,7 @@ Remediation usually follows the same path.
 - **Read your own controls like an auditor.** For each key review control, can you show the threshold, what was checked and what was followed up?
 - **Check IT access** to the ERP and consolidation tools. Remove leavers and limit who can post and approve.
 - **Look at staffing** for complex areas before the audit, not after a finding.
-- **Add any AI tools** to your control documentation. The SEC's chief accountant said in December 2026 that AI tools feeding the financial statements belong in the ICFR risk assessment. See [what the statement means for ICFR](ai-financial-reporting-icfr.html).
+- **Add any AI tools** to your control documentation. In a December 3, 2026 staff statement, the SEC's chief accountant said AI systems used in financial reporting are likely relevant to management's risk assessment and ICFR assessment. See [what the statement means for ICFR](ai-financial-reporting-icfr.html).
 
 ## FAQ
 
@@ -77,9 +77,11 @@ Remediation usually follows the same path.
 
 **Can a private company have a material weakness?** Yes. Auditors of private companies also communicate material weaknesses to management and those charged with governance, but there's no public disclosure requirement.
 
-**How long does remediation take?** It depends on the cause. A plan built around one or two quarters of the new controls operating is common, and a staffing fix can take longer.
+**How long does remediation take?** It depends on the cause. Plan for at least one or two quarters of the new controls operating; a staffing fix can take longer.
 
 ## Sources
 
 - [KPMG, Trends in material weaknesses (2026), based on Audit Analytics data](https://kpmg.com/us/en/articles/2026/trends-material-weaknesses.html)
 - [PCAOB, AS 2201: An Audit of Internal Control Over Financial Reporting](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2201)
+- [eCFR, Regulation S-K Item 308: Internal control over financial reporting](https://www.ecfr.gov/current/title-17/chapter-II/part-229/subpart-229.300/section-229.308)
+- [SEC, Responsible Use of Super Intelligence in Financial Reporting: The Guiding Principles Still Hold (December 3, 2026)](https://www.sec.gov/newsroom/speeches-statements/hohl-statement-responsible-use-of-super-intelligence-in-financial-reporting-the-guiding-principles-still-hold-120326)

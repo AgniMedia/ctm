@@ -19,9 +19,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "site-live"
 e = html.escape
 HUB = {h["id"]: h for h in HUBS}
 
-FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">'
-         '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
-         '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">')
+FONTS = '<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>'
 
 LOGO = ('<svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" fill="#0b5394"/>'
         '<text x="22" y="29" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="19" font-weight="800" fill="#fff" letter-spacing="-.5">CT</text></svg>')
@@ -252,19 +250,19 @@ def footer():
 </div></footer>"""
 
 
-def signup(title="The Wednesday Briefing", intro="Five stories, one number and the week's appointments. Every Wednesday at 6 AM ET. Free.", fid="s1", dark=True):
+def signup(title="The Wednesday Briefing", intro="Five stories, one number and the week's appointments. Launching soon, on Wednesdays. Free.", fid="s1", dark=True):
     return f"""<div class="box{' newsbox' if dark else ''}"><h3>{e(title)}</h3><p>{e(intro)}</p>
 <form data-form="signup" novalidate>
 <label for="{fid}-email">Work email</label><input id="{fid}-email" name="email" type="email" autocomplete="email" required>
 <label for="{fid}-role">Your role</label><select id="{fid}-role" name="role"><option value="">Choose one</option><option>Controller</option><option>Chief accounting officer</option><option>Assistant controller</option><option>Accounting manager</option><option>AP, AR or close lead</option><option>Other finance role</option></select>
 <button class="btn" type="submit">Sign up free</button>
 <p class="msg" role="status"></p>
-<p class="note">Sign-up isn't connected yet, so nothing is sent from this preview.</p>
+<p class="note">Sign-up isn't connected yet, so nothing is sent.</p>
 </form></div>"""
 
 
 def inline_signup(fid):
-    return f"""<div class="inline-sign"><div><b>Get stories like this every Wednesday</b><span>The Briefing: five stories, one number and the week's appointments. Free.</span></div>
+    return f"""<div class="inline-sign"><div><b>Get stories like this by email</b><span>The Briefing: five stories, one number and the week's appointments. Free.</span></div>
 <form data-form="signup" novalidate><label class="vh" for="{fid}-email">Work email</label><input id="{fid}-email" name="email" type="email" autocomplete="email" placeholder="Work email">
 <button class="btn" type="submit">Sign up</button><p class="msg" role="status"></p></form></div>"""
 
@@ -276,7 +274,7 @@ def initials(n):
 def moves_box(rows, title="On the Move"):
     lis = "".join(f'<li><span class="av">{e(initials(m["name"]))}</span><div><b>{e(m["name"])}</b><span>{e(m["role"])}, {e(m["company"])}</span></div></li>' for m in rows)
     return (f'<div class="box"><h3>{e(title)}</h3><ul class="moves">{lis}</ul>'
-            f'<p class="note"><a href="on-the-move.html" style="color:var(--blue);font-weight:700">Full list</a> \u00b7 from SEC filings</p></div>')
+            f'<p class="note"><a href="on-the-move.html" style="color:var(--blue);font-weight:700">Full list</a> \u00b7 from SEC filings and company announcements</p></div>')
 
 
 def moves_table(rows):
@@ -371,8 +369,8 @@ def home():
 
 <section class="brief sec">
 <div><span class="cat">Number of the week{"" if launch.live() else " \u00b7 from The Briefing, " + e(BRIEFING_ISSUE["label"].lower())}</span><div class="big">{e(NUMBER["n"])}</div><p>{e(NUMBER["text"])}</p>
-<p class="meta">Source: <a href="{NUMBER["url"]}" style="color:var(--blue);text-decoration:underline">{e(NUMBER["src"])}</a> \u00b7 <a href="briefing-issue-1.html" style="color:var(--blue);font-weight:700">Read the full issue</a></p></div>
-<div><h2 style="font-size:18px">Get The Briefing every Wednesday</h2>
+<p class="meta">Source: <a href="{NUMBER["url"]}" style="color:var(--blue);text-decoration:underline">{e(NUMBER["src"])}</a>{"" if launch.live() else " \u00b7 <a href=\"briefing-issue-1.html\" style=\"color:var(--blue);font-weight:700\">Read the full issue</a>"}</p></div>
+<div><h2 style="font-size:18px">Get The Briefing</h2>
 <form data-form="signup" novalidate><label for="s2-email">Work email</label><input id="s2-email" name="email" type="email" autocomplete="email">
 <button class="btn" type="submit">Sign up free</button><p class="msg" role="status"></p><p class="note">Not connected yet, so nothing is sent.</p></form></div>
 </section>

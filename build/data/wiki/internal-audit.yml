@@ -2,10 +2,10 @@ term: Internal audit
 group: Audit and controls
 order: 49
 answer: An independent function inside a company that evaluates risk management, controls and governance and reports to the audit committee.
-for_controllers: Internal audit budgets fell at more companies in 2025, according to the IIA.
+for_controllers: Internal audit budgets fell at more companies in 2025, according to an Internal Audit Foundation survey.
 example: null
 related:
 - IIA
 link: news-internal-audit-budget-cuts.html
-source_name: null
-source_url: null
+source_name: The IIA news release (March 10, 2026)
+source_url: "https://www.theiia.org/en/content/communications/press-releases/2026/march/internal-audit-is-being-asked-to-do-more-with-less-according-to-new-report-from-the-internal-audit-foundation/"

@@ -18,7 +18,7 @@ SAS 151 fraud rules replace AU-C 240 for audits under AICPA standards.
 
 The AICPA Auditing Standards Board issued SAS No. 151 on August 19, 2026, superseding AU-C 240, Consideration of Fraud in a Financial Statement Audit. It applies to audits under AICPA standards.
 
-- **Risk assessment:** auditors apply a fraud lens throughout risk assessment.
+- **Risk assessment:** auditors apply a fraud lens when performing risk assessment procedures.
 - **Whistleblower programs:** auditors must understand the entity's whistleblower program, where one exists.
 - **Suspected fraud:** the standard sets out how auditors respond and what they communicate.
 - **Revenue:** the presumption that revenue recognition carries a fraud risk stays.

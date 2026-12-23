@@ -2,7 +2,7 @@ term: Form 10-S
 group: Reporting and standards
 order: 32
 answer: A semiannual report form the SEC proposed in May 2026 for companies that choose to report twice a year instead of quarterly. It is a proposal, not a rule.
-for_controllers: If adopted, electing companies would file it after the first half instead of two 10-Qs.
+for_controllers: If adopted, electing companies would file one 10-S after the first half of the year instead of three 10-Qs.
 example: null
 related:
 - Form 10-Q

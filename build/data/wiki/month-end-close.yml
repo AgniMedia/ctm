@@ -2,7 +2,7 @@ term: Month-end close
 group: Close and bookkeeping
 order: 12
 answer: The set of steps the accounting team takes after each month ends to record, reconcile and review transactions and produce financial statements.
-for_controllers: Measured in business days from month-end to final statements.
+for_controllers: Usually measured in days from month-end to final statements.
 example: null
 related:
 - Accrual accounting

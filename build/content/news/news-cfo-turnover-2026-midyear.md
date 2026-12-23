@@ -16,7 +16,7 @@ why: Younger, more often external CFO hires mean a controller's path to the top 
 ---
 CFO turnover 2026 data from Crist Kolder Associates shows companies hiring younger finance chiefs.
 
-Crist Kolder Associates' midyear 2026 Volatility Report, covering data through July 31, 2026, looked at CFO and CEO changes at large US public companies.
+Crist Kolder Associates' midyear 2026 Volatility Report, covering data through July 31, 2026, looked at CFO and CEO changes at 665 Fortune 500 and S&P 500 companies.
 
 - **Age:** new CFOs averaged 48.2 years old, compared with 51.9 in 2025, the youngest average in a decade.
 - **External hires:** 37.5% of new CFOs came from outside the company, up from 35.0% in 2025.

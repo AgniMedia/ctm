@@ -12,16 +12,16 @@ live_day: 4
 keyword: how long should the month-end close take
 seo_title: How long should the month-end close take?
 description: How long should the month-end close take? The median is 6.0 days in APQC's benchmark. What it measures, what adds days, and when a faster close pays.
-dek: The median company takes 6.0 days to finish its monthly consolidated statements. What that number means, how to count your own, and when faster is worth it.
+dek: The median company takes 6.0 calendar days to finish its monthly consolidated statements. What that number means, how to count your own, and when faster is worth it.
 why: Leadership will compare your close with a number they read somewhere. Knowing what the benchmarks actually measure lets you set a target you can defend.
 ---
-How long should the month-end close take? About six working days is typical: the median organization takes **6.0 days** to complete its monthly consolidated financial statements, according to APQC's open benchmark of 11,117 organizations. Many mid-size companies close in five to eight working days. A close of three days or less is possible, but it usually needs clean subledgers, a strict calendar and automation of reconciliations.
+How long should the month-end close take? About six days is typical: the median organization takes **6.0 calendar days** to complete its monthly consolidated financial statements, according to APQC's open benchmark of 11,117 organizations. A close of three days or less is possible, but it usually needs clean subledgers, a strict calendar and automation of reconciliations.
 
 ## What the benchmark measures
 
-APQC's measure is the cycle time in days to complete the monthly consolidated financial statements. It counts from the end of the month to the point the consolidated statements are done. Two things affect how you compare:
+APQC's measure is the cycle time in days to complete the monthly consolidated financial statements. It counts calendar days, weekends included, from running the first monthly trial balance to completing the agreed consolidated statements. Two things affect how you compare:
 
-- **Working days or calendar days.** Many finance teams count working days. A five-working-day close that starts on a Friday can take a week and a half on the calendar. Say which you use.
+- **Working days or calendar days.** Many finance teams count working days, but APQC counts calendar days. A five-working-day close that starts on a Friday can take a week and a half on the calendar. Say which you use.
 - **Where the clock stops.** Some teams stop at the trial balance, some at the management package, some at the board pack. Stop at the same point every month, and match the benchmark's definition when you compare.
 
 APQC's page shows only the median for all companies; it doesn't show the top and bottom performers in the public view. Benchmarks you see in software vendors' marketing often come from their own customers or surveys, so check the sample before you quote one.

@@ -39,7 +39,7 @@ The ACFE's *Occupational Fraud 2026: A Report to the Nations* studied 2,402 case
 
 Cases can fall in more than one type, so shares add to more than 100%. The median loss across all cases was $104,000, and a typical fraud ran 12 months before it was found. Tips uncovered 43% of cases, nearly three times the next most common method. Victim organizations with a hotline had a median loss of $100,000, against $150,000 without one.
 
-For a controller, the lesson is practical: the cheapest anti-fraud control is a reporting line people trust. Auditors will also ask about it under the new [SAS 151 fraud standard](news-sas-151-fraud.html).
+For a controller, the lesson is practical: the cheapest anti-fraud control is a reporting line people trust. Under the new [SAS 151 fraud standard](news-sas-151-fraud.html), auditors that follow AICPA standards will also ask about it, starting with audits of periods ending on or after December 15, 2028.
 
 ## When does a controller need forensic accounting help?
 
@@ -74,5 +74,5 @@ Vendor master changes reviewed by someone outside AP, bank reconciliations prepa
 
 ## Sources
 
-- [ACFE, Occupational Fraud 2026: A Report to the Nations (PDF, hosted by Minnesota Management and Budget)](https://mn.gov/mmb-stat/documents/internal-control/fraud-awareness-week/2026-ACFE-report-to-the-nations.pdf)
+- [ACFE, Occupational Fraud 2026: A Report to the Nations (PDF)](https://www.acfe.com/en-us/-/media/files/acfe/pdfs/rttn/2026/2026-report-to-the-nations.pdf)
 - [AICPA and CIMA, Certified in Financial Forensics credential](https://www.aicpa-cima.com/cff)

@@ -75,7 +75,7 @@ Software for finance teams is priced in different ways: per user, per entity, pe
 - If the tool uses AI, how are model changes communicated, and can you see what the model did?
 - Where is your data stored, and is it used to train models?
 
-In December 2026, the SEC's chief accountant said AI tools that feed the financial statements belong in the ICFR risk assessment, and that vendor assurance reports don't replace management's own evaluation. See [what the statement means for ICFR](ai-financial-reporting-icfr.html).
+In December 2026, a staff statement from the SEC's chief accountant said AI tools that might be a source of misstatement are likely relevant to management's ICFR assessment, and that management remains responsible for assessing the controls over those systems. See [what the statement means for ICFR](ai-financial-reporting-icfr.html).
 
 ## Implementation is the real cost
 

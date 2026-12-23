@@ -102,11 +102,13 @@ Our article on [balance sheet account reconciliation](balance-sheet-reconciliati
 
 ## FAQ
 
-**How many days should be on a month-end close checklist?** As many as your close takes. Many mid-size companies close in five to eight working days. APQC's benchmark puts the median at 6.0 days for the monthly consolidated statements. See [how long the close should take](how-long-should-month-end-close-take.html).
+**How many days should be on a month-end close checklist?** As many as your close takes. APQC's benchmark puts the median at 6.0 calendar days for the monthly consolidated statements. See [how long the close should take](how-long-should-month-end-close-take.html).
 
 **Should the checklist be the same every month?** The core should be. Add quarter-end and year-end steps as separate sections so they don't get missed.
 
 **What's the most common gap in a close checklist?** Review evidence. Many teams do the review but don't record who did it, when, and what they checked. Auditors need that record.
+
+*Correction, December 23, 2026: An earlier version presented APQC's 6.0-day median close as working days and gave a range of five to eight working days. APQC counts calendar days, and the range had no source, so we removed it.*
 
 ## Sources
 

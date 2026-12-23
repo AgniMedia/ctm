@@ -26,5 +26,5 @@ Comments are due February 16, 2027. The proposal does not yet include an effecti
 
 ## Sources
 
-- [FASB, Proposed ASU, Debt (Topic 470): Subjective Acceleration Clauses and Debt Default Disclosures (December 17, 2026)](https://fasb.org/Page/Document?pdf=Proposed%20ASU%E2%80%94Debt%20(Topic%20470)%E2%80%94Subjective%20Acceleration%20Clauses%20and%20Debt%20Default%20Disclosures.pdf&title=Proposed%20Accounting%20Standards%20Update%E2%80%94Debt%20(Topic%20470):%20Subjective%20Acceleration%20Clauses%20and%20Debt%20Default%20Disclosures)
+- [FASB, Proposed ASU, Debt (Topic 470): Subjective Acceleration Clauses and Debt Default Disclosures (December 17, 2026)](https://storage.fasb.org/Proposed%20ASU%E2%80%94Debt%20(Topic%20470)%E2%80%94Subjective%20Acceleration%20Clauses%20and%20Debt%20Default%20Disclosures.pdf)
 - [CPA Practice Advisor, FASB Looks to Improve Disclosures About Debt Defaults (December 18, 2026)](https://www.cpapracticeadvisor.com/2026/12/18/fasb-looks-to-improve-disclosures-about-debt-defaults/196428/)

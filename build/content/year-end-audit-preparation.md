@@ -13,7 +13,7 @@ keyword: year-end audit preparation
 seo_title: 'Year-end audit preparation: PBC list and timeline'
 description: 'Year-end audit preparation for controllers: what goes on the PBC list, a timeline that works back from the report date, and what usually causes delays.'
 dek: What auditors ask for at year-end, when they ask, and how to have it ready before fieldwork starts. With a PBC list you can copy and a timeline that works back from the report date.
-why: Most audit overruns come from late or incomplete client schedules, and the fee usually follows the hours.
+why: Late or incomplete client schedules are a common cause of audit overruns, and the fee usually follows the hours.
 ---
 **Year-end audit preparation** starts with one document: the auditor's list of items "provided by client" (the PBC list). If every item on that list is ready, reconciled and tied to the trial balance on the agreed date, fieldwork usually finishes on time. If a third of it arrives late, the audit runs over and the fee usually follows.
 
@@ -32,7 +32,7 @@ Work back from the date the report has to be signed.
 | 3 to 1 | Fieldwork, follow-up questions, proposed adjustments, management representation letter. |
 | 0 | Report signed. |
 
-For a large accelerated filer the 10-K is due 60 days after year-end, so for December 31, 2026 that is March 1, 2027. Our [10-K and 10-Q deadlines guide](10-k-10-q-filing-deadlines.html) gives the dates for each filer type. Private companies usually have a deadline set by their lenders, often 90 or 120 days after year-end; check the reporting covenant in your credit agreement rather than assuming.
+For a large accelerated filer the 10-K is due 60 days after year-end, so for December 31, 2026 that is March 1, 2027. Our [10-K and 10-Q deadlines guide](10-k-10-q-filing-deadlines.html) gives the dates for each filer type. Private companies usually have a deadline set by their lenders; check the reporting covenant in your credit agreement rather than assuming.
 
 
 Work back from your filing date. The [key dates calendar](key-dates.html) has the 2027 10-K due dates by filer type and the main tax dates.
@@ -51,7 +51,7 @@ Every firm has its own format, but the requests fall into the same groups. A typ
 - **Debt:** agreements and amendments, covenant calculations, interest roll-forward.
 - **Revenue:** contract listing, significant new contracts, the cut-off sample support. See our [ASC 606 revenue recognition guide](revenue-recognition-asc-606.html).
 - **Equity and stock compensation:** cap table, board minutes, grant and forfeiture schedules.
-- **Tax:** the provision workpapers and the tax rate reconciliation, now more detailed under [ASU 2023-09](income-tax-disclosures-asu-2023-09.html).
+- **Tax:** the provision workpapers and the tax rate reconciliation, now more detailed for public business entities under [ASU 2023-09](income-tax-disclosures-asu-2023-09.html).
 - **Legal:** list of attorneys for legal letters, a summary of claims.
 - **Controls:** evidence of review for key controls, if the audit covers internal control.
 
@@ -60,7 +60,7 @@ Every firm has its own format, but the requests fall into the same groups. A typ
 1. **Reconciliations that tie to the wrong number.** A reconciliation that ties to a pre-adjustment trial balance means the auditor has to ask, and you have to redo it. Lock the trial balance version before you start sending schedules. Our [balance sheet reconciliation process](balance-sheet-reconciliation-process.html) covers how to set preparer and reviewer sign-offs.
 2. **Missing evidence of review.** Auditors test whether a control operated, so a reconciliation that someone reviewed but didn't sign or date counts as not reviewed.
 3. **Estimates without written support.** For reserves and accruals, write down the method, the inputs and why you chose them when you book the entry.
-4. **Late confirmations.** Bank and legal confirmations depend on third parties. Under [SAS 150](news-sas-150-external-confirmations.html), private company auditors will confirm cash held by third parties more often from 2028 audits.
+4. **Late confirmations.** Bank and legal confirmations depend on third parties. Under [SAS 150](news-sas-150-external-confirmations.html), auditors of private companies must confirm cash held by third parties unless certain conditions exist. The standard takes effect December 15, 2028.
 5. **One person holding everything.** If your senior accountant is the only one who knows the inventory reserve, fieldwork stalls when they are out. Name a backup for each PBC section.
 
 ## A worked example: the unrecorded liabilities search
@@ -76,10 +76,10 @@ One entry like this is rarely a problem. Several suggest the close cut-off is we
 
 ## Should you ask the auditors what changed?
 
-Yes, at the planning meeting. In 2026 the PCAOB's [QC 1000 standard](news-qc-1000-effective.html) took effect for audit firms that inspect public company audits, and private company auditors have [SAS 151 on fraud](news-sas-151-fraud.html) coming. Both can change what your auditors document and ask for. It's better to hear about a new request in October than in February.
+Yes, at the planning meeting. In 2026 the PCAOB's [QC 1000 standard](news-qc-1000-effective.html) took effect for audit firms that perform public company audits, and private company auditors have [SAS 151 on fraud](news-sas-151-fraud.html) coming. Both can change what your auditors document and ask for. It's better to hear about a new request in October than in February.
 
 ## Sources
 
 - [SEC, revisions to accelerated filer definition and filing deadlines (Release 33-8644)](https://www.sec.gov/rules-regulations/2005/12/revisions-accelerated-filer-definition-accelerated-deadlines-filing-periodic-reports)
-- [AICPA, SAS No. 150 External Confirmations](https://www.aicpa-cima.com/resources/download/aicpa-statement-on-auditing-standards-no-150)
-- [PCAOB, QC 1000 adopting release and amendments (September 9, 2026)](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-adopts-amendments-to-its-quality-control-standard)
+- [AICPA, AICPA updates standards involving audit confirmations (May 2026)](https://www.aicpa-cima.com/news/article/aicpa-updates-standards-involving-audit-confirmations)
+- [PCAOB, PCAOB adopts amendments to its quality control standard (September 9, 2026)](https://pcaobus.org/news-events/news-releases/news-release-detail/pcaob-adopts-amendments-to-its-quality-control-standard)

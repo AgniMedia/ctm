@@ -15,7 +15,7 @@ description: 'Managerial vs financial accounting: who each serves, the rules eac
 dek: Financial accounting reports to outsiders under GAAP. Managerial accounting informs decisions inside the company and follows no outside rules. Where the two meet in a controller's job, with a product costing example.
 why: Controllers at mid-size companies usually own both, and the gap between the two sets of numbers is where most management questions come from.
 ---
-The difference between managerial vs financial accounting is the audience. **Financial accounting** produces statements for outsiders (lenders, investors, regulators, buyers) and must follow GAAP. **Managerial accounting** produces information for people inside the company to make decisions, and follows whatever rules are most useful.
+The difference between managerial vs financial accounting is the audience. **Financial accounting** produces statements for outsiders (lenders, investors, regulators, buyers) and usually follows US GAAP. **Managerial accounting** produces information for people inside the company to make decisions, and follows whatever rules are most useful.
 
 At a large company these are separate teams: the controller's group and FP&A. At a company with $50 million to $500 million in revenue, the controller often runs both.
 

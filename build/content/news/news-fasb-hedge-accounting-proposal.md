@@ -21,7 +21,7 @@ FASB issued a proposed Accounting Standards Update on targeted improvements to T
 The proposal would:
 
 - allow hedging of the interest rate risk of debt securities classified as held to maturity
-- define the SOFR overnight index swap rate so that it applies to any tenor
+- change the definition of the SOFR overnight index swap rate so that any SOFR tenor could qualify as a benchmark rate
 - make certain floating-to-floating cross-currency interest rate swaps eligible as hedging instruments in net investment hedges
 
 For a company with a small treasury function, the practical question is whether any hedge you skipped or documented awkwardly would now qualify. Talk to your auditors once FASB issues a final standard.
@@ -32,4 +32,4 @@ For a company with a small treasury function, the practical question is whether 
 
 ## Sources
 
-- [FASB news release (June 17, 2026)](https://fasb.org/news-and-meetings/in-the-news/fasb-seeks-public-comment-on-proposed-targeted-improvements-to-hedge-accounting-guidance-424706)
+- [FASB proposed Accounting Standards Update, Topic 815 (June 17, 2026, PDF)](https://storage.fasb.org/Proposed%20ASU%20Derivatives%20and%20Hedging%20(Topic%20815).pdf)

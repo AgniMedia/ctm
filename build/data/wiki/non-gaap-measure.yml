@@ -1,11 +1,11 @@
 term: Non-GAAP measure
 group: Reporting and standards
 order: 36
-answer: A financial measure that adjusts a GAAP figure, such as adjusted EBITDA. Public companies using one in SEC filings must reconcile it to the closest GAAP measure.
+answer: A financial measure that adjusts a GAAP figure, such as adjusted EBITDA. Public companies that disclose one, in SEC filings or elsewhere, must reconcile it to the most directly comparable GAAP measure.
 for_controllers: Lenders' covenant definitions of EBITDA often differ from the one in your earnings release.
 example: null
 related:
 - GAAP
 link: null
-source_name: null
-source_url: null
+source_name: SEC Regulation G
+source_url: "https://www.ecfr.gov/current/title-17/chapter-II/part-244"

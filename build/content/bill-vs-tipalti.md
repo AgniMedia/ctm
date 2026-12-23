@@ -21,7 +21,7 @@ BILL vs Tipalti is mostly a pricing-model choice. BILL charges $49 to $89 per us
 
 ## Plans and published prices
 
-From [BILL's pricing page](https://www.bill.com/pricing) and [Tipalti's pricing page](https://tipalti.com/pricing/), checked December 21 and 22, 2026.
+From [BILL's pricing page](https://www.bill.com/pricing) and [Tipalti's pricing page](https://tipalti.com/pricing/), checked December 23, 2026.
 
 | | BILL | Tipalti |
 |---|---|---|
@@ -34,13 +34,13 @@ From [BILL's pricing page](https://www.bill.com/pricing) and [Tipalti's pricing 
 
 ## A worked monthly cost
 
-Take a company with four people in AP, sending 300 ACH payments and 40 checks a month, needing PO matching (so BILL Corporate).
+Take a company with four people in AP, sending 300 ACH payments and 40 checks a month, on BILL Corporate, which includes two-way PO matching.
 
 **BILL Corporate:**
 - Users: 4 × $89 = $356
 - ACH: 300 × $0.59 = $177
 - Checks: 40 × $1.99 = $79.60
-- **Total: $612.60 a month**, before any card or instant-payment fees.
+- **Total: $612.60 a month**, before any instant-payment or wire fees.
 
 **Tipalti AP:** $99 a month base, plus per-invoice and per-payment fees from your quote. For Tipalti to come in under BILL here, those fees have to total less than $513.60 a month, which works out to about $1.51 for each of the 340 payments, with invoice fees included.
 
@@ -51,7 +51,7 @@ That break-even figure is the number to take into a Tipalti call. The example is
 | | BILL | Tipalti |
 |---|---|---|
 | ERP sync | Manual file import on Essentials; two-way sync with QuickBooks and Xero on Team and Corporate; NetSuite, Sage Intacct, Dynamics, Acumatica and others on Enterprise | NetSuite, Sage Intacct, QuickBooks, Dynamics, SAP, plus API |
-| PO matching | Two-way on Corporate; two- and three-way with PO sync on Enterprise | Two- and three-way |
+| PO matching | Two-way included on Corporate, add-on on lower plans; two- and three-way with PO sync on Enterprise | Two- and three-way |
 | Multi-entity | Corporate and Enterprise | Listed for the platform |
 | Approvals and controls | Custom approval policies from Corporate; dual control on Enterprise | Approvals and entity-specific rules listed |
 | International payments | Supported; fees listed per method | 200+ countries and territories, multiple currency accounts, FX management |
@@ -65,11 +65,11 @@ That break-even figure is the number to take into a Tipalti call. The example is
 
 Dual control, meaning a second person must approve sensitive changes, appears only on BILL's Enterprise plan. If you are below Enterprise, ask how a change to a supplier's bank details is approved. Our [financial controls](financial-controls.html) guide explains why that step matters.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BILL or Tipalti. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">Preview: no sponsor is booked.</p></div>
+<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BILL or Tipalti. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
 
 ## How we compared them
 
-All prices and features come from the two vendors' pricing pages, checked on December 21 and 22, 2026. We haven't used either product, neither paid to appear, and we recheck prices every quarter. For two more AP options, AvidXchange and Stampli, see our [AP automation software](ap-automation-software.html) shortlist.
+All prices and features come from the two vendors' pricing pages, checked on December 23, 2026. We haven't used either product, and neither paid to appear. For two more AP options, AvidXchange and Stampli, see our [AP automation software](ap-automation-software.html) shortlist.
 
 ## FAQ
 

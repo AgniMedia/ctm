@@ -34,7 +34,7 @@ The Codification is numbered by area, then topic, subtopic, section and paragrap
 
 | Topic range | Area | Topics controllers use most |
 |---|---|---|
-| 100s | Presentation | 205 discontinued operations, 230 cash flows, 280 segments |
+| 100s | Presentation | 205-20 discontinued operations, 230 cash flows, 280 segments |
 | 300s | Assets | 310 receivables, 326 credit losses, 330 inventory, 350 goodwill and intangibles, 360 property and equipment |
 | 400s | Liabilities | 405, 450 contingencies, 470 debt |
 | 500s | Equity | 505 equity |
@@ -76,7 +76,7 @@ GAAP, tax and IFRS answer different questions. Tax accounting follows the Intern
 
 ## Where to read the rules
 
-The FASB offers free basic access to the Codification at asc.fasb.org after registration. Firm guides from Deloitte, KPMG, PwC, EY and others explain how the rules apply. They are helpful, but they aren't authoritative.
+The FASB publishes the Codification at asc.fasb.org. Firm guides from Deloitte, KPMG, PwC, EY and others explain how the rules apply. They are helpful, but they aren't authoritative.
 
 ## Sources
 

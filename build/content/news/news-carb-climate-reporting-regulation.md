@@ -22,7 +22,7 @@ The California Air Resources Board approved its initial regulation for the state
 - **SB 261 (climate risk):** applies above $500 million in revenue. CARB said it was not enforcing it under a court order, so reporting was voluntary.
 - **Revenue test:** tied to gross receipts reported to the California Franchise Tax Board.
 
-**Since then:** CARB withdrew the regulation from state review to clarify some requirements and move the first deadline from August 10 to November 10, 2026. California's Office of Administrative Law approved the revised regulation on October 12, 2026, and it took effect that day, according to Sullivan & Cromwell. CARB said it would accept 2026 reports whether or not the company had obtained limited assurance. The Ninth Circuit has paused enforcement of SB 261 while litigation continues; SB 253 has not been paused.
+**Since then:** CARB withdrew the regulation from state review to clarify some requirements and move the first deadline from August 10 to November 10, 2026, according to Sullivan & Cromwell. California's Office of Administrative Law approved the revised regulation in October 2026, and it took effect October 12, 2026. CARB said it would accept 2026 reports whether or not assurance had been obtained. After a November 9, 2026 Ninth Circuit order, CARB said it is not enforcing SB 253 Scope 3 or SB 261 reporting for now. The court left the Scope 1 and Scope 2 requirements in place.
 
 **Related:** [SEC climate disclosure rule rescission proposed in full](news-sec-climate-disclosure-rule-rescission.html); [ASB attestation proposal adds rules for sustainability reports](news-asb-attestation-sustainability-proposal.html).
 
@@ -32,3 +32,5 @@ The California Air Resources Board approved its initial regulation for the state
 
 - [CARB news release on the climate transparency regulation](https://ww2.arb.ca.gov/news/carb-approves-climate-transparency-regulation-entities-doing-business-california)
 - [Sullivan & Cromwell, CARB initial regulation confirms November 10 deadline (October 2026)](https://www.sullcrom.com/insights/memo/2026/October/CARB-Initial-Regulation-Confirms-November-10-Reporting-Deadline)
+- [CARB, Guidance for SB 253 2026 reporting (September 2026, PDF)](https://ww2.arb.ca.gov/sites/default/files/2026-09/2026_SB253_Reporting_Guidance.pdf)
+- [CARB, SB 253 enforcement notice (December 2026, PDF)](https://ww2.arb.ca.gov/sites/default/files/2026-12/SB253_EnforcementNotice_Dec2026.pdf)

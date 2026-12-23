@@ -65,5 +65,5 @@ An ERP implementation usually has committed funding and clear requirements early
 
 ## Sources
 
-- [Deloitte DART, FASB Amends Guidance on the Accounting for and Disclosure of Software Costs (2025)](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2025/fasb-asu-amends-software-costs-guidance)
+- [FASB, ASU 2025-06, Intangibles, Goodwill and Other, Internal-Use Software (Subtopic 350-40) (PDF)](https://storage.fasb.org/ASU%202025-06.pdf)
 - [EY, US Week in Review, December 17, 2026](https://www.ey.com/en_us/technical/accountinglink/us-week-in-review-17-december-2026)

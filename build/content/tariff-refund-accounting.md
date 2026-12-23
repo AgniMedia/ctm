@@ -35,17 +35,17 @@ Refunds run through US Customs and Border Protection's CAPE process, which track
 
 ## When is a refund "probable" or "realized"?
 
-Cherry Bekaert maps the CAPE stages to the two models. In its reading, both models are generally met once CBP shows the refund transmitted to Treasury, and certainly once the payment arrives. Earlier stages, such as an accepted claim or a recalculation, can support "probable" under the loss-recovery model if the amount is known. That is one firm's interpretation, so agree the evidence with your auditors before quarter-end.
+Cherry Bekaert maps the CAPE stages to the two models. In its reading, both models are met once CBP shows the refund transmitted to Treasury, and once the payment arrives. Before that, the gain-contingency model is not met. Under the loss-recovery model, a claim number alone is not enough, the recalculation stage is debatable, and liquidation without IEEPA duties meets the test once the 90-day correction window has passed. That is one firm's interpretation, so agree the evidence with your auditors before quarter-end.
 
 **Our view:** for an importer with entries that are inside the protest window or already in a court case, and amounts that tie to entry records, the loss-recovery model usually gives the more faithful picture. If your entries are past the window, or the amount depends on facts CBP hasn't accepted, wait for realization. Either way, write down which model you chose and the evidence at each date. This is a judgment your auditors will test, and they may see it differently.
 
 ## Where does the refund go in the income statement?
 
-The Q&As say it will generally be appropriate to record the recovery the same way the tariff was originally recorded:
+Cherry Bekaert's summary says the recovery generally follows where the tariff was originally recorded:
 
 - tariffs still in inventory reduce the inventory's carrying amount
-- tariffs on goods already sold generally reduce cost of goods sold; Cherry Bekaert notes some companies may prefer to present that part as other income
-- tariffs capitalized into property and equipment reduce its cost, with a smaller depreciation charge from then on
+- tariffs on goods already sold generally reduce cost of goods sold; Cherry Bekaert suggests considering other income presentation for that part
+- tariffs capitalized into property and equipment reduce its cost; consider the effect on depreciation
 
 **Worked example.** A distributor paid $900,000 of IEEPA tariffs in 2025 and capitalized them into inventory. When the refund meets the company's recognition threshold, 80% of those goods have been sold.
 
@@ -95,3 +95,4 @@ The Technical Q&As are nonauthoritative for everyone. They are widely used becau
 - [Supreme Court opinion, Learning Resources, Inc. v. Trump, No. 24-1287 (PDF)](https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf)
 - [AICPA, TQA 7700.01-.05, Accounting considerations for mandated refunds of IEEPA tariffs](https://www.aicpa-cima.com/resources/download/tqa-section-7700-01-05-accounting-considerations-for-mandated-refunds-of-ieepa-tariffs)
 - [Cherry Bekaert, Q3 2026 accounting updates: FASB, GASB and tariffs](https://www.cbh.com/insights/newsletters/q3-2026-accounting-updates-fasb-gasb-tariffs/)
+- [CBP, CSMS # 68340863, CAPE for IEEPA Refunds (April 13, 2026)](https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f?reqfrom=share)

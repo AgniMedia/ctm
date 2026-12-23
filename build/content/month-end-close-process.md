@@ -14,7 +14,7 @@ description: 'How the month-end close process works at mid-size companies: the f
 dek: What the close is for, how a mid-size company runs it day by day, where it usually goes wrong, and how to make it faster without losing control.
 why: The close is the controller's core process. How fast and clean it runs decides when leadership gets numbers they can use, and how the audit goes.
 ---
-The month-end close process is the set of steps an accounting team takes after each month ends to record every transaction, check every balance and produce financial statements that leadership can rely on. At a mid-size company it usually runs over five to eight working days and moves through four phases: cutoff and subledgers, entries and accruals, reconciliation and review, then reporting. The median company in APQC's benchmark takes 6.0 days to complete its monthly consolidated statements.
+The month-end close process is the set of steps an accounting team takes after each month ends to record every transaction, check every balance and produce financial statements that leadership can rely on. It moves through four phases: cutoff and subledgers, entries and accruals, reconciliation and review, then reporting. The median company in APQC's benchmark takes 6.0 calendar days to complete its monthly consolidated statements.
 
 This guide covers each phase, who owns what, the controls that matter, how to measure the close, and how to make it faster. Each section links to a deeper article.
 
@@ -103,7 +103,7 @@ For public companies these are part of internal control over financial reporting
 
 ## How to measure your close
 
-The standard measure is **days to close**: the number of working days from the last day of the month until the financial statements are final. Count it the same way every month, and say whether you mean working days or calendar days and where the clock stops.
+The standard measure is **days to close**: the number of days from the last day of the month until the financial statements are final. Count it the same way every month, and say whether you mean working days or calendar days and where the clock stops.
 
 Other useful measures:
 
@@ -124,7 +124,7 @@ Most teams that cut their close do it in this order:
 5. **Automate matching and reconciliations** where volume is high, such as bank, credit card and intercompany.
 6. **Then consider software.** Close management and reconciliation tools help most once the process is clear. Our guide to [financial close software](financial-close-software.html) explains the categories.
 
-Watch the rules on debt, too: FASB has [proposed a simpler test for debt with subjective acceleration clauses](news-fasb-subjective-acceleration-clauses.html), which affects when loans move to current liabilities at month-end.
+Watch the rules on debt, too: FASB has [proposed a simpler test for debt with subjective acceleration clauses](news-fasb-subjective-acceleration-clauses.html), which would change when loans move to current liabilities at month-end.
 
 A faster close is only worth it if the numbers stay right. Track post-close adjustments as you speed up; if they rise, slow down.
 
@@ -147,6 +147,8 @@ Two topics behind many close entries have their own guides: [accrual accounting]
 **Who is responsible for the month-end close?** The controller owns it. The assistant controller usually runs it day to day.
 
 **Should the close be measured in working days or calendar days?** Either works if you're consistent. Working days are more common inside companies; say which you use when you compare with a benchmark.
+
+*Correction, December 23, 2026: An earlier version presented APQC's 6.0-day median close as working days, gave a range of five to eight working days, and said FASB's subjective acceleration clause proposal changes when debt is current. APQC counts calendar days, the range had no source and was removed, and the FASB change is still a proposal.*
 
 ## Sources
 

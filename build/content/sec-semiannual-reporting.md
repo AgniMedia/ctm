@@ -15,7 +15,7 @@ description: The SEC's semiannual reporting proposal would let companies file Fo
 dek: The SEC's May 2026 proposal would let public companies swap quarterly 10-Qs for a semiannual Form 10-S. It's not final. What it would change for the close and what to decide now.
 why: If the rule is adopted, your board may choose to report twice a year instead of four times. That choice changes the close calendar, the audit and investor relations, and the controller will be asked for a view.
 ---
-Under the SEC's semiannual reporting proposal of May 5, 2026, a public company could file one semiannual report on a new Form 10-S, plus its 10-K, instead of three 10-Qs and a 10-K. A company would choose each year by checking a box on its 10-K. The proposal is not final. In December 2026, the FASB began a project to make sure GAAP works for either cadence.
+Under the SEC's semiannual reporting proposal of May 5, 2026, a public company could file one semiannual report on a new Form 10-S, plus its 10-K, instead of three 10-Qs and a 10-K. A company would choose each year by checking a box on its 10-K. The proposal is not final. In December 2026, the FASB began a project to make sure GAAP works for either cadence, CFO Dive reported.
 
 ## What the SEC proposed
 
@@ -34,7 +34,7 @@ The SEC also asked whether the PCAOB should change its standards to fit semiannu
 
 - The comment period ended in July 2026. CFO Dive reported strong opposition from thousands of respondents.
 - A final rule needs a Commission vote, and the SEC has given no timeline, according to CFO Dive.
-- On December 16, 2026, the FASB voted unanimously to add a project keeping GAAP neutral to reporting frequency. It will go through normal due process, including public comment. See our [news story on the FASB vote](news-fasb-reporting-frequency-project.html).
+- On December 16, 2026, the FASB voted unanimously to add a project keeping GAAP neutral to reporting frequency, according to CFO Dive. It will go through normal due process, including public comment. See our [news story on the FASB vote](news-fasb-reporting-frequency-project.html).
 
 ## What semiannual reporting would change for the controller
 
@@ -73,5 +73,6 @@ Nothing changes until a final rule is adopted. For now:
 ## Sources
 
 - [SEC, proposed rule on optional semiannual reporting, File No. S7-2026-15](https://www.sec.gov/rules-regulations/2026/05/s7-2026-15)
-- [Dechert, SEC Proposes Optional Semiannual Reporting for Public Companies (May 2026)](https://www.dechert.com/knowledge/onpoint/2026/5/sec-proposes-optional-semiannual-reporting-for-public-companies.html)
+- [SEC, Semiannual Reporting proposing release, Release No. 33-11414 (May 5, 2026)](https://www.sec.gov/files/rules/proposed/2026/33-11414.pdf)
+- [SEC, Fact sheet: Proposal to Allow Optional Semiannual Reporting](https://www.sec.gov/files/33-11414-fact-sheet.pdf)
 - [CFO Dive, FASB to tackle semiannual reporting's potential accounting impact (December 2026)](https://www.cfodive.com/news/fasb-tackle-semiannual-reportings-potential-accounting-impact-GAAP/886080/)

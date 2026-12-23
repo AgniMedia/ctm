@@ -18,10 +18,10 @@ The FASB equity method proposal would change which investments use the equity me
 
 FASB issued a proposed Accounting Standards Update to Topic 323, Investments, Equity Method and Joint Ventures, on October 28, 2026. Comments are due January 11, 2027, and no effective date has been set.
 
-As summarized by KPMG, the proposal would:
+The proposal would:
 
 - apply a single significant influence threshold regardless of the investee's legal form, keeping the 20% presumption
-- presume that a noncontrolling general partner has significant influence
+- specify that a noncontrolling general partner, or an equivalent such as an LLC managing member, has significant influence
 - stop applying the equity method to partnership interests without significant influence
 - move guidance on complex allocations, such as distribution waterfalls, from Subtopic 970-323 to 323-10
 - remove real estate venture consolidation guidance
@@ -32,4 +32,5 @@ As summarized by KPMG, the proposal would:
 
 ## Sources
 
+- [FASB, Proposed ASU, Investments, Equity Method and Joint Ventures (Topic 323): Equity Method of Accounting, Targeted Improvements (October 28, 2026, PDF)](https://storage.fasb.org/Proposed%20ASU%20Investments%E2%80%94Equity%20Method%20and%20Joint%20Ventures%20(Topic%20323)%E2%80%94Equity%20Method%20of%20Accounting%E2%80%94Targeted%20Improvements.pdf)
 - [KPMG summary of the FASB proposal (October 2026)](https://kpmg.com/us/en/frv/reference-library/2026/fasb-proposes-targeted-improvements-equity-method-accounting.html)

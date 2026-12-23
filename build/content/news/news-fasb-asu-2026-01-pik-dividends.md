@@ -12,7 +12,7 @@ keyword: ASU 2026-01
 seo_title: 'ASU 2026-01: paid-in-kind dividends on preferred stock'
 description: Issuers must measure PIK dividends on equity-classified preferred stock at the stated dividend rate.
 dek: Issuers must measure PIK dividends on equity-classified preferred stock at the stated dividend rate.
-why: Companies with private equity or venture backing often have preferred stock that pays dividends in kind, and this settles a measurement question auditors had raised.
+why: Companies with private equity or venture backing often have preferred stock that pays dividends in kind, and this settles a measurement question stakeholders had raised.
 ---
 ASU 2026-01 settles how to measure dividends on preferred stock that are paid in more shares rather than cash.
 

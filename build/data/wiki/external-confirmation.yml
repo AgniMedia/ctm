@@ -2,7 +2,7 @@ term: External confirmation
 group: Audit and controls
 order: 44
 answer: Audit evidence received directly from a third party, such as a bank confirming a cash balance.
-for_controllers: Under SAS 150, private company auditors will confirm cash held by third parties more often, from 2028 year-ends.
+for_controllers: Under SAS 150, private company auditors must confirm cash held by third parties unless certain conditions apply, from 2028 year-ends.
 example: null
 related:
 - PBC list

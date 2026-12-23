@@ -16,7 +16,7 @@ why: The controller's team usually builds the proxy compensation tables, so thes
 ---
 The SEC executive compensation proposal would cut the tables and executives covered in the proxy statement.
 
-The SEC proposed amendments to Item 402 of Regulation S-K on November 13, 2026, in Release 33-11455. Comments were open for 60 days after Federal Register publication.
+The SEC proposed amendments to Item 402 of Regulation S-K on November 13, 2026, in Release 33-11455. Comments are due January 19, 2027.
 
 - **Named executives:** limited to the principal executive officer and principal financial officer.
 - **Tables:** three new tables would replace four existing ones.
@@ -35,3 +35,4 @@ The proposal follows the [Regulation S-K review the SEC started in January](news
 ## Sources
 
 - [SEC press release 2026-114 (November 13, 2026)](https://www.sec.gov/newsroom/press-releases/2026-114-sec-proposes-executive-director-compensation-disclosure-reforms)
+- [SEC, Executive Compensation Disclosure Reform, File No. S7-2026-39](https://www.sec.gov/rules-regulations/2026/11/s7-2026-39)

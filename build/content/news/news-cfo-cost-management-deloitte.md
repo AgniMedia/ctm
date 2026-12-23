@@ -10,8 +10,8 @@ month: 2026-04
 live_day: 15
 keyword: CFO cost management
 seo_title: 'CFO cost management: Deloitte CFO Signals Q1 2026'
-description: 52% of CFOs named cost management as their biggest internal concern, and automation was the cost lever they trusted most.
-dek: 52% of CFOs named cost management as their biggest internal concern, and automation was the cost lever they trusted most.
+description: 52% of CFOs named cost management as their biggest internal concern, and automation was the cost lever most often cited as proven.
+dek: 52% of CFOs named cost management as their biggest internal concern, and automation was the cost lever most often cited as proven.
 why: Cost pressure from the CFO usually lands on the close and on back-office headcount, which makes automation projects easier to fund.
 ---
 CFO cost management was the top internal concern in Deloitte's first-quarter survey of large-company CFOs.

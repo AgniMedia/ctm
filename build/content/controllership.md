@@ -46,7 +46,7 @@ Accounting and consulting firms sell controllership services: running the close,
 - **Growth:** the team adds an assistant controller and specialists in revenue, tax or reporting; close software arrives.
 - **IPO or sale:** SOX readiness, a chief accounting officer, technical accounting and SEC reporting.
 
-The data shows the role widening. Our article on the [role of the controller](role-of-the-controller.html) covers who is filling these jobs, and the [Controller Wiki](controller-wiki.html) has short entries on each term above.
+Our article on the [role of the controller](role-of-the-controller.html) covers who is filling these jobs, and the [Controller Wiki](controller-wiki.html) has short entries on each term above.
 
 ## Sources
 

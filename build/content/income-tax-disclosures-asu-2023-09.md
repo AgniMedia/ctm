@@ -42,7 +42,7 @@ Public companies have to finish this note before their [10-K deadline](10-k-10-q
 7. Nontaxable or nondeductible items
 8. Changes in unrecognized tax benefits
 
-Items in categories 2, 4, 5 and 7 are broken out further when they meet a 5% threshold: 5% of the amount you get by multiplying pretax income by the statutory rate. For a US company at the 21% federal rate, an item is broken out when its tax effect exceeds 1.05% of pretax income.
+Items in categories 2, 4, 5 and 7 are broken out further when they meet a 5% threshold: 5% of the amount you get by multiplying pretax income by the statutory rate. For a US company at the 21% federal rate, an item is broken out when its tax effect is 1.05% of pretax income or more.
 
 Public business entities also describe which states make up more than half of the state and local category.
 
@@ -62,15 +62,15 @@ A US public company has pretax income of $40 million.
 | Changes in valuation allowances | (200) | (0.5%) |
 | Effective tax | 9,700 | 24.25% |
 
-The threshold is $420,000 (5% of $8.4 million). Germany ($520,000) clears it and is shown on its own line. The executive compensation item ($300,000) is below the threshold, so it could sit in "other"; showing it separately is allowed.
+The threshold is $420,000 (5% of $8.4 million). Germany ($520,000) clears it and is shown on its own line. The executive compensation item ($300,000) is below the threshold, so it could sit in "other".
 
 ## What private companies disclose instead
 
-Entities that are not public business entities don't present a numeric rate reconciliation. They describe the nature and effect of the specified categories, and name the individual jurisdictions that cause a significant difference between the statutory and effective rate. Most private companies can do this in a few paragraphs.
+Entities that are not public business entities don't present a numeric rate reconciliation. They describe the nature and effect of significant reconciling items in the specified categories, and name the individual jurisdictions that cause a significant difference between the statutory and effective rate. Most private companies can do this in a few paragraphs.
 
 ## What the update removed
 
-Two older requirements went away: the details of unrecognized tax benefits that could change significantly within 12 months, and the cumulative temporary differences on undistributed foreign earnings when no deferred tax liability is recorded.
+Two older requirements went away: the details of unrecognized tax benefits that could change significantly within 12 months, and the cumulative amount of each type of temporary difference when no deferred tax liability is recognized for investments in subsidiaries and corporate joint ventures.
 
 ## Transition
 
@@ -89,7 +89,7 @@ The [GAAP accounting explainer](gaap-accounting.html) describes how an ASU like 
 
 ### Does a private company need the numeric rate reconciliation?
 
-No. Entities that aren't public business entities describe the specified categories qualitatively and name jurisdictions that cause significant differences.
+No. Entities that aren't public business entities describe significant reconciling items in the specified categories qualitatively and name jurisdictions that cause significant differences.
 
 ### Is income taxes paid the same as current tax expense?
 
@@ -102,4 +102,4 @@ Then you disclose only the federal, state and foreign totals. The jurisdiction b
 ## Sources
 
 - [Journal of Accountancy, New FASB standard addresses income tax disclosures (December 2023)](https://www.journalofaccountancy.com/news/2023/dec/new-fasb-standard-addresses-income-tax-disclosures.html)
-- [Deloitte, Income tax disclosure considerations related to the adoption of ASU 2023-09 (2025)](https://dart.deloitte.com/USDART/home/publications/deloitte/heads-up/2025/income-tax-disclosure-considerations-related-adoption-asu-2023-09)
+- [FASB, ASU 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures (PDF)](https://storage.fasb.org/ASU%202023-09.pdf)

@@ -21,7 +21,7 @@ categories:
     url: "https://www.numeric.io/"
     does: Close checklist, automated balance sheet reconciliation, AI-drafted flux analysis, cash matching, and billing and revenue for usage-based models.
     erp: NetSuite named; other ERPs described generally
-    who: Names software and fintech customers; focuses on usage-based and complex revenue
+    who: Names software and fintech customers; billing and revenue product built for usage-based models
     price: Not published
   - n: Trintech
     url: "https://www.trintech.com/"
@@ -36,8 +36,8 @@ categories:
   tools:
   - n: DFIN (ActiveDisclosure)
     url: "https://www.dfinsolutions.com/"
-    does: "ActiveDisclosure: cloud software for financial and regulatory reporting with XBRL, plus Section 16 and other ownership forms. Arc Suite serves the funds industry."
-    erp: Excel-based data linking described; no ERP named
+    does: "ActiveDisclosure: cloud-based, XBRL-enabled software for financial and regulatory reporting. DFIN also lists ownership forms (Section 16). Arc Suite serves fund and insurance companies."
+    erp: Excel-based data management described; no ERP named
     who: Public and private companies, funds, law firms, government
     price: Not published
   - n: Workiva
@@ -90,5 +90,5 @@ categories:
     url: "https://tipalti.com/pricing/"
     does: AP automation with supplier portal, PO matching, tax form collection and global payments; separate mass payments product.
     erp: NetSuite, Sage Intacct, QuickBooks, Microsoft Dynamics, SAP
-    who: Finance teams paying many or international suppliers
+    who: Mid-market and enterprise finance teams; Mass Payments for payees across borders
     price: "Published starting prices: from $99 a month (AP) and $249 a month (mass payments), plus transaction fees"

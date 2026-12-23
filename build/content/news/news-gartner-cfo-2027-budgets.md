@@ -16,9 +16,9 @@ why: More acquisitions and capital projects mean more purchase accounting, integ
 ---
 Gartner CFO 2027 budgets research shows finance leaders planning more deals and more capital spending.
 
-Gartner released its survey of 150 finance leaders at companies with at least $250 million in revenue on November 11, 2026. Fieldwork ran August 17 to September 17.
+Gartner released its survey of 150 CFOs and senior finance leaders at companies with at least $250 million in revenue on November 11, 2026. Fieldwork ran August 17 to September 17.
 
-- **Acquisitions:** 50% expect an acquisition that will affect revenue in 2027, up from 32% a year earlier.
+- **Acquisitions:** 50% have an acquisition that would affect revenue in their planning horizon, up from 32% a year earlier.
 - **Capital spending:** 69% expect higher capital spending in 2027, up from 56%.
 - **Organic growth:** 43% expect organic growth above 5%, down from 67%.
 

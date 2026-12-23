@@ -158,7 +158,7 @@ def bs_recon():
     ws["A22"] = "3. Reconciling items (positive if the GL is higher than support)"; ws["A22"].font = BOLD
     header(ws, 23, ["Description", "Amount", "Date arose", "Age (days)", "Action and owner"])
     items = [("Cash received Dec 31 posted to GL, not yet applied in AR subledger", -6250.00, datetime.date(2026, 12, 31), "Apply in subledger, AR lead"),
-             ("Credit memo CM-2291 in subledger, GL entry posted Jan 2", -600.00, datetime.date(2026, 12, 29), "Timing only, clears in January")]
+             ("Credit memo CM-2291 posted to GL Dec 29, applied in AR subledger Jan 2", -600.00, datetime.date(2026, 12, 29), "Timing only, clears in January")]
     for i in range(10):
         r = 24 + i
         if i < len(items):
@@ -252,7 +252,7 @@ def accruals():
         "1. Set the month end and the age limit in the yellow cells.",
         "2. For each accrual, enter the opening balance (last month's closing), this month's new accrual, reversals (negative) and invoices matched against it (negative).",
         "3. Type the GL balance for accrued liabilities. The difference to the general ledger should be zero.",
-        "4. Investigate any line marked Check: aged. An accrual that is months old usually means the invoice was coded to a different account.",
+        "4. Investigate any line marked Check: aged. An accrual that is months old can mean the invoice was coded to a different account.",
         "Sample data: five grey rows show a payroll accrual, freight, an audit fee, an aged consulting accrual and utilities.",
         "Related guide: controllertoday.com/accrual-accounting.html"])
     p = os.path.join(OUT, "accrual-schedule.xlsx"); wb.save(p); return p
