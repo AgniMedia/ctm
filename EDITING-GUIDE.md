@@ -1,6 +1,6 @@
 # How to edit and schedule a page
 
-Open `https://YOUR-DOMAIN/admin/` on a laptop or phone and sign in (see LAUNCH-SETUP.md). Every save goes to GitHub and the site rebuilds within a few minutes. Pages scheduled for a later day stay hidden until that morning's rebuild.
+Open `https://www.controllertoday.com/admin/` on a laptop or phone and sign in with your GitHub token (see README.md). Every save goes to GitHub and the site rebuilds within a few minutes. Pages scheduled for a later day stay hidden until that morning's rebuild.
 
 ## What's in the editor
 
@@ -29,7 +29,7 @@ Keep to the site's rules: a source link beside every fact, no invented quotes or
 
 ## Schedule a page
 
-**Go-live day** counts from launch day, which is day 1. Before launch, a page with day 10 appears on the tenth morning. After launch, every page already past its day stays live, and a new page with day 1 appears the next morning. To hold back a page that's already scheduled, give it a higher day number.
+**Go-live day** counts from launch day, which is day 1. Launch day was December 22, 2026, so a page with day 10 appeared on December 31. After launch, every page already past its day stays live, and a new page with day 1 appears the next morning. To hold back a page that's already scheduled, give it a higher day number.
 
 For templates, the Key dates page, the Software guide, the Controller Wiki page and wiki groups, the days are in **Jobs, moves, tools and schedule > Launch schedule**.
 

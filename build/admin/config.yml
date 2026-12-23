@@ -1,11 +1,10 @@
 # Controller Today editor (Sveltia CMS). Paths are from the top of the repository.
-# Before first use: replace OWNER/REPO below with your GitHub repository, e.g. sd/controller-today.
 backend:
   name: github
   repo: AgniMedia/ctm
   branch: main
   # Optional "Sign in with GitHub" button: deploy sveltia-cms-auth and put its address here.
-  # Without it, sign in with a GitHub personal access token (see LAUNCH-SETUP.md).
+  # Without it, sign in with a GitHub personal access token (see README.md).
   # base_url: https://sveltia-cms-auth.YOUR-SUBDOMAIN.workers.dev
 
 site_url: https://www.controllertoday.com
