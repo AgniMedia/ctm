@@ -128,8 +128,8 @@ def nav(current):
     CAR = [("careers.html", "Careers &amp; Learning"), ("on-the-move.html", "On the Move"), ("on-the-move.html#cfo", "CFO moves"),
            ("on-the-move.html#accounting", "Controller and CAO moves"), ("role-of-the-controller.html", "Finance in Action")]
     MORE = [("briefing.html", "The Briefing newsletter"), ("about.html", "About us"), ("about.html#standards", "Editorial standards"),
-            ("advertise.html", "Advertise"), ("contact.html", "Contact us for PR and advertising"), ("advertise.html#partner-news", "Partner news, from $1,000"),
-            ("contribute.html", "Contribute or send news"), ("about.html#paid", "How we label paid work")]
+            ("contact.html", "Contact us"),
+            ("contribute.html", "Contribute or send news")]
 
     def li(href, label):
         c = ' aria-current="page"' if href == current else ""
@@ -152,7 +152,7 @@ def nav(current):
 {li("controller-wiki.html", "Controller Wiki")}
 {li("jobs.html", "Jobs")}
 {dd("Careers", CAR, ["careers.html", "on-the-move.html", "role-of-the-controller.html"])}
-{dd("More", MORE, ["briefing.html", "about.html", "advertise.html", "contact.html", "contribute.html"])}
+{dd("More", MORE, ["briefing.html", "about.html", "contact.html", "contribute.html"])}
 </ul>
 <div class="tools">
 <button class="searchbtn" type="button" aria-expanded="false" aria-controls="searchbox"><span class="vh">Search stories</span></button>
@@ -214,7 +214,7 @@ def page(fname, title, body, current=None, desc=None, form=True, tick=False, ld=
 <link rel="stylesheet" href="assets/site.css">
 </head><body>
 <div class="util"><div class="wrap"><span>News and analysis for controllers, chief accounting officers and their teams</span>
-<nav><a href="advertise.html">Advertise</a><a href="contribute.html">Contribute</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></div>
+<nav><a href="contribute.html">Contribute</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></div>
 {"" if launch.live() else '<div class="sample"><div class="wrap">Preview build, not published.</div></div>'}
 <header class="mast"><div class="wrap">
 <a class="logo" href="index.html" aria-label="Controller Today home">{LOGO}<span><b>Controller<span>Today</span></b><small>For the in-house accounting team</small></span></a>
@@ -243,8 +243,8 @@ def footer():
 <p style="margin-top:12px;max-width:38ch">Independent news and analysis for the in-house accounting team at US companies with $50M to $2B in revenue. Paid items are always labeled.</p>
 <p class="social">Follow us on <a href="https://www.linkedin.com/company/controller-today/" rel="noopener" target="_blank">LinkedIn</a></p></div>
 <div><h4>Coverage</h4><ul><li><a href="news.html">News</a></li><li><a href="analysis.html">All articles</a></li>{hubs}<li><a href="on-the-move.html">On the Move</a></li><li><a href="jobs.html">Jobs</a></li><li><a href="briefing.html">The Briefing</a></li><li><a href="2026.html">2026 archive</a></li><li><a href="controller-wiki.html">Controller Wiki</a></li><li><a href="feed.xml">RSS feed</a></li></ul></div>
-<div><h4>Reach our audience</h4><ul><li><a href="advertise.html">Advertise</a></li><li><a href="contact.html">PR and advertising</a></li><li><a href="contribute.html">Send company news</a></li><li><a href="contribute.html">Send an appointment</a></li></ul></div>
-<div><h4>Trust and about</h4><ul><li><a href="about.html">About us</a></li><li><a href="about.html#standards">Editorial standards</a></li><li><a href="about.html#paid">How we label paid work</a></li><li><a href="about.html#corrections">Corrections</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
+<div><h4>Send us news</h4><ul><li><a href="contribute.html">Send company news</a></li><li><a href="contribute.html">Send an appointment</a></li></ul></div>
+<div><h4>Trust and about</h4><ul><li><a href="about.html">About us</a></li><li><a href="about.html#standards">Editorial standards</a></li><li><a href="about.html#corrections">Corrections</a></li><li><a href="contact.html">Contact</a></li><li><a href="privacy.html">Privacy</a></li><li><a href="terms.html">Terms</a></li></ul></div>
 </div>
 <div class="fine">{"" if launch.live() else "Preview build, not published. "}\u00a9 {COPY_YEARS} Controller Today.{"" if launch.live() else " Photos are placeholders until licensed images are chosen."}</div>
 </div></footer>"""
@@ -298,9 +298,7 @@ def list_item(s, thumb=True):
 
 
 def adbox():
-    return ('<a class="house box" href="contact.html"><small>From Controller Today</small>'
-            '<b>PR and advertising opportunities</b><span>Reach controllers and accounting leaders with partner news, a Briefing slot or a roundtable</span>'
-            '<strong>From $1,000</strong><em>Contact us</em></a>')
+    return ""  # sidebar advertising box removed Dec 2026; formats and prices stay on the Advertise page
 
 
 def prbox(wide=False):
@@ -351,10 +349,6 @@ def home():
 <aside class="side">{moves_box(CFO_MOVES[:5], "CFO moves")}{jobs_box()}{moves_box(ACCT_MOVES[:4], "Controller and CAO moves")}{adbox()}</aside>
 </div>
 </div>
-
-<section class="band"><div class="wrap">
-{prbox(wide=True)}
-</div></section>
 
 <div class="wrap">
 <div class="sh"><h2>Tools for the close</h2><a href="templates.html">All templates</a></div>

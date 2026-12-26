@@ -82,8 +82,6 @@ The subscription is the visible part. Plan for these too:
 
 Our [guide to financial close software](financial-close-software.html) has a fuller method for running a two-week trial.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change which tools we list, their order or what we say about them, including what we say about the sponsor's own tool. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we put this comparison together
 
 We picked tools whose own websites describe them as close or reconciliation software for US companies, and dropped any whose features we couldn't confirm on the vendor's site. Every fact above comes from the vendor's website or, for BlackLine, its results release, checked on December 23, 2026. We haven't used these products, so there are no scores or ratings. No vendor paid to be listed.

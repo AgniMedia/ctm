@@ -65,8 +65,6 @@ That break-even figure is the number to take into a Tipalti call. The example is
 
 Dual control, meaning a second person must approve sensitive changes, appears only on BILL's Enterprise plan. If you are below Enterprise, ask how a change to a supplier's bank details is approved. Our [financial controls](financial-controls.html) guide explains why that step matters.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BILL or Tipalti. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we compared them
 
 All prices and features come from the two vendors' pricing pages, checked on December 23, 2026. We haven't used either product, and neither paid to appear. For two more AP options, AvidXchange and Stampli, see our [AP automation software](ap-automation-software.html) shortlist.

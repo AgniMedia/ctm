@@ -56,8 +56,6 @@ The figures here are illustrative; your own account list decides the real number
 
 Under about 100 accounts, with one preparer and one reviewer, a disciplined workbook per account can be enough. Our free [balance sheet reconciliation template](balance-sheet-reconciliation-template.html) and the [balance sheet reconciliation process](balance-sheet-reconciliation-process.html) guide show the standard to hold it to. That threshold is our view, not a rule; the volume of matching matters more than the account count.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the table above. A sponsor can't change which vendors we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we built this page
 
 We included vendors whose own sites describe account reconciliation products for US companies and read each product page on December 23, 2026. We haven't used the tools, there are no scores, and no vendor paid to be listed. For the close more broadly, see [best month-end close software](best-month-end-close-software.html) and [BlackLine alternatives](blackline-alternatives.html). The [Controller Wiki entry on balance sheet reconciliation](controller-wiki.html#balance-sheet-reconciliation) defines the terms used here.

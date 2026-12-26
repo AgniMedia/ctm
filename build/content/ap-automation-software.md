@@ -56,8 +56,6 @@ For a cost comparison of the two that publish prices, see [BILL vs Tipalti](bill
 
 NetSuite, Sage Intacct and Dynamics all have AP modules of their own. Before buying, list what your ERP already does with bills, approvals and payments, and buy only for the gap. Our [financial close software guide](financial-close-software.html) applies the same test to close tools.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change which vendors we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we chose
 
 We picked AP automation vendors whose own sites describe products for US mid-size companies and checked their pages on December 23, 2026. "Not detailed" means the page we read didn't say. We haven't used the tools, there are no scores, and no vendor paid to be listed. Prices change, so this page shows the date we last checked them.

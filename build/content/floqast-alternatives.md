@@ -53,8 +53,6 @@ Answer these three from your last quarter-end:
 
 If the answers point nowhere, the problem may be the process, not the tool. Our [month-end close process](month-end-close-process.html) guide and [close checklist](month-end-close-checklist.html) are a cheaper place to start.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the alternatives above. A sponsor can't change which tools we list or what we say about them. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we put this page together
 
 Every product fact comes from the vendor's own website, or BlackLine's results release, checked on December 23, 2026. "Didn't find" means the module wasn't on the vendor's product pages that day, not that it can't be done. We haven't used these tools, and no vendor paid to appear. For the wider field, see [best month-end close software](best-month-end-close-software.html) and [BlackLine alternatives](blackline-alternatives.html).

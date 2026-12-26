@@ -1,9 +1,9 @@
 // Controller Today: forms are not connected yet, so every form says nothing was sent.
 {
   const words = {
-    signup: "Nothing was sent. Sign-up isn't connected yet in this preview.",
-    contact: "Nothing was sent. This form isn't connected yet, so please use email instead.",
-    kit: "Nothing was sent. The media kit form isn't connected yet in this preview."
+    signup: "Nothing was sent. Sign-up isn't connected yet.",
+    contact: "Nothing was sent. This form isn't connected yet, so please email contactus@controllertoday.com instead.",
+    kit: "Nothing was sent. This form isn't connected yet, so please email contactus@controllertoday.com instead."
   };
   for (const f of document.querySelectorAll("form[data-form]")) {
     f.addEventListener("submit", ev => {

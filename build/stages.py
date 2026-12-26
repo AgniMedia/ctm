@@ -325,7 +325,7 @@ def advertise():
 <label for="k-co">Company</label><input id="k-co" name="company" autocomplete="organization">
 <label for="k-want">What you'd like to promote</label><textarea id="k-want" name="want"></textarea>
 <button class="btn" type="submit">Send</button><p class="msg" role="status"></p>
-<p class="note">This form isn't connected yet, so nothing is sent.</p></form></div></aside>
+<p class="note">This form isn't connected yet. Please email <a href="mailto:contactus@controllertoday.com">contactus@controllertoday.com</a> instead.</p></form></div></aside>
 </div></div>"""
     page("advertise.html", "Advertise | Controller Today", body, form=True)
 
@@ -339,12 +339,12 @@ def prose_page(fname, title, kick, lede, inner, side=None, form=False):
 
 def contact_form(fid):
     return f"""<form data-form="contact" novalidate>
-<label for="{fid}-type">What is this about?</label><select id="{fid}-type" name="type"><option value="">Choose one</option><option>Partner news (paid)</option><option>An appointment for On the Move</option><option>An opinion pitch</option><option>A correction</option><option>Something else</option></select>
+<label for="{fid}-type">What is this about?</label><select id="{fid}-type" name="type"><option value="">Choose one</option><option>An appointment for On the Move</option><option>An opinion pitch</option><option>A correction</option><option>Something else</option></select>
 <label for="{fid}-name">Name</label><input id="{fid}-name" name="name" autocomplete="name">
 <label for="{fid}-email">Work email</label><input id="{fid}-email" name="email" type="email" autocomplete="email">
 <label for="{fid}-msg">Message</label><textarea id="{fid}-msg" name="message"></textarea>
 <button class="btn" type="submit">Send</button><p class="msg" role="status"></p>
-<p class="note">This form isn't connected yet, so nothing is sent.</p></form>"""
+<p class="note">This form isn't connected yet. Please email <a href="mailto:contactus@controllertoday.com">contactus@controllertoday.com</a> instead.</p></form>"""
 
 
 def others():
@@ -362,35 +362,48 @@ def others():
 <h2 id="paid">How we label paid work</h2>
 <ul><li>Paid items carry the label "Partner news · Paid" on the page, in every list and in email.</li>
 <li>The paying company is named on every paid item.</li>
-<li>Partner news sits in its own section and its own band on the homepage, apart from our analysis.</li>
+<li>Partner news sits in its own section, apart from our analysis.</li>
 <li>Paying for partner news does not buy coverage, a review or a mention in our own reporting, and claims about a product are stated as the company's own.</li></ul>
-<h2 id="corrections">Corrections</h2><p>Send a correction through the contact page. Corrected pieces carry a dated note saying what changed.</p>
+<h2 id="corrections">Corrections</h2><p>Email corrections to <a href="mailto:contactus@controllertoday.com">contactus@controllertoday.com</a>. Corrected pieces carry a dated note saying what changed.</p>
 </section>""")
     prose_page("contribute.html", "Contribute", "Contribute",
-               "Three ways to get something in front of Controller Today's editors.",
+               "Two ways to get something in front of Controller Today's editors.",
                """<div class="offers sec">
-<div class="offer"><h3>Partner news</h3><p class="p" style="font-size:22px;color:var(--paid)">From $1,000</p><p>Paid partner news, written up by our editors and labeled. <a href="advertise.html#partner-news" style="color:var(--blue);font-weight:700">See how it works</a></p></div>
 <div class="offer"><h3>An appointment</h3><p class="p" style="font-size:22px">Free</p><p>Send a new controller, CAO or VP accounting appointment once it is public, with a link to the announcement.</p></div>
-<div class="offer"><h3>An opinion pitch</h3><p class="p" style="font-size:22px">Free</p><p>For people who work in accounting teams. Vendors can use the partner formats instead.</p></div>
+<div class="offer"><h3>An opinion pitch</h3><p class="p" style="font-size:22px">Free</p><p>For people who work in accounting teams.</p></div>
 </div>""", side=f'<div class="box"><h3>Send it to the editors</h3>{contact_form("cf")}</div>')
-    prose_page("contact.html", "Contact", "Contact", "Questions, corrections and partnership enquiries.",
-               """<section class="prose"><h2>Email</h2><p>Our contact email address isn't set up yet, and the forms on this site aren't connected, so we can't receive messages today.</p>
-<h2>Corrections</h2><p>Tell us the page, what's wrong and your source. We read every correction and fix confirmed errors.</p>
-<h2>Advertising</h2><p>See <a href="advertise.html">formats and prices</a>, or ask about advertising there.</p></section>""",
+    prose_page("contact.html", "Contact", "Contact", "Questions and corrections.",
+               """<section class="prose"><h2>Email</h2><p>Write to us at <a href="mailto:contactus@controllertoday.com">contactus@controllertoday.com</a>. The forms on this site aren't connected yet, so please use email for now.</p>
+<h2>Corrections</h2><p>Tell us the page, what's wrong and your source. We read every correction and fix confirmed errors.</p></section>""",
                side=f'<div class="box"><h3>Send a message</h3>{contact_form("ct")}</div>')
-    draft = '<p class="samplebox">Still to be added after legal review: the name of the company that runs Controller Today.</p>'
+    mail = '<a href="mailto:contactus@controllertoday.com">contactus@controllertoday.com</a>'
     prose_page("privacy.html", "Privacy", "Legal", "How Controller Today handles the information you give it.",
-               f"""<section class="prose">{draft}
-<h2>What we collect</h2><p>Your work email and role when you sign up for the Briefing, and whatever you send through our forms.</p>
-<h2>How we use it</h2><p>To send the email you signed up for, reply to you, and count readers in aggregate. We don't sell your details or share them with partners.</p>
-<h2>Unsubscribing and deletion</h2><p>Every email has an unsubscribe link. You can ask us to delete your details once our contact email is set up.</p>
-<h2>Services we use</h2><p>The email and form services will be named here once they are chosen.</p></section>""", side="")
+               f"""<section class="prose"><p class="meta">Last updated December 25, 2026</p>
+<h2>Who this covers</h2><p>This page covers www.controllertoday.com and email you exchange with us. "We" means Controller Today, the publisher of this site. For anything about your information, write to {mail}.</p>
+<h2>Reading the site</h2><p>You can read everything here without an account. We don't use advertising trackers, and we don't set cookies for readers.</p>
+<p>The site is hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+<h2>When you email us</h2><p>We receive your email address, your name if you give it, and whatever you write. We use it to reply, to check a correction or to consider the news you sent.</p>
+<h2>The Briefing and forms</h2><p>Sign-up for the Briefing and the forms on this site aren't open yet, so they don't collect anything. Before they open, we will update this page to say what they collect and which services handle it.</p>
+<h2>People named in our coverage</h2><p>On the Move and our news stories name people in their professional roles, using company filings and public announcements. If something about you is wrong or out of date, email us with a source and we will check it.</p>
+<h2>Sharing</h2><p>We don't sell your information or give it to advertisers. We may share it if the law requires it, or with a service that runs our email or website for us.</p>
+<h2>How long we keep it</h2><p>We keep emails for as long as we need them to deal with your message and to keep a record of corrections.</p>
+<h2>Your choices</h2><p>You can ask us what we hold about you, or ask us to correct or delete it, by writing to {mail}. Depending on where you live, the law may give you further rights, and you can also complain to your local data protection authority.</p>
+<h2>Children</h2><p>This site is written for working accountants. It isn't meant for children, and we don't knowingly collect their information.</p>
+<h2>Links to other sites</h2><p>We link to regulators, companies and other publishers. Their own privacy policies apply once you leave this site.</p>
+<h2>Changes</h2><p>If we change this page, we will change the date at the top.</p></section>""", side="")
     prose_page("terms.html", "Terms", "Legal", "The terms for using Controller Today.",
-               f"""<section class="prose">{draft}
-<h2>Using the site</h2><p>You may read, share links to and quote short passages from our content with credit. Republishing whole pieces needs our permission.</p>
-<h2>Not advice</h2><p>Our content is news and analysis. It is not accounting, legal, tax or investment advice.</p>
-<h2>Partner content</h2><p>Partner news items are paid for and labeled. Claims in them are the company's own.</p>
-<h2>Governing law</h2><p>To be set during legal review.</p></section>""", side="")
+               f"""<section class="prose"><p class="meta">Last updated December 25, 2026</p>
+<h2>About these terms</h2><p>These terms apply when you use www.controllertoday.com. "We" means Controller Today, the publisher of this site. If you don't agree with them, please don't use the site.</p>
+<h2>Using our content</h2><p>You may read our pages, share links to them and quote short passages with credit and a link. Republishing whole pieces, or copying the site in bulk, needs our written permission. Photos belong to their photographers and are used under license.</p>
+<h2>Templates</h2><p>You may download our templates and use and adapt them inside your own company, free of charge. Please don't sell them or publish them as your own. Check every formula and date against your own policies before you rely on them.</p>
+<h2>Not advice</h2><p>Our content is news and general information. It is not accounting, audit, legal, tax or investment advice. Rules and deadlines change, so check the linked source and ask a qualified adviser before you act.</p>
+<h2>Accuracy</h2><p>We check pieces against their sources and correct confirmed errors, but we can't promise that every page is complete, current or free of mistakes. Email corrections to {mail}.</p>
+<h2>What you send us</h2><p>If you send us news, an appointment or an opinion piece, you confirm that you have the right to share it. You allow us to edit and publish it. You keep ownership of it.</p>
+<h2>Paid content</h2><p>Anything a company pays for is labeled. Claims in a paid item are the company's own.</p>
+<h2>Company names and links</h2><p>Product and company names belong to their owners. Naming or linking to a company doesn't mean we endorse it, or that it endorses us. We aren't responsible for other sites.</p>
+<h2>Fair use of the site</h2><p>Don't try to break, overload or gain unauthorized access to the site, and don't use it to break the law.</p>
+<h2>Our responsibility</h2><p>The site is free and is provided as it is. As far as the law allows, we aren't liable for losses that come from using it or relying on it. Nothing here limits any right or liability that the law doesn't allow us to limit.</p>
+<h2>Changes and contact</h2><p>We may update these terms, and the date at the top shows the latest version. Questions go to {mail}.</p></section>""", side="")
     hubs = "".join(f'<li><a href="{h["id"]}.html">{e(h["name"])}</a></li>' for h in HUBS)
     prose_page("404.html", "Page not found", "404", "That page doesn't exist, or it has moved.",
                f'<section class="prose"><p>Try the <a href="index.html">homepage</a> or one of our topics:</p><ul>{hubs}</ul></section>', side=most_read())

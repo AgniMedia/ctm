@@ -65,8 +65,6 @@ Ask both vendors for year-one, year-two and year-three totals in writing, with t
 
 If you are on NetSuite and mostly need reconciliations, a checklist and flux, [Numeric](https://www.numeric.io/financial-close-software) is worth a call. It names NetSuite and Xero, says it is trusted by "hundreds of accounting teams" and is ideal for high-growth companies, and lists close, reconciliations, flux and cash matching. NetSuite also sells its own [Account Reconciliation add-on](https://www.netsuite.com/portal/products/erp/financial-management/finance-accounting/account-reconciliation-software.shtml). Our [BlackLine alternatives](blackline-alternatives.html) and [FloQast alternatives](floqast-alternatives.html) pages compare the wider field.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the comparison above. A sponsor can't change what we say about BlackLine or FloQast. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we compared them
 
 Every entry in the table comes from BlackLine's and FloQast's own websites, or BlackLine's results release, checked on December 23, 2026. We haven't used either product, and neither company paid to appear here. Module names are the vendors' own.

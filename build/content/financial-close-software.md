@@ -17,7 +17,7 @@ why: Close software is easy to buy and hard to get value from. Knowing which cat
 ---
 "Financial close software" is a label for several kinds of tools. Close management tools run the checklist. Reconciliation tools match transactions and store support. Consolidation tools combine entities. AP automation handles invoices. Many ERPs include some of these features. A mid-size team should start from its biggest delay in the close and buy for that, not for the longest feature list.
 
-Controller Today doesn't score or rate vendors, since software companies can advertise with us; our shortlists group tools by fit and keep any paid placement outside the list. This guide explains the categories and how to choose. When you are ready to compare named tools, see [best month-end close software](best-month-end-close-software.html), [BlackLine alternatives](blackline-alternatives.html) and [AP automation software](ap-automation-software.html).
+Controller Today doesn't score or rate vendors; our shortlists group tools by fit. This guide explains the categories and how to choose. When you are ready to compare named tools, see [best month-end close software](best-month-end-close-software.html), [BlackLine alternatives](blackline-alternatives.html) and [AP automation software](ap-automation-software.html).
 
 ## The main categories of financial close software
 

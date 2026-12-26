@@ -61,8 +61,6 @@ If none applies, start with our free [month-end close checklist template](month-
 
 Oracle Account Reconciliation is left off this shortlist because Oracle sells it as part of Oracle Cloud EPM. It appears on our [account reconciliation software](account-reconciliation-software.html) page.
 
-<div class="featured"><span class="flabel">Featured: paid placement</span><p>This box is for one sponsor and sits outside the shortlist. A sponsor can't buy a place in the list, change its order or edit what we say about any tool. <a href="about.html#paid">How we label paid work</a></p><p class="fnote">No sponsor is booked.</p></div>
-
 ## How we chose
 
 We started from tools whose own sites describe them as month-end close or reconciliation software for US companies, then kept those whose features and ERP integrations we could confirm on the vendor's site on December 23, 2026. We left out tools sold mainly to small businesses or to accounting firms. We haven't used any of these products, so the page has no scores, and no vendor paid to be included. The date above shows when we last checked.
